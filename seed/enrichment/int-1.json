@@ -1,0 +1,30 @@
+{
+ "products": [
+  {
+   "code": "SATI-INT-0011",
+   "official_url": "https://www.hermanmiller.com/products/seating/work-chairs/aeron-chairs/",
+   "specs": {
+    "material": "Đệm treo 8Z Pellicle; khung nhôm đúc hoặc polymer",
+    "adjustable": "yes"
+   },
+   "images": [
+    "https://images.hermanmiller.group/asset/1008c72d-64bd-4146-905e-3e54dfd39b53/W/HM_2195348_100069170_graphite_f-tif.png?trim=auto&trim-sd=1&blend-mode=darken&blend=ebebeb&bg=ebebeb&auto=format&w=1200&q=68&h=1200&pad=120&fit=fill",
+    "https://images.hermanmiller.group/asset/c8861657-eff1-4ceb-8e47-04dfba32f656/W/HM_2195348_100069170_graphite_a.png?trim=auto&trim-sd=1&blend-mode=darken&blend=ebebeb&bg=ebebeb&auto=format&w=1200&q=68&h=1200&pad=120&fit=fill",
+    "https://images.hermanmiller.group/asset/305c62a4-59b2-4402-bca0-567217058606/W/HM_2195348_100069170_graphite_p.png?trim=auto&trim-sd=1&blend-mode=darken&blend=ebebeb&bg=ebebeb&auto=format&w=1200&q=68&h=1200&pad=120&fit=fill"
+   ],
+   "short_description": "Aeron là ghế làm việc công thái học của Herman Miller với đệm treo 8Z Pellicle và các cơ cấu điều chỉnh hỗ trợ tư thế."
+  },
+  {
+   "code": "SATI-INT-0012",
+   "official_url": "https://www.hermanmiller.com/products/seating/work-chairs/sayl-chairs/",
+   "specs": {
+    "adjustable": "yes"
+   },
+   "images": [
+    "https://images.hermanmiller.group/asset/a56ebb6b-1687-4d63-9a3a-ceb8c7be4948/W/HM_2294_100077501_black_v1_2654.png?trim=auto&trim-sd=1&blend-mode=darken&blend=ebebeb&bg=ebebeb&auto=format&w=1200&q=68&h=1200&pad=120&fit=fill",
+    "https://images.hermanmiller.group/asset/4b8a735b-7db4-468d-abbf-ad050c6a27d8/W/HM_2294_100077501_black_v1_2619.png?trim=auto&trim-sd=1&blend-mode=darken&blend=ebebeb&bg=ebebeb&auto=format&w=1200&q=68&h=1200&pad=120&fit=fill"
+   ],
+   "short_description": "Sayl là ghế làm việc của Herman Miller, có tùy chọn điều chỉnh độ sâu mặt ngồi và hỗ trợ thắt lưng."
+  }
+ ]
+}

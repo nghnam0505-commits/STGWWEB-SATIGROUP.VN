@@ -1,0 +1,139 @@
+{
+ "products": [
+  {
+   "code": "SATI-DCR-0001",
+   "official_url": "https://www.apc.com/us/en/product/AR3100/",
+   "specs": {
+    "rack_height": "42U",
+    "width": "600 mm",
+    "depth": "1070 mm"
+   },
+   "images": [],
+   "short_description": "APC AR3100 là tủ rack NetShelter SX cao 42U, rộng 600 mm và sâu 1070 mm."
+  },
+  {
+   "code": "SATI-DCR-0002",
+   "official_url": "https://www.apc.com/us/en/product/AR3300/",
+   "specs": {
+    "rack_height": "42U",
+    "width": "600 mm",
+    "depth": "1070 mm"
+   },
+   "images": [],
+   "short_description": "APC AR3300 là tủ rack NetShelter SX cao 42U, rộng 600 mm và sâu 1070 mm."
+  },
+  {
+   "code": "SATI-DCR-0003",
+   "official_url": "https://www.apc.com/us/en/product/AR3350/",
+   "specs": {
+    "rack_height": "42U",
+    "width": "600 mm",
+    "depth": "1070 mm"
+   },
+   "images": [],
+   "short_description": "APC AR3350 là tủ rack NetShelter SX cao 42U, rộng 600 mm và sâu 1070 mm."
+  },
+  {
+   "code": "SATI-DCR-0015",
+   "official_url": "https://www.eaton.com/us/en-us/skuPage.9PXEBM240RT.html",
+   "specs": {
+    "type": "Extended battery module (EBM)",
+    "rack_height": "3U"
+   },
+   "images": [],
+   "short_description": "Mô-đun pin mở rộng Eaton 9PX EBM cao 3U dùng cho các UPS 9PX."
+  },
+  {
+   "code": "SATI-DCR-0016",
+   "official_url": "https://www.rittal.com/com-en/products/PG20231215ITI101/PG20240402ITI203/PRO107764?variantId=5309136",
+   "specs": {
+    "rack_height": "42 U",
+    "mounting_rails": "482.6 mm (19 inch) mounting angles",
+    "protection_rating": "IP55"
+   },
+   "images": [],
+   "short_description": "Tủ rack Rittal VX IT hỗ trợ lắp đặt thiết bị 19 inch và có các cấu hình bảo vệ lên đến IP55."
+  },
+  {
+   "code": "SATI-DCR-0017",
+   "official_url": "https://www.rittal.com/us-en_US/products/PG20231215ITI101/PG20240402ITI203/PRO136492?variantId=9982225",
+   "specs": {
+    "rack_height": "42 U",
+    "dimensions": "2000 x 800 x 1000 mm (H x W x D)",
+    "material": "Carbon steel",
+    "viewing_door": "Polycarbonate, 3 mm",
+    "mounting": "19 inch mounting angles"
+   },
+   "images": [],
+   "short_description": "Tủ TS IT 42U của Rittal bằng thép carbon có cửa quan sát polycarbonate 3 mm và kích thước 2000 x 800 x 1000 mm."
+  },
+  {
+   "code": "SATI-DCR-0024",
+   "official_url": "https://www.chatsworth.com/en-us/documents/67411e7c2d10cb0018527736/gt-globalframe_gen2_datasheet-en-cn-pdf/",
+   "specs": {
+    "max_load_kg": "1300"
+   },
+   "images": [],
+   "short_description": "GlobalFrame Gen 2 hỗ trợ tải thiết bị tối đa 1300 kg, thanh ray lắp thiết bị điều chỉnh độ sâu theo bước 25 mm."
+  },
+  {
+   "code": "SATI-DCR-0010",
+   "official_url": "https://www.se.com/ww/en/product-range/61827-netshelter-sx/",
+   "specs": {
+    "rack_height": "42U"
+   },
+   "images": [],
+   "short_description": "NetShelter SX 42U là tủ rack 42U thuộc dòng NetShelter SX của Schneider Electric."
+  },
+  {
+   "code": "SATI-DCR-0011",
+   "official_url": "https://www.vertiv.com/en-us/products-catalog/facilities-enclosures-and-racks/racks-and-containment/vertiv-vr-rack/",
+   "specs": {
+    "rack_height": "42U"
+   },
+   "images": [],
+   "short_description": "Vertiv VR Rack 42U là tủ rack 42U thuộc dòng VR Rack của Vertiv."
+  },
+  {
+   "code": "SATI-DCR-0014",
+   "official_url": "https://www.eaton.com/content/dam/eaton/products/backup-power-ups-surge-it-power-distribution/power-distribution-for-it-equipment/eaton-basic-rack-pdu/eaton-epdu-g3-brochure-en-us-east-asia.pdf",
+   "specs": {
+    "pdu_type": "Monitored/Switched",
+    "mounting": "19-inch rack"
+   },
+   "images": [],
+   "short_description": "Eaton ePDU G3 là PDU lắp rack 19 inch để phân phối điện cho thiết bị IT, có phiên bản giám sát hoặc chuyển mạch."
+  },
+  {
+   "code": "SATI-DCR-0019",
+   "official_url": "https://assets.legrand.com/pim/NP-FT-GT/LCS3_SERVERCABINET-TDV05-Print-Ready_EN.pdf",
+   "specs": {
+    "rack_height": "42U"
+   },
+   "images": [],
+   "short_description": "Tủ rack server LCS³ cao 42U của Legrand dành cho máy chủ, switch, patch panel, router và thiết bị lưu trữ."
+  },
+  {
+   "code": "SATI-DCR-0020",
+   "official_url": "https://www.legrand.com/ecatalogue/en/catalog/products/lcs3-19-pdu-1u-10-x-c13-iec-60320-standard-with-terminal-block-646814",
+   "specs": {
+    "mounting": "19-inch, 1U",
+    "outlets": "10 x C13",
+    "standard": "IEC 60320",
+    "connection": "Terminal block"
+   },
+   "images": [],
+   "short_description": "PDU LCS³ 19 inch 1U của Legrand cung cấp 10 ổ cắm C13 IEC 60320, có khóa dây và đầu nối terminal block."
+  },
+  {
+   "code": "SATI-DCR-0023",
+   "official_url": "https://www.panduit.com/en/products/data-center-systems/power-distribution-units.html",
+   "specs": {
+    "outlets": "Up to 48 outlets",
+    "input_cord": "3 m"
+   },
+   "images": [],
+   "short_description": "PDU SmartZone G5 của Panduit hỗ trợ tối đa 48 ổ cắm và đi kèm dây nguồn đầu vào dài 3 m."
+  }
+ ]
+}

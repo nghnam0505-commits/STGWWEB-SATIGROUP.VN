@@ -1,0 +1,234 @@
+{
+ "products": [
+  {
+   "code": "SATI-CAM-0015",
+   "official_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20191015/DH-IPC-HFW2431S-S-S2-datasheet-191011.pdf",
+   "specs": {
+    "camera_form": "Bullet",
+    "resolution_mp": "4",
+    "ir_distance_m": "30",
+    "wdr": "120 dB",
+    "compression": "H.265/H.264",
+    "protection_rating": "IP67",
+    "storage": "Micro SD card"
+   },
+   "images": [],
+   "short_description": "Camera mạng Dahua DH-IPC-HFW2431S-S dạng thân trụ, độ phân giải 4MP, hỗ trợ hồng ngoại và lưu trữ bằng thẻ Micro SD."
+  },
+  {
+   "code": "SATI-CAM-0016",
+   "official_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20201207/DH-IPC-HDW2431T-AS-S2_Datasheet_20201111.pdf",
+   "specs": {
+    "resolution_mp": "4",
+    "lens": "2.8 mm/3.6 mm fixed focal lens",
+    "ir_distance_m": "30",
+    "wdr": "120 dB",
+    "compression": "H.265/H.264",
+    "protection_rating": "IP67",
+    "audio": "yes",
+    "storage": "Micro SD card"
+   },
+   "images": [],
+   "short_description": "Camera mạng Dahua DH-IPC-HDW2431T-AS dạng eyeball 4MP, dùng ống kính tiêu cự cố định và có chuẩn bảo vệ IP67."
+  },
+  {
+   "code": "SATI-CAM-0017",
+   "official_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20190506/DH-IPC-HFW5442E-ZE.pdf",
+   "specs": {
+    "camera_form": "Bullet",
+    "resolution_mp": "4",
+    "lens": "motorized vari-focal lens",
+    "ir_distance_m": "60",
+    "wdr": "140 dB",
+    "compression": "Smart H.264+/H.265+",
+    "protection_rating": "IP67",
+    "audio": "yes",
+    "storage": "Micro SD card"
+   },
+   "images": [],
+   "short_description": "Camera mạng Dahua DH-IPC-HFW5442E-ZE là camera WizMind 4MP dạng thân trụ, có ống kính varifocal motor và hồng ngoại xa tối đa 60 m."
+  },
+  {
+   "code": "SATI-CAM-0018",
+   "official_url": "https://www.dahuasecurity.com/de/products/All-Products/Network-Cameras/WizMind-5-Series/S-Series/4MP/IPC-HDW5442T-ZE=S3",
+   "specs": {
+    "resolution_mp": "4",
+    "lens": "motorized vari-focal lens",
+    "wdr": "140 dB",
+    "compression": "Smart H.264+/H.265+",
+    "protection_rating": "IP67",
+    "audio": "yes",
+    "storage": "Micro SD card"
+   },
+   "images": [
+    "https://material.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/formal/Product/HQ/1_0_01_04_40600/ProductImage/1_0_01_04_40600_393363417-Black_crop_thumb.png",
+    "https://material.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/formal/Product/HQ/1_0_01_04_40600/ProductImage/1_0_01_04_40600_313470566_crop_thumb.png",
+    "https://material.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/formal/Product/HQ/1_0_01_04_40600/ProductImage/1_0_01_04_40600_313470565_crop_thumb.png"
+   ],
+   "short_description": "Camera mạng Dahua DH-IPC-HDW5442T-ZE là camera WizMind 4MP dạng eyeball, có ống kính varifocal motor, micro tích hợp và chuẩn IP67."
+  },
+  {
+   "code": "SATI-CAM-0019",
+   "official_url": "https://www.dahuasecurity.com/uk/products/PTZ-Cameras/WizSense-Series/SD5/4MP/SD5A432GB-HNR",
+   "specs": {
+    "camera_form": "PTZ",
+    "resolution_mp": "4 MP",
+    "lens": "32x optical zoom",
+    "ir_distance_m": "150",
+    "protection_rating": "IP67/IK10"
+   },
+   "images": [],
+   "short_description": "DH-SD5A432GB-HNR là camera PTZ 4 MP với zoom quang 32x và tầm nhìn hồng ngoại 150 m."
+  },
+  {
+   "code": "SATI-CAM-0020",
+   "official_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20190115/DHI-NVR4208-4216-4232-4KS2_datasheet_20190115.pdf",
+   "specs": {
+    "channels": "16",
+    "compression": "H.265"
+   },
+   "images": [],
+   "short_description": "NVR4216-4KS2 là đầu ghi mạng Dahua 16 kênh thuộc dòng NVR4000-4KS2 hỗ trợ 4K và H.265."
+  },
+  {
+   "code": "SATI-CAM-0021",
+   "official_url": "https://www.dahuasecurity.com/asset/upload/uploads/soft/20190115/DHI-NVR4208-4216-4232-4KS2_datasheet_20190115.pdf",
+   "specs": {
+    "channels": "32",
+    "compression": "H.265"
+   },
+   "images": [],
+   "short_description": "NVR4232-4KS2 là đầu ghi mạng 32 kênh thuộc dòng NVR4000-4KS2 hỗ trợ 4K và H.265."
+  },
+  {
+   "code": "SATI-CAM-0022",
+   "official_url": "https://www.dahuasecurity.com/products/All-Products/Network-Recorders/WizMind-Series/NVR5-I-Series/2HDD/NVR5216-16P-I",
+   "specs": {
+    "channels": "16",
+    "storage": "2 HDDs",
+    "compression": "H.265"
+   },
+   "images": [],
+   "short_description": "NVR5216-16P-I là đầu ghi mạng WizMind 16 kênh, 1U, có 16 cổng PoE và hỗ trợ 2 HDD."
+  },
+  {
+   "code": "SATI-CAM-0023",
+   "official_url": "https://www.axis.com/products/axis-p3265-lv/support",
+   "specs": {
+    "camera_form": "Dome",
+    "wdr": "Forensic WDR",
+    "compression": "H.264 (Baseline, High, Main); H.265",
+    "protection_rating": "IP52",
+    "audio": "yes",
+    "storage": "Local storage (memory card slot)"
+   },
+   "images": [
+    "https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2021-11/1600_p3265-lv-ceiling-front-2106.png.webp"
+   ],
+   "short_description": "AXIS P3265-LV là camera dome có Forensic WDR, hỗ trợ H.264/H.265, âm thanh và lưu trữ cục bộ qua khe thẻ nhớ."
+  },
+  {
+   "code": "SATI-CAM-0024",
+   "official_url": "https://www.axis.com/products/axis-p3268-lv/support",
+   "specs": {
+    "camera_form": "Dome",
+    "wdr": "Forensic WDR",
+    "compression": "H.264 (Baseline, High, Main); H.265",
+    "audio": "yes",
+    "storage": "Local storage (memory card slot)"
+   },
+   "images": [
+    "https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2022-03/1600_p3268-lv-ceiling-front-2112.png.webp"
+   ],
+   "short_description": "AXIS P3268-LV là camera dome có Forensic WDR, hỗ trợ H.264/H.265, âm thanh và lưu trữ cục bộ qua khe thẻ nhớ."
+  },
+  {
+   "code": "SATI-CAM-0025",
+   "official_url": "https://www.axis.com/products/axis-q3536-lve",
+   "specs": {
+    "camera_form": "Dome",
+    "wdr": "Forensic WDR",
+    "compression": "H.264 (Baseline, High, Main); H.265",
+    "protection_rating": "IP66; IP6K9K",
+    "audio": "yes",
+    "storage": "Local storage (memory card slot)"
+   },
+   "images": [
+    "https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2021-11/1600_q3536lve-9mm-ceiling-front-logo-front-2106.png.webp?itok=0uCGDLIY"
+   ],
+   "short_description": "AXIS Q3536-LVE là camera dome cố định có Forensic WDR, chuẩn IP66 và IP6K9K, hỗ trợ H.264/H.265, âm thanh và thẻ nhớ."
+  },
+  {
+   "code": "SATI-CAM-0026",
+   "official_url": "https://www.axis.com/products/axis-q3548-lve",
+   "specs": {
+    "camera_form": "Dome",
+    "resolution_mp": "8 MP",
+    "wdr": "Forensic WDR",
+    "compression": "AV1; H.264 (Baseline, High, Main); H.265",
+    "protection_rating": "IP66; IP6K9K; NEMA 4X",
+    "audio": "yes",
+    "storage": "Local storage (memory card slot)"
+   },
+   "images": [
+    "https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2025-04/95268.png.webp?itok=G4EH76aK",
+    "https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2025-09/q3548lve_wall_front_2411_Productimagewithcropping%20%281%29.png.webp?itok=ftSL-q25",
+    "https://www.axis.com/sites/axis/files/styles/square_500x500_/public/2025-09/q3548lve_wall_angle_right_2411_Productimagewithcropping.png.webp?itok=apdlCOcG"
+   ],
+   "short_description": "AXIS Q3548-LVE là camera dome 8 MP có Forensic WDR, hỗ trợ AV1/H.264/H.265, đạt IP66, IP6K9K và NEMA 4X."
+  },
+  {
+   "code": "SATI-CAM-0027",
+   "official_url": "https://www.hanwhavision.com/us/products/product-details/QND-8080R",
+   "specs": {
+    "camera_form": "Dome",
+    "resolution_mp": "5",
+    "lens": "3.2~10mm (3.1x) motorized varifocal lens",
+    "ir_distance_m": "20",
+    "wdr": "120 dB",
+    "compression": "H.265/H.264; MJPEG"
+   },
+   "images": [],
+   "short_description": "QND-8080R là camera dome mạng hồng ngoại 5 MP với ống kính varifocal cơ giới 3,2–10 mm và tầm nhìn IR 20 m."
+  },
+  {
+   "code": "SATI-CAM-0028",
+   "official_url": "https://www.hanwhavision.com/us/products/product-details/XND-6081V",
+   "specs": {
+    "camera_form": "Dome",
+    "resolution_mp": "2",
+    "lens": "2.8~12mm (4.3x) motorized varifocal lens",
+    "wdr": "150 dB",
+    "compression": "H.265/H.264; MJPEG"
+   },
+   "images": [],
+   "short_description": "XND-6081V là camera dome mạng trong nhà chống phá hoại 2 MP, ống kính varifocal cơ giới 2,8–12 mm và WDR 150 dB."
+  },
+  {
+   "code": "SATI-CAM-0029",
+   "official_url": "https://cdn.commerce.boschsecurity.com/public/documents/NBE_5704_AL_Data_sheet_plPL_105250168843.pdf",
+   "specs": {
+    "camera_form": "Bullet",
+    "resolution_mp": "8",
+    "lens": "3.2-10.5 mm",
+    "wdr": "HDR",
+    "compression": "H.265"
+   },
+   "images": [],
+   "short_description": "Bosch NBE-5704-AL là camera bullet DINION 5100i IR độ phân giải 8 MP với HDR và ống kính 3,2–10,5 mm."
+  },
+  {
+   "code": "SATI-CAM-0030",
+   "official_url": "https://cdn.commerce.boschsecurity.com/public/documents/NDE_5704_AL_GOV_Data_sheet_enUS_101276342667.pdf",
+   "specs": {
+    "camera_form": "Dome",
+    "resolution_mp": "8",
+    "lens": "3.2-10.5 mm",
+    "wdr": "HDR",
+    "compression": "H.265"
+   },
+   "images": [],
+   "short_description": "Bosch NDE-5704-AL là camera dome FLEXIDOME 5100i IR độ phân giải 8 MP với HDR và ống kính 3,2–10,5 mm."
+  }
+ ]
+}

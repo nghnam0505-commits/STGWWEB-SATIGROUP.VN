@@ -1,0 +1,244 @@
+{
+ "products": [
+  {
+   "code": "SATI-OFF-0001",
+   "official_url": "https://www.dell.com/support/product-details/en-us/product/optiplex-7020t-desktop/overview",
+   "images": [],
+   "short_description": "Dell OptiPlex 7020 Tower là máy tính để bàn dạng tháp cho doanh nghiệp với khả năng mở rộng phần cứng.",
+   "specs": {
+    "cpu": "Intel Core i3/i5/i7 thế hệ 14 (tùy cấu hình)",
+    "memory": "DDR5, tối đa 64 GB, 4800 MT/s",
+    "network_interface": "Ethernet RJ45 10/100/1000 Mbps",
+    "form_factor": "Tower"
+   }
+  },
+  {
+   "code": "SATI-OFF-0002",
+   "official_url": "https://www.dell.com/en-us/shop/cty/spd/optiplex-7020-micro",
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/optiplex-desktops/optiplex-d13-micro/media-gallery-13-5-standard/desktop-optiplex-7020-mff-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=402&wid=253&qlt=100,1&resMode=sharp2&size=253,402&chrss=full",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/optiplex-desktops/optiplex-d13-micro/media-gallery-13-5-standard/desktop-optiplex-7020-mff-black-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=402&wid=219&qlt=100,1&resMode=sharp2&size=219,402&chrss=full"
+   ],
+   "short_description": "Dell OptiPlex Micro 7020 là máy tính doanh nghiệp siêu nhỏ gọn, phù hợp không gian làm việc hạn chế.",
+   "specs": {
+    "memory": "DDR5 (tùy cấu hình)",
+    "form_factor": "Micro"
+   }
+  },
+  {
+   "code": "SATI-OFF-0003",
+   "official_url": "https://www.dell.com/en-us/shop/desktop-computers/spd/precisiontower3680",
+   "images": [
+    "https://i.dell.com/is/image/DellContent//content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/pr3680/pdp/workstation-precision-pr3680-pdp-mod08.psd?fmt=png-alpha&wid=1600&hei=1000"
+   ],
+   "short_description": "Dell Precision 3680 Tower là workstation dạng tháp cho thiết kế 3D, dựng video và các tác vụ kỹ thuật chuyên nghiệp.",
+   "specs": {
+    "cpu": "Intel Xeon / Intel Core (tùy cấu hình)",
+    "memory": "DDR5 (tùy cấu hình)",
+    "form_factor": "Tower"
+   }
+  },
+  {
+   "code": "SATI-OFF-0004",
+   "official_url": "https://www.dell.com/en-in/shop/dell-laptops/spd/latitude5450",
+   "images": [
+    "https://i.dell.com/is/image/DellContent//content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/latitude-14-5450-laptop/mg/notebook-latitude-14-5450t-emza-gallery-5.psd?fmt=png-alpha&pscan=auto&scl=1&hei=402&wid=673&qlt=100,0&resMode=sharp2&size=673,402"
+   ],
+   "short_description": "Dell Latitude 5450 là laptop doanh nghiệp 14 inch dùng bộ xử lý Intel Core Ultra, tùy chọn màn hình FHD.",
+   "specs": {
+    "cpu": "Intel Core Ultra 5 / Ultra 7 (tùy cấu hình)",
+    "memory": "DDR5 (tùy cấu hình)",
+    "display": "14 inch, tùy chọn FHD",
+    "form_factor": "Laptop 14 inch"
+   }
+  },
+  {
+   "code": "SATI-OFF-0005",
+   "official_url": "https://www.dell.com/en-us/shop/dell-pro-24-plus-monitor-p2425h/apd/210-bmgh/monitors-monitor-accessories",
+   "images": [
+    "https://i.dell.com/assetlink/img/global/monitor-p2425h-black-gallery-1-dl1expj-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=913&qlt=100,1&resMode=sharp2&size=913,804&chrss=full"
+   ],
+   "short_description": "Dell P2425H là màn hình IPS 23,8 inch Full HD chống chói, tần số quét 100 Hz cho văn phòng.",
+   "specs": {
+    "display": "23,8 inch IPS, 1920 x 1080, 100 Hz, 250 cd/m²",
+    "form_factor": "Màn hình"
+   }
+  },
+  {
+   "code": "SATI-OFF-0006",
+   "official_url": "https://support.hp.com/us-en/product/details/hp-pro-tower-400-g9-desktop-pc/2101051795",
+   "specs": {
+    "memory": "DDR5 (tùy cấu hình)",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "HP Pro Tower 400 G9 là máy tính để bàn dạng tháp cho văn phòng, dùng bộ xử lý Intel Core và bộ nhớ DDR5."
+  },
+  {
+   "code": "SATI-OFF-0007",
+   "official_url": "https://support.hp.com/us-en/product/details/hp-probook-440-14-inch-g11-notebook-pc/2101803460",
+   "specs": {
+    "display": "14 inch FHD (1920 x 1080) IPS chống chói",
+    "form_factor": "Laptop"
+   },
+   "images": [],
+   "short_description": "HP ProBook 440 G11 là laptop 14 inch với màn hình FHD chống chói và bộ xử lý Intel Core Ultra."
+  },
+  {
+   "code": "SATI-OFF-0008",
+   "official_url": "https://support.hp.com/us-en/product/details/hp-elitebook-640-14-inch-g11-notebook-pc/2101803461",
+   "specs": {
+    "display": "14 inch WUXGA (1920 x 1200) IPS chống chói",
+    "form_factor": "Laptop"
+   },
+   "images": [],
+   "short_description": "HP EliteBook 640 G11 là laptop doanh nghiệp 14 inch với màn hình IPS chống chói và nền tảng Intel Core Ultra."
+  },
+  {
+   "code": "SATI-OFF-0010",
+   "official_url": "https://support.hp.com/us-en/product/details/hp-laserjet-enterprise-m406-series/19390427",
+   "specs": {
+    "print_technology": "Laser",
+    "print_speed_ppm": "40",
+    "network_interface": "USB 2.0, Gigabit Ethernet",
+    "form_factor": "Desktop printer"
+   },
+   "images": [],
+   "short_description": "HP LaserJet Enterprise M406dn là máy in laser đơn sắc để bàn cho doanh nghiệp, tốc độ tới 40 trang/phút (A4)."
+  },
+  {
+   "code": "SATI-OFF-0011",
+   "images": [
+    "https://p4-ofp.static.pub/fes/cms/2025/05/13/8b62bedbiypxqvb7m9b58tkluklclu844747.png"
+   ],
+   "official_url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkCentre/ThinkCentre_M70t/ThinkCentre_M70t_Spec.PDF",
+   "short_description": "ThinkCentre M70t là máy tính để bàn dạng tower cho doanh nghiệp, bộ xử lý Intel và Ethernet có dây.",
+   "specs": {
+    "network_interface": "Gigabit Ethernet (RJ-45)",
+    "form_factor": "Tower"
+   }
+  },
+  {
+   "code": "SATI-OFF-0012",
+   "images": [],
+   "official_url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkCentre/ThinkCentre_M90t/ThinkCentre_M90t_Spec.pdf",
+   "short_description": "ThinkCentre M90t là desktop tower doanh nghiệp hiệu năng cao với nền tảng Intel và khe mở rộng.",
+   "specs": {
+    "network_interface": "Ethernet (RJ-45)",
+    "form_factor": "Tower"
+   }
+  },
+  {
+   "code": "SATI-OFF-0013",
+   "images": [],
+   "official_url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E14/ThinkPad_E14_Spec.pdf",
+   "short_description": "ThinkPad E14 là laptop 14 inch cho công việc di động, tùy chọn màn hình FHD chống chói và thiết kế bền bỉ.",
+   "specs": {
+    "display": "14 inch FHD (tùy cấu hình)",
+    "form_factor": "Laptop"
+   }
+  },
+  {
+   "code": "SATI-OFF-0014",
+   "images": [],
+   "official_url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_1_Intel/ThinkPad_T14_Gen_1_Intel_Spec.pdf",
+   "short_description": "ThinkPad T14 là laptop doanh nghiệp 14 inch với nhiều tùy chọn màn hình IPS và thiết kế đạt thử nghiệm Mil-Spec.",
+   "specs": {
+    "display": "14 inch (tùy cấu hình HD/FHD/UHD)",
+    "form_factor": "Laptop"
+   }
+  },
+  {
+   "code": "SATI-OFF-0016",
+   "official_url": "https://www.asus.com/displays-desktops/tower-pcs/expertcenter/expertcenter-d7-tower-d700/",
+   "specs": {
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "ASUS ExpertCenter D7 là máy tính để bàn dạng tower thuộc dòng ExpertCenter dành cho doanh nghiệp."
+  },
+  {
+   "code": "SATI-OFF-0019",
+   "official_url": "https://www.epson.com.vn/Gia-%C4%91%C3%ACnh/M%C3%A1y-in/Gia-%C4%91%C3%ACnh/Epson-EcoTank-L3250-A4-Wi-Fi-All-in-One-Ink-Tank-Printer/p/C11CJ67502",
+   "specs": {
+    "print_technology": "Inkjet",
+    "print_speed_ppm": "10",
+    "network_interface": "Wi-Fi, USB",
+    "form_factor": "A4 all-in-one ink tank"
+   },
+   "images": [],
+   "short_description": "Máy in phun màu bình mực EcoTank đa chức năng khổ A4, hỗ trợ Wi‑Fi, in, scan, copy."
+  },
+  {
+   "code": "SATI-OFF-0020",
+   "official_url": "https://www.epson.com.vn/Gia-%C4%91%C3%ACnh/M%C3%A1y-in/Gia-%C4%91%C3%ACnh/Epson-EcoTank-L5290-A4-Wi-Fi-All-in-One-Ink-Tank-Printer-with-ADF/p/C11CJ65502",
+   "specs": {
+    "print_technology": "Inkjet",
+    "print_speed_ppm": "10",
+    "network_interface": "Wi-Fi, USB",
+    "form_factor": "A4 all-in-one ink tank, ADF"
+   },
+   "images": [
+    "https://mediaserver.goepson.com/adaptivemedia/rendition?id=c40b6a07c4e3998e16f3603a600727eae9c2e362&vid=c40b6a07c4e3998e16f3603a600727eae9c2e362&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=L5290-%281%29",
+    "https://mediaserver.goepson.com/adaptivemedia/rendition?id=0698d36f4574387af4d00e7ac5236b425ce44e79&vid=0698d36f4574387af4d00e7ac5236b425ce44e79&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=L5290-%282%29",
+    "https://mediaserver.goepson.com/adaptivemedia/rendition?id=7f4df4551a750e77748476a7066ca60c31d472a2&vid=7f4df4551a750e77748476a7066ca60c31d472a2&prid=1200Wx1200H&clid=SAPDAM&prclid=productpictures&assetDescr=L5290-%283%29"
+   ],
+   "short_description": "Máy in phun màu EcoTank đa chức năng khổ A4 tích hợp Wi‑Fi, fax và bộ nạp tài liệu tự động ADF 30 tờ."
+  },
+  {
+   "code": "SATI-OFF-0021",
+   "official_url": "https://www.brother.in/en/printers/all-printers/hl-l2366dw",
+   "specs": {
+    "memory": "32 MB",
+    "print_technology": "Laser",
+    "print_speed_ppm": "30",
+    "network_interface": "USB 2.0, Ethernet 10/100, Wi-Fi 802.11b/g/n, Wi-Fi Direct"
+   },
+   "images": [
+    "https://www.brother.in/-/media/ap2/india/products/hl-l2366dw/20240519045232_hl_l2366dw.png?rev=8fd81d59380f44a381faa4675fdb20b8&hash=57B5F3C6CEFA0CEE7558168F9EFFE4FA",
+    "https://www.brother.in/-/media/ap2/products/printer/hl-l2366dw/hl-l2366dw-l.jpg?rev=e03c5788f2dc4057bbe0216eb9c79e6b&hash=1E0C4D15F17372865BFE33AB7AD3BA80",
+    "https://www.brother.in/-/media/ap2/products/printer/hl-l2366dw/hl-l2366dw-r.jpg?rev=d14f923285a0494589175083ad086bb3&hash=EDC0D0CEA4158576BD39547F7F2B3B5C"
+   ],
+   "short_description": "Máy in laser đơn sắc khổ A4, tối đa 30 trang/phút, in hai mặt tự động, kết nối Wi‑Fi, Ethernet, USB 2.0."
+  },
+  {
+   "code": "SATI-OFF-0022",
+   "official_url": "https://www.brother.in/en/printers/all-printers/mfc-l2701d",
+   "specs": {
+    "memory": "32 MB",
+    "print_technology": "Laser",
+    "print_speed_ppm": "26",
+    "network_interface": "USB 2.0"
+   },
+   "images": [
+    "https://www.brother.in/-/media/ap2/india/products/mfc-l2701d/20240519072433_mfc_l2701d.png?rev=2d47bff880924019acca054decca5687"
+   ],
+   "short_description": "Máy đa chức năng laser đơn sắc in, quét, sao chép, fax; tối đa 26 trang/phút (A4), in hai mặt tự động và ADF 35 tờ."
+  },
+  {
+   "code": "SATI-OFF-0023",
+   "official_url": "https://www.zebra.com/us/en/products/printers/desktop/zd400-series/zd421.html",
+   "specs": {
+    "memory": "512 MB Flash; 256 MB SDRAM",
+    "print_technology": "Thermal Transfer/Direct Thermal",
+    "network_interface": "USB 2.0, USB Host, Bluetooth LE; tùy chọn Wi-Fi",
+    "form_factor": "Desktop"
+   },
+   "images": [],
+   "short_description": "Zebra ZD421 là máy in tem nhãn để bàn in nhiệt trực tiếp và truyền nhiệt, tốc độ tối đa 6 ips (152 mm/s), 203 hoặc 300 dpi."
+  },
+  {
+   "code": "SATI-OFF-0024",
+   "official_url": "https://www.zebra.com/us/en/products/printers/industrial/zt400-series/zt411.html",
+   "specs": {
+    "memory": "256 MB RAM; 512 MB Flash",
+    "display": "Màn hình cảm ứng màu 4,3 inch",
+    "print_technology": "Thermal Transfer/Direct Thermal",
+    "network_interface": "Ethernet 10/100, Parallel; tùy chọn Wi-Fi + Bluetooth",
+    "form_factor": "Industrial"
+   },
+   "images": [],
+   "short_description": "Zebra ZT411 là máy in tem nhãn công nghiệp khổ 4 inch, in truyền nhiệt và nhiệt trực tiếp, tối đa 14 ips, 203/300/600 dpi."
+  }
+ ]
+}

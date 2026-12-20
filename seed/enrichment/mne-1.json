@@ -1,0 +1,144 @@
+{
+ "products": [
+  {
+   "code": "SATI-MNE-0007",
+   "official_url": "https://www.se.com/ww/en/product-range/62029-modicon-m221/",
+   "specs": {},
+   "images": [],
+   "short_description": "Modicon M221 là dòng bộ điều khiển logic khả trình (PLC) dành cho máy của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0001",
+   "official_url": "https://www.se.com/ww/en/product-range/7559-acti9-ic60/",
+   "specs": {},
+   "images": [],
+   "short_description": "Acti9 iC60N là dòng aptomat (MCB) bảo vệ mạch điện của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0002",
+   "official_url": "https://www.se.com/ww/en/product-range/636-acti9-iid/",
+   "specs": {},
+   "images": [],
+   "short_description": "Acti9 iID là dòng thiết bị chống dòng rò (RCCB) của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0003",
+   "official_url": "https://www.se.com/ww/en/product-range/606-easypact-cvs/",
+   "specs": {},
+   "images": [],
+   "short_description": "EasyPact CVS là dòng máy cắt vỏ đúc (MCCB) của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0004",
+   "official_url": "https://www.se.com/ww/en/product-range/670-compact-nsx/",
+   "specs": {},
+   "images": [],
+   "short_description": "Compact NSX là dòng máy cắt vỏ đúc hạ thế của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0005",
+   "official_url": "https://www.se.com/ww/en/product-range/664-lc1d/",
+   "specs": {},
+   "images": [],
+   "short_description": "LC1D là dòng công tắc tơ TeSys Deca của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0006",
+   "official_url": "https://www.se.com/ww/en/product-range/63006-altivar-machine-atv320/",
+   "specs": {},
+   "images": [],
+   "short_description": "Altivar Machine ATV320 là dòng biến tần điều khiển tốc độ động cơ cho máy của Schneider Electric."
+  },
+  {
+   "code": "SATI-MNE-0019",
+   "official_url": "https://www.mitsubishielectric.com/fa/products/drv/inv/fr_d/index.html",
+   "specs": {},
+   "images": [],
+   "short_description": "FR-D700 là dòng biến tần nhỏ gọn của Mitsubishi Electric."
+  },
+  {
+   "code": "SATI-MNE-0020",
+   "official_url": "https://www.mitsubishielectric.com/fa/products/cnt/plc/pmerit/melsec-f/fx5u.html",
+   "specs": {},
+   "images": [],
+   "short_description": "FX5U là dòng PLC MELSEC iQ-F của Mitsubishi Electric."
+  },
+  {
+   "code": "SATI-MNE-0017",
+   "official_url": "https://www.mitsubishielectric.com/fa/products/lvpm/lvcb/pmerit/nf.html",
+   "specs": {},
+   "images": [],
+   "short_description": "NF Series là dòng máy cắt hạ áp vỏ đúc của Mitsubishi Electric."
+  },
+  {
+   "code": "SATI-MNE-0018",
+   "official_url": "https://www.mitsubishielectric.com/fa/products/lvpm/lvsc/pmerit/s-t.html",
+   "specs": {},
+   "images": [],
+   "short_description": "S-T Series là dòng công tắc tơ điện từ của Mitsubishi Electric."
+  },
+  {
+   "code": "SATI-MNE-0008",
+   "official_url": "https://new.abb.com/low-voltage/products/system-pro-m/miniature-circuit-breakers/s200",
+   "specs": {},
+   "images": [],
+   "short_description": "S200 là dòng aptomat thuộc hệ System pro M compact của ABB."
+  },
+  {
+   "code": "SATI-MNE-0009",
+   "official_url": "https://new.abb.com/low-voltage/products/circuit-breakers/tmax-xt",
+   "specs": {},
+   "images": [],
+   "short_description": "Tmax XT là dòng máy cắt vỏ đúc của ABB."
+  },
+  {
+   "code": "SATI-MNE-0010",
+   "official_url": "https://new.abb.com/low-voltage/products/motor-protection/contactors/af",
+   "specs": {},
+   "images": [],
+   "short_description": "AF là dòng contactor của ABB cho các ứng dụng đóng cắt mạch điện."
+  },
+  {
+   "code": "SATI-MNE-0011",
+   "official_url": "https://www.siemens.com/global/en/products/automation/industrial-controls/sirius/industrial-controls/protection-equipment/circuit-breakers/5sy.html",
+   "specs": {},
+   "images": [],
+   "short_description": "5SY là dòng aptomat bảo vệ mạch của Siemens."
+  },
+  {
+   "code": "SATI-MNE-0012",
+   "official_url": "https://www.siemens.com/global/en/products/energy/low-voltage/components/sentron/protection-devices/3va-molded-case-circuit-breakers.html",
+   "specs": {},
+   "images": [],
+   "short_description": "3VA là dòng máy cắt vỏ đúc SENTRON của Siemens."
+  },
+  {
+   "code": "SATI-MNE-0013",
+   "official_url": "https://www.siemens.com/global/en/products/automation/industrial-controls/sirius/industrial-controls/contactors/3rt.html",
+   "specs": {},
+   "images": [],
+   "short_description": "SIRIUS 3RT là dòng contactor của Siemens."
+  },
+  {
+   "code": "SATI-MNE-0014",
+   "official_url": "https://www.ls-electric.com/products/category/Smart_Power_Solution/Low_Voltage/MCCB_%26_ELCB",
+   "specs": {},
+   "images": [],
+   "short_description": "Metasol MCCB là dòng máy cắt vỏ đúc của LS ELECTRIC."
+  },
+  {
+   "code": "SATI-MNE-0015",
+   "official_url": "https://www.ls-electric.com/products/category/Smart_Power_Solution/Low_Voltage/Contactor_%26_Overload_Relay",
+   "specs": {},
+   "images": [],
+   "short_description": "Metasol Contactor là dòng công tắc tơ của LS ELECTRIC."
+  },
+  {
+   "code": "SATI-MNE-0016",
+   "official_url": "https://www.ls-electric.com/products/category/Smart_Power_Solution/Low_Voltage/MCCB_%26_ELCB",
+   "specs": {},
+   "images": [],
+   "short_description": "Susol MCCB là dòng máy cắt vỏ đúc của LS ELECTRIC."
+  }
+ ]
+}

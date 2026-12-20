@@ -1,0 +1,285 @@
+{
+ "products": [
+  {
+   "code": "SATI-ACS-0003",
+   "official_url": "https://www.falco-ecom.com/products/ip-controller",
+   "specs": {
+    "interface": "Wiegand",
+    "number_of_doors": "2"
+   },
+   "images": [],
+   "short_description": "Bộ điều khiển Falco CTRL-2DRWG52-IM-CU điều khiển hai cửa và kết nối đầu đọc Wiegand."
+  },
+  {
+   "code": "SATI-ACS-0004",
+   "official_url": "https://www.falco-ecom.com/products/ip-controller",
+   "specs": {
+    "interface": "Wiegand",
+    "number_of_doors": "1"
+   },
+   "images": [],
+   "short_description": "Bộ điều khiển Falco CTRL-1DRWG51-CU điều khiển một cửa với đầu đọc Wiegand."
+  },
+  {
+   "code": "SATI-ACS-0005",
+   "official_url": "https://www.falco-ecom.com/products/ip-controller",
+   "specs": {
+    "interface": "TCP/IP",
+    "number_of_doors": "1"
+   },
+   "images": [],
+   "short_description": "Bộ điều khiển Falco CTRL-1DR-CF/IP(2.0A)-CU là bộ điều khiển một cửa kết nối IP."
+  },
+  {
+   "code": "SATI-ACS-0006",
+   "official_url": "https://www.falco-ecom.com/products/ay-uf355",
+   "specs": {
+    "authentication_methods": "Thẻ, Khuôn mặt",
+    "interface": "TCP/IP"
+   },
+   "images": [],
+   "short_description": "AY-UF355 là đầu đọc nhận dạng khuôn mặt Falco tích hợp đầu đọc thẻ Mifare/Desfire và màn hình cảm ứng 5 inch."
+  },
+  {
+   "code": "SATI-ACS-0007",
+   "official_url": "https://www.falco-ecom.com/products/readers",
+   "specs": {
+    "authentication_methods": "Thẻ",
+    "reader_type": "Mifare"
+   },
+   "images": [],
+   "short_description": "AY-R25B là đầu đọc thẻ không tiếp xúc Mifare của Falco."
+  },
+  {
+   "code": "SATI-ACS-0008",
+   "official_url": "https://www.zkteco.com/en/SpeedFaceSeries/SpeedFace-V5L-Series",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay, Khuôn mặt, PIN, QR",
+    "interface": "Wiegand, TCP/IP",
+    "user_capacity": "10000",
+    "communication_protocol": "SIP 2.0, ONVIF"
+   },
+   "images": [
+    "https://s3.zktecoip.com/images/20250805/SpeedFace-V5L-01.jpg",
+    "https://s3.zktecoip.com/images/20250805/SpeedFace-V5L%5BQR%5D-01.jpg"
+   ],
+   "short_description": "SpeedFace-V5L Series là thiết bị xác thực khuôn mặt không chạm hỗ trợ thẻ, vân tay, mật khẩu và QR tùy phiên bản."
+  },
+  {
+   "code": "SATI-ACS-0009",
+   "official_url": "https://www.zkteco.com/en/Standalone_Device2Pn/ProFace_X",
+   "specs": {
+    "authentication_methods": "Khuôn mặt, Thẻ, PIN",
+    "interface": "Wiegand, RS-485, TCP/IP",
+    "user_capacity": "100000",
+    "communication_protocol": "SIP, ONVIF"
+   },
+   "images": [
+    "https://s3.zktecoip.com/images/20251124/Proface%20X-003.jpg",
+    "https://s3.zktecoip.com/images/20251124/Proface%20X-002.jpg"
+   ],
+   "short_description": "ProFace X là thiết bị nhận dạng khuôn mặt hiệu năng cao của ZKTeco với tùy chọn tối đa 100.000 mẫu khuôn mặt."
+  },
+  {
+   "code": "SATI-ACS-0010",
+   "official_url": "https://www.zkteco.com/en/SFSeries/SF300",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay",
+    "interface": "Wiegand, TCP/IP"
+   },
+   "images": [
+    "https://s3.zktecoip.com/images/20211213/5b162aa7fe9d7acd14a42539e537c6d6.png",
+    "https://s3.zktecoip.com/images/20211213/7a0baa27081b35a924ccdae5517c27d8.png"
+   ],
+   "short_description": "SF300 là thiết bị đầu cuối vân tay IP hoạt động ở chế độ mạng hoặc độc lập và hỗ trợ Wiegand."
+  },
+  {
+   "code": "SATI-ACS-0011",
+   "official_url": "https://www.zkteco.com/en/FSeries/F18",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay",
+    "interface": "Wiegand, RS-485, TCP/IP"
+   },
+   "images": [
+    "https://s3.zktecoip.com/images/20211213/522bcf6b69e64d03db239b7a43fb0392.png",
+    "https://s3.zktecoip.com/images/20211213/d0879fb660cb40c664f3353cca20db6b.png"
+   ],
+   "short_description": "F18 là đầu đọc vân tay sinh trắc học cho kiểm soát ra vào, lắp độc lập hoặc kết nối bộ điều khiển bên thứ ba."
+  },
+  {
+   "code": "SATI-ACS-0012",
+   "official_url": "https://www.zkteco.com/en/FSeries/F22",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay, PIN",
+    "interface": "Wiegand, RS-485, TCP/IP",
+    "communication_protocol": "TCP/IP, Wi-Fi"
+   },
+   "images": [
+    "https://s3.zktecoip.com/images/20211213/f052e7aa493232dfab6bab19d09cbc28.png",
+    "https://s3.zktecoip.com/images/20211213/4e70f90b31ac2db3711e38e18d1b59b9.png"
+   ],
+   "short_description": "F22 là thiết bị chấm công và kiểm soát ra vào vân tay siêu mỏng có bàn phím cảm ứng, TCP/IP và Wi-Fi."
+  },
+  {
+   "code": "SATI-ACS-0013",
+   "official_url": "https://www.zkteco.com/en/MBSeries",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay, Khuôn mặt",
+    "interface": "TCP/IP"
+   },
+   "images": [],
+   "short_description": "MB360 là thiết bị chấm công sinh trắc học ZKTeco hỗ trợ xác thực khuôn mặt và vân tay."
+  },
+  {
+   "code": "SATI-ACS-0014",
+   "official_url": "https://www.zkteco.com/en/comparison?pid=54",
+   "specs": {
+    "authentication_methods": "Khuôn mặt, Thẻ, Vân tay",
+    "interface": "TCP/IP",
+    "communication_protocol": "TCP/IP, Wi-Fi, Bluetooth, 4G"
+   },
+   "images": [],
+   "short_description": "Horus E1 là thiết bị chấm công di động của ZKTeco với các phiên bản hỗ trợ khuôn mặt, RFID và vân tay."
+  },
+  {
+   "code": "SATI-ACS-0015",
+   "official_url": "https://www.supremainc.com/en/hardware/compact-outdoor-fingerprint-device-bioentry-w2.asp",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay, Mobile",
+    "interface": "TCP/IP, RS-485, Wiegand",
+    "number_of_doors": "1",
+    "user_capacity": "500000",
+    "communication_protocol": "TCP, UDP; OSDP V2"
+   },
+   "images": [
+    "https://www.supremainc.com/en/asset/images/01_product/compact_outdoor_fingerprint_device_bioentryw2_video.jpg"
+   ],
+   "short_description": "BioEntry W2 là thiết bị kiểm soát truy cập ngoài trời kết hợp nhận dạng vân tay và thẻ RFID hai tần số."
+  },
+  {
+   "code": "SATI-ACS-0016",
+   "official_url": "https://www.supremainc.com/en/hardware/outdoor-fingerprint-terminal-biolite-n2.asp",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay, Mobile",
+    "interface": "TCP/IP, RS-485, Wiegand",
+    "number_of_doors": "1",
+    "user_capacity": "500000",
+    "communication_protocol": "TCP, UDP; OSDP V2"
+   },
+   "images": [
+    "https://www.supremainc.com/en/asset/images/01_product/outdoor_fingerprint_terminal_bioliten2_video.jpg"
+   ],
+   "short_description": "BioLite N2 là thiết bị kiểm soát truy cập ngoài trời nhận dạng vân tay, hỗ trợ RFID 125 kHz và 13,56 MHz."
+  },
+  {
+   "code": "SATI-ACS-0017",
+   "official_url": "https://www.supremainc.com/en/hardware/fusion-multimodal-terminal-facestation-f2.asp",
+   "specs": {
+    "authentication_methods": "Thẻ, Vân tay, Khuôn mặt, Mobile",
+    "interface": "TCP/IP, RS-485, Wiegand",
+    "number_of_doors": "1",
+    "user_capacity": "100000",
+    "communication_protocol": "TCP, UDP; OSDP V2"
+   },
+   "images": [
+    "https://www.supremainc.com/en/asset/images/01_product/f2_video_thumb.jpg"
+   ],
+   "short_description": "FaceStation F2 là thiết bị đầu cuối đa phương thức của Suprema với xác thực khuôn mặt và tùy chọn vân tay, thẻ và di động."
+  },
+  {
+   "code": "SATI-ACS-0019",
+   "official_url": "https://www.hidglobal.com/products/20",
+   "specs": {
+    "authentication_methods": "Thẻ, Mobile",
+    "interface": "OSDP"
+   },
+   "images": [
+    "https://www.hidglobal.com/sites/default/files/2022-09/pacs-product%20signo-20-reader_0.png"
+   ],
+   "short_description": "HID Signo Reader 20 là đầu đọc thẻ không tiếp xúc đa công nghệ, hỗ trợ HID Mobile Access và lắp dạng mullion."
+  },
+  {
+   "code": "SATI-ACS-0020",
+   "official_url": "https://www.hidglobal.com/products/40",
+   "specs": {
+    "authentication_methods": "Thẻ, Mobile",
+    "interface": "OSDP, Wiegand"
+   },
+   "images": [
+    "https://www.hidglobal.com/sites/default/files/2023-09/signo-40-reader.png"
+   ],
+   "short_description": "HID Signo Reader 40 là đầu đọc thẻ không tiếp xúc đa công nghệ, hỗ trợ HID Mobile Access và lắp dạng wall switch."
+  },
+  {
+   "code": "SATI-ACS-0021",
+   "official_url": "https://www.hidglobal.com/products/40k",
+   "specs": {
+    "authentication_methods": "Thẻ, PIN, Mobile",
+    "interface": "OSDP, Wiegand"
+   },
+   "images": [
+    "https://www.hidglobal.com/sites/default/files/2022-09/pacs-product-signo-40k-reader_0.png"
+   ],
+   "short_description": "HID Signo Keypad Reader 40K là đầu đọc thẻ đa công nghệ có bàn phím, hỗ trợ xác thực đa yếu tố."
+  },
+  {
+   "code": "SATI-ACS-0022",
+   "official_url": "https://www.akuvox.com/productsDisp?pid=36",
+   "specs": {
+    "authentication_methods": "Thẻ, Khuôn mặt, QR, Mobile",
+    "reader_type": "13.56MHz NFC",
+    "interface": "TCP/IP"
+   },
+   "images": [
+    "https://www.akuvox.com/uploads/202101/2021011311463474.jpg",
+    "https://www.akuvox.com/uploads/202101/2021011311471851.jpg"
+   ],
+   "short_description": "Akuvox A05 là thiết bị kiểm soát ra vào hỗ trợ nhận diện khuôn mặt bằng AI, ứng dụng di động, NFC và mã QR."
+  },
+  {
+   "code": "SATI-ACS-0023",
+   "official_url": "https://akuvox.com/productsDispParameter?pid=92",
+   "specs": {
+    "authentication_methods": "Thẻ, PIN, QR",
+    "interface": "Wiegand, OSDP",
+    "user_capacity": "20000"
+   },
+   "images": [
+    "https://www.akuvox.com/uploads/images/9d537ac8c4fcaea6a45dbe8ed0952389.png",
+    "https://www.akuvox.com/uploads/images/3930b897859f54e3b681d29fe901ca8a.png",
+    "https://www.akuvox.com/uploads/images/04c72b62d3f16d990960f89ac71423b9.png"
+   ],
+   "short_description": "Akuvox A08 là thiết bị kiểm soát ra vào dạng mỏng có bàn phím cảm ứng, quét QR, đầu đọc RFID/NFC, hỗ trợ OSDP và Wiegand."
+  },
+  {
+   "code": "SATI-ACS-0024",
+   "official_url": "https://www.akuvox.com/productsDisp?pid=43",
+   "specs": {
+    "authentication_methods": "Thẻ, Mobile",
+    "interface": "Wiegand, TCP/IP",
+    "number_of_doors": "1",
+    "user_capacity": "1000",
+    "communication_protocol": "SIP v1, SIP v2"
+   },
+   "images": [
+    "https://www.akuvox.com/uploads/202203/2022031118133562.png",
+    "https://www.akuvox.com/uploads/202203/2022031118133572.png",
+    "https://www.akuvox.com/uploads/202203/2022031118133582.png"
+   ],
+   "short_description": "Akuvox E12W là chuông cửa video SIP một nút có đầu đọc NFC, Wi-Fi và hỗ trợ mở cửa qua thiết bị di động."
+  },
+  {
+   "code": "SATI-ACS-0025",
+   "official_url": "https://www.akuvox.com/productsDisp?pid=11",
+   "specs": {
+    "authentication_methods": "Thẻ, Mobile",
+    "interface": "Wiegand, RS-485, TCP/IP",
+    "number_of_doors": "2",
+    "user_capacity": "4000",
+    "communication_protocol": "SIP v1, SIP v2"
+   },
+   "images": [],
+   "short_description": "Akuvox R20A là chuông cửa video SIP nhỏ gọn với camera góc rộng, đầu đọc thẻ RF/NFC và hai ngõ ra relay."
+  }
+ ]
+}

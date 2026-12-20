@@ -1,0 +1,124 @@
+{
+ "products": [
+  {
+   "code": "SATI-FIR-0005",
+   "official_url": "https://hit.sbt.siemens.com/RWD/app.aspx?MODULE=Catalog&ACTION=ShowProduct&KEY=FC2020..",
+   "specs": {
+    "system_type": "Addressable",
+    "loops": "2 (mở rộng tối đa 4)"
+   },
+   "images": [],
+   "short_description": "Tủ điều khiển báo cháy nhỏ gọn FC2020 có bộ vận hành tích hợp và xử lý tín hiệu từ các thiết bị Sinteso."
+  },
+  {
+   "code": "SATI-FIR-0006",
+   "official_url": "https://hit.sbt.siemens.com/RWD/app.aspx?MODULE=Catalog&ACTION=ShowProduct&KEY=FC2040..",
+   "specs": {
+    "system_type": "Addressable",
+    "loops": "4 (mở rộng tối đa 8)"
+   },
+   "images": [],
+   "short_description": "Tủ điều khiển báo cháy FC2040 có bộ vận hành tích hợp và xử lý tín hiệu từ các thiết bị Sinteso."
+  },
+  {
+   "code": "SATI-FIR-0007",
+   "official_url": "https://sid.siemens.com/v/u/A6V10061740",
+   "specs": {
+    "system_type": "Addressable",
+    "certification": "VdS"
+   },
+   "images": [],
+   "short_description": "Đầu báo cháy đa cảm biến FDOOT241 thuộc dòng Sinteso, dùng để phát hiện sớm cháy âm ỉ và cháy có ngọn lửa."
+  },
+  {
+   "code": "SATI-FIR-0008",
+   "official_url": "https://sid.siemens.com/v/u/A6V10062013",
+   "specs": {
+    "system_type": "Addressable",
+    "certification": "VdS"
+   },
+   "images": [],
+   "short_description": "Nút nhấn báo cháy bằng tay FDM223 kích hoạt báo động gián tiếp sau khi tác động lên tấm kính."
+  },
+  {
+   "code": "SATI-FIR-0010",
+   "official_url": "https://www.hochikiamerica.com/conventional-detectors",
+   "specs": {
+    "system_type": "Conventional"
+   },
+   "images": [
+    "https://s3.eu-west-1.amazonaws.com/assetbank-eu-west-1-repurposed/hochikieurope_aa3ee896981b3492846aefc90eb15601%2F415%2Fmut15153183672636354671%2Ejpg"
+   ],
+   "short_description": "SOC-E3N là đầu báo khói quang điện thường, tương thích với phần lớn hệ thống báo cháy thường."
+  },
+  {
+   "code": "SATI-FIR-0011",
+   "official_url": "https://www.hochikiamerica.com/dcd-1e-is-intrinsically-safe-heat-detector-non-ul-0200-02552",
+   "specs": {},
+   "images": [
+    "https://s3.eu-west-1.amazonaws.com/assetbank-eu-west-1-repurposed/hochikieurope_aa3ee896981b3492846aefc90eb15601%2Fc3c%2Fmut5903467957593689443%2Ejpg"
+   ],
+   "short_description": "DCD-1E-IS là đầu báo nhiệt an toàn nội tại (phiên bản không UL)."
+  },
+  {
+   "code": "SATI-FIR-0014",
+   "official_url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hbt-fire-74-4034-16.pdf",
+   "specs": {
+    "system_type": "Addressable",
+    "loops": "10 SLC",
+    "certification": "UL"
+   },
+   "images": [],
+   "short_description": "Tủ điều khiển báo cháy thông minh địa chỉ XLS3000 có thiết kế mô-đun cho cơ sở vừa và lớn."
+  },
+  {
+   "code": "SATI-FIR-0015",
+   "official_url": "https://xtralis.com/product/1/vesda-laserfocus-aspirating-smoke-detector-vlf",
+   "specs": {
+    "system_type": "Aspirating",
+    "certification": "EN54, UL, FM, VdS"
+   },
+   "images": [],
+   "short_description": "Đầu báo khói hút mẫu VESDA VLF dùng cho không gian nhỏ và quan trọng."
+  },
+  {
+   "code": "SATI-FIR-0016",
+   "official_url": "https://www.toa-products.com/international/file.php?sid=2055",
+   "specs": {
+    "system_type": "Voice evacuation",
+    "zones": "160 AB zones hoặc 640 zones",
+    "certification": "EN54"
+   },
+   "images": [],
+   "short_description": "Hệ thống sơ tán bằng giọng nói VX-3000 cho phát thanh thông thường và khẩn cấp."
+  },
+  {
+   "code": "SATI-FIR-0017",
+   "official_url": "https://www.toa-products.com/international/file.php?sid=2230",
+   "specs": {
+    "system_type": "Voice evacuation",
+    "zones": "Tối đa 60 đầu ra loa"
+   },
+   "images": [],
+   "short_description": "Hệ thống cảnh báo bằng giọng nói tích hợp cho phát thanh khẩn cấp và thông thường."
+  },
+  {
+   "code": "SATI-FIR-0018",
+   "official_url": "https://www.toa-products.com/international/file.php?sid=9141",
+   "specs": {
+    "power_output_w": "240"
+   },
+   "images": [],
+   "short_description": "Bộ khuếch đại công suất trộn A-2240 cho phát thanh thông báo."
+  },
+  {
+   "code": "SATI-FIR-0020",
+   "official_url": "https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/engineering-specifications/HBT-BMS-WEB-8000-Data-Specification-Sheet-31-00092.pdf",
+   "specs": {
+    "certification": "UL"
+   },
+   "images": [],
+   "short_description": "Bộ điều khiển và nền tảng máy chủ IoT nhúng WEB-8000 kết nối nhiều thiết bị và hệ thống con."
+  }
+ ]
+}

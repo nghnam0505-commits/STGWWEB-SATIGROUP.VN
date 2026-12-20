@@ -1,0 +1,79 @@
+{
+ "products": [
+  {
+   "code": "SATI-CAB-0001",
+   "official_url": "https://nordencommunication.com/products/cabling-solutions/",
+   "specs": {
+    "cable_category": "Cat6",
+    "shielding": "U/UTP"
+   },
+   "images": [],
+   "short_description": "Cáp mạng Norden Cat6 dạng U/UTP thuộc dòng giải pháp cabling của Norden."
+  },
+  {
+   "code": "SATI-CAB-0002",
+   "official_url": "https://nordencommunication.com/products/cabling-solutions/",
+   "specs": {
+    "cable_category": "Cat6A",
+    "shielding": "F/UTP"
+   },
+   "images": [],
+   "short_description": "Cáp mạng Norden Cat6A dạng F/UTP thuộc dòng giải pháp cabling của Norden."
+  },
+  {
+   "code": "SATI-CAB-0003",
+   "official_url": "https://nordencommunication.com/products/cabling-solutions/",
+   "specs": {
+    "cable_category": "Cat6A",
+    "shielding": "U/FTP"
+   },
+   "images": [],
+   "short_description": "Cáp mạng Norden Cat6A dạng U/FTP thuộc dòng giải pháp cabling của Norden."
+  },
+  {
+   "code": "SATI-CAB-0004",
+   "official_url": "https://nordencommunication.com/products/cabling-solutions/fibre-cables/",
+   "specs": {
+    "cable_category": "OS2"
+   },
+   "images": [],
+   "short_description": "Cáp quang singlemode Norden OS2 thuộc dòng Fibre Cables của Norden."
+  },
+  {
+   "code": "SATI-CAB-0005",
+   "official_url": "https://nordencommunication.com/products/cabling-solutions/fibre-cables/",
+   "specs": {
+    "cable_category": "OM3"
+   },
+   "images": [],
+   "short_description": "Cáp quang multimode Norden OM3 thuộc dòng Fibre Cables của Norden."
+  },
+  {
+   "code": "SATI-CAB-0015",
+   "official_url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber-optic-patch-cords.html",
+   "specs": {
+    "cable_category": "OS2"
+   },
+   "images": [],
+   "short_description": "Dòng cáp sợi quang singlemode chuẩn OS2 của Corning."
+  },
+  {
+   "code": "SATI-CAB-0016",
+   "official_url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber-optic-patch-cords.html",
+   "specs": {
+    "cable_category": "OM3"
+   },
+   "images": [],
+   "short_description": "Dòng cáp sợi quang multimode chuẩn OM3 của Corning."
+  },
+  {
+   "code": "SATI-CAB-0017",
+   "official_url": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber-optic-patch-cords.html",
+   "specs": {
+    "connector": "LC-LC"
+   },
+   "images": [],
+   "short_description": "Dây nhảy sợi quang Corning đầu nối LC ở cả hai đầu."
+  }
+ ]
+}
