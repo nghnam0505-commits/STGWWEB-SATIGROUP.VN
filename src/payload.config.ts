@@ -1,6 +1,7 @@
 import { postgresAdapter } from '@payloadcms/db-postgres'
 import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
 import { richTextEditor } from './lib/editor'
+import { nestedDocsPlugin } from '@payloadcms/plugin-nested-docs'
 import { s3Storage } from '@payloadcms/storage-s3'
 import { en } from '@payloadcms/translations/languages/en'
 import { vi } from '@payloadcms/translations/languages/vi'
@@ -10,6 +11,15 @@ import sharp from 'sharp'
 import { fileURLToPath } from 'url'
 
 import { AuditLogs } from './collections/AuditLogs'
+import { Brands } from './collections/catalog/Brands'
+import { Categories } from './collections/catalog/Categories'
+import { Documents } from './collections/catalog/Documents'
+import { ImportBatches } from './collections/catalog/ImportBatches'
+import { InventoryReferences } from './collections/catalog/InventoryReferences'
+import { ProductPrices } from './collections/catalog/ProductPrices'
+import { Products } from './collections/catalog/Products'
+import { ProductVariants } from './collections/catalog/ProductVariants'
+import { SpecDefinitions } from './collections/catalog/SpecDefinitions'
 import { Media } from './collections/Media'
 import { Roles } from './collections/Roles'
 import { Users } from './collections/Users'
@@ -31,6 +41,10 @@ export default buildConfig({
     importMap: { baseDir: path.resolve(dirname) },
     components: {
       beforeDashboard: ['@/components/admin/Dashboard#Dashboard'],
+      afterNavLinks: ['@/components/admin/ImportView#ImportNavLink'],
+      views: {
+        importExcel: { Component: '@/components/admin/ImportView#ImportView', path: '/import-excel' },
+      },
     },
   },
   // Giao diện quản trị tiếng Việt
@@ -47,7 +61,21 @@ export default buildConfig({
     defaultLocale: 'vi',
     fallback: true,
   },
-  collections: withAuditLog([Users, Roles, Media, AuditLogs]),
+  collections: withAuditLog([
+    Products,
+    ProductVariants,
+    Categories,
+    Brands,
+    SpecDefinitions,
+    Documents,
+    ProductPrices,
+    InventoryReferences,
+    Media,
+    ImportBatches,
+    Users,
+    Roles,
+    AuditLogs,
+  ]),
   editor: richTextEditor,
   // Chỉ chấp nhận cookie đăng nhập từ chính domain của website
   cors: [serverURL],
@@ -76,9 +104,14 @@ export default buildConfig({
     : undefined,
   sharp,
   plugins: [
+    nestedDocsPlugin({
+      collections: ['categories'],
+      generateLabel: (_, doc) => String(doc.name ?? ''),
+      generateURL: (docs) => docs.reduce((url, doc) => `${url}/${doc.slug}`, ''),
+    }),
     s3Storage({
       enabled: s3Enabled,
-      collections: { media: true },
+      collections: { media: true, documents: true },
       bucket: process.env.S3_BUCKET_PUBLIC || 'public-media',
       config: {
         endpoint: process.env.S3_ENDPOINT,

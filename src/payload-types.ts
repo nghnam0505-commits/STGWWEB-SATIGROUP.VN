@@ -67,9 +67,18 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    products: Product;
+    'product-variants': ProductVariant;
+    categories: Category;
+    brands: Brand;
+    'spec-definitions': SpecDefinition;
+    documents: Document;
+    'product-prices': ProductPrice;
+    'inventory-references': InventoryReference;
+    media: Media;
+    'import-batches': ImportBatch;
     users: User;
     roles: Role;
-    media: Media;
     'audit-logs': AuditLog;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -78,9 +87,18 @@ export interface Config {
   };
   collectionsJoins: {};
   collectionsSelect: {
+    products: ProductsSelect<false> | ProductsSelect<true>;
+    'product-variants': ProductVariantsSelect<false> | ProductVariantsSelect<true>;
+    categories: CategoriesSelect<false> | CategoriesSelect<true>;
+    brands: BrandsSelect<false> | BrandsSelect<true>;
+    'spec-definitions': SpecDefinitionsSelect<false> | SpecDefinitionsSelect<true>;
+    documents: DocumentsSelect<false> | DocumentsSelect<true>;
+    'product-prices': ProductPricesSelect<false> | ProductPricesSelect<true>;
+    'inventory-references': InventoryReferencesSelect<false> | InventoryReferencesSelect<true>;
+    media: MediaSelect<false> | MediaSelect<true>;
+    'import-batches': ImportBatchesSelect<false> | ImportBatchesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     roles: RolesSelect<false> | RolesSelect<true>;
-    media: MediaSelect<false> | MediaSelect<true>;
     'audit-logs': AuditLogsSelect<false> | AuditLogsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -123,48 +141,131 @@ export interface UserAuthOperations {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "users".
+ * via the `definition` "products".
  */
-export interface User {
+export interface Product {
   id: string;
-  name?: string | null;
-  role: 'super_admin' | 'product_manager' | 'technical' | 'sales' | 'marketing' | 'viewer';
+  brand: string | Brand;
   /**
-   * Bỏ chọn để khóa tài khoản mà không xóa.
+   * Giữ nguyên chuỗi model gốc. Không tự thêm hậu tố.
    */
-  active?: boolean | null;
-  phone?: string | null;
+  manufacturerModel: string;
+  name: string;
+  primaryCategory: string | Category;
+  categories?: (string | Category)[] | null;
+  modelKind?: ('model' | 'family_or_series') | null;
+  shortDescription?: string | null;
+  fullDescription?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  applications?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  warranty?: string | null;
+  /**
+   * Chỉ dòng được đánh dấu "Đã xác minh" mới hiển thị trên website.
+   */
+  specifications?:
+    | {
+        definition: string | SpecDefinition;
+        variant?: (string | null) | ProductVariant;
+        valueText?: string | null;
+        valueNumber?: number | null;
+        valueNumberMax?: number | null;
+        valueBool?: boolean | null;
+        valueOptions?: string[] | null;
+        sourceUrl?: string | null;
+        verified?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Chỉ dùng ảnh đúng model. Ảnh đầu tiên (hoặc ảnh đánh dấu chính) là ảnh chính.
+   */
+  gallery?:
+    | {
+        image: string | Media;
+        isMain?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  documents?: (string | Document)[] | null;
+  related?:
+    | {
+        product: string | Product;
+        relationType?: ('related' | 'accessory' | 'replacement') | null;
+        id?: string | null;
+      }[]
+    | null;
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
+  productCode?: string | null;
+  slug: string;
+  verificationStatus: 'pending_verification' | 'verified' | 'rejected' | 'discontinued';
+  publishStatus: 'draft' | 'published' | 'archived';
+  priceDisplay?: ('request_quote' | 'public' | 'project') | null;
+  isFeatured?: boolean | null;
+  isNew?: boolean | null;
+  verificationNote?: string | null;
+  verifiedBy?: (string | null) | User;
+  verifiedAt?: string | null;
+  modelNormalized?: string | null;
   createdBy?: (string | null) | User;
   updatedBy?: (string | null) | User;
   updatedAt: string;
   createdAt: string;
-  email: string;
-  resetPasswordToken?: string | null;
-  resetPasswordExpiration?: string | null;
-  salt?: string | null;
-  hash?: string | null;
-  resetPasswordRequestedAt?: string | null;
-  loginAttempts?: number | null;
-  lockUntil?: string | null;
-  sessions?:
-    | {
-        id: string;
-        createdAt?: string | null;
-        expiresAt: string;
-      }[]
-    | null;
-  password?: string | null;
-  collection: 'users';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "roles".
+ * via the `definition` "brands".
  */
-export interface Role {
+export interface Brand {
   id: string;
-  code: 'super_admin' | 'product_manager' | 'technical' | 'sales' | 'marketing' | 'viewer';
-  label: string;
+  name: string;
+  slug: string;
+  logo?: (string | null) | Media;
   description?: string | null;
+  website?: string | null;
+  partnerStatus?: ('none' | 'reseller' | 'authorized') | null;
+  /**
+   * Bắt buộc khi chọn "Đối tác ủy quyền".
+   */
+  partnerCertificate?: (string | null) | Document;
+  sortOrder?: number | null;
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
   createdBy?: (string | null) | User;
   updatedBy?: (string | null) | User;
   updatedAt: string;
@@ -228,6 +329,245 @@ export interface Media {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "users".
+ */
+export interface User {
+  id: string;
+  name?: string | null;
+  role: 'super_admin' | 'product_manager' | 'technical' | 'sales' | 'marketing' | 'viewer';
+  /**
+   * Bỏ chọn để khóa tài khoản mà không xóa.
+   */
+  active?: boolean | null;
+  phone?: string | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+  email: string;
+  resetPasswordToken?: string | null;
+  resetPasswordExpiration?: string | null;
+  salt?: string | null;
+  hash?: string | null;
+  resetPasswordRequestedAt?: string | null;
+  loginAttempts?: number | null;
+  lockUntil?: string | null;
+  sessions?:
+    | {
+        id: string;
+        createdAt?: string | null;
+        expiresAt: string;
+      }[]
+    | null;
+  password?: string | null;
+  collection: 'users';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "documents".
+ */
+export interface Document {
+  id: string;
+  title: string;
+  docType: 'datasheet' | 'catalogue' | 'manual' | 'certificate' | 'drawing' | 'brochure';
+  brand?: (string | null) | Brand;
+  language?: ('vi' | 'en' | 'other') | null;
+  sourceUrl?: string | null;
+  verified?: boolean | null;
+  isPublic?: boolean | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  _objectKey?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "categories".
+ */
+export interface Category {
+  id: string;
+  name: string;
+  slug: string;
+  /**
+   * Ví dụ NET → SATI-NET-0001. Chỉ cần ở danh mục cấp 1.
+   */
+  code?: string | null;
+  sortOrder?: number | null;
+  description?: string | null;
+  image?: (string | null) | Media;
+  /**
+   * Quyết định ô nhập thông số trong form sản phẩm và bộ lọc trên website.
+   */
+  specDefinitions?:
+    | {
+        definition: string | SpecDefinition;
+        requiredForVerified?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  parent?: (string | null) | Category;
+  breadcrumbs?:
+    | {
+        doc?: (string | null) | Category;
+        url?: string | null;
+        label?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "spec-definitions".
+ */
+export interface SpecDefinition {
+  id: string;
+  key: string;
+  label: string;
+  dataType: 'text' | 'number' | 'boolean' | 'enum' | 'multi_enum' | 'range';
+  unit?: string | null;
+  options?:
+    | {
+        value: string;
+        id?: string | null;
+      }[]
+    | null;
+  groupLabel?: string | null;
+  filterable?: boolean | null;
+  comparable?: boolean | null;
+  showInCard?: boolean | null;
+  sortOrder?: number | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "product-variants".
+ */
+export interface ProductVariant {
+  id: string;
+  product: string | Product;
+  variantName?: string | null;
+  /**
+   * Để trống cho đến khi xác minh. Không tự tạo P/N.
+   */
+  manufacturerPartNumber?: string | null;
+  mpnNormalized?: string | null;
+  internalSku: string;
+  isDefault?: boolean | null;
+  verificationStatus?: ('pending_verification' | 'verified' | 'rejected' | 'discontinued') | null;
+  lifecycle?: ('active' | 'eol' | 'discontinued') | null;
+  sortOrder?: number | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "product-prices".
+ */
+export interface ProductPrice {
+  id: string;
+  variant: string | ProductVariant;
+  priceType: 'public' | 'project' | 'wholesale' | 'cost';
+  amount: number;
+  currency?: ('VND' | 'USD') | null;
+  vatIncluded?: boolean | null;
+  validFrom?: string | null;
+  validTo?: string | null;
+  note?: string | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "inventory-references".
+ */
+export interface InventoryReference {
+  id: string;
+  variant: string | ProductVariant;
+  externalSystem?: string | null;
+  externalId?: string | null;
+  stockStatus?: ('in_stock' | 'on_order' | 'owner_declared_stock' | 'unknown') | null;
+  quantity?: number | null;
+  syncedAt?: string | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "import-batches".
+ */
+export interface ImportBatch {
+  id: string;
+  fileName?: string | null;
+  status?: ('committed' | 'rolled_back') | null;
+  summary?: string | null;
+  rows?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  snapshot?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  createdBy?: (string | null) | User;
+  rolledBackAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "roles".
+ */
+export interface Role {
+  id: string;
+  code: 'super_admin' | 'product_manager' | 'technical' | 'sales' | 'marketing' | 'viewer';
+  label: string;
+  description?: string | null;
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "audit-logs".
  */
 export interface AuditLog {
@@ -277,16 +617,52 @@ export interface PayloadLockedDocument {
   id: string;
   document?:
     | ({
+        relationTo: 'products';
+        value: string | Product;
+      } | null)
+    | ({
+        relationTo: 'product-variants';
+        value: string | ProductVariant;
+      } | null)
+    | ({
+        relationTo: 'categories';
+        value: string | Category;
+      } | null)
+    | ({
+        relationTo: 'brands';
+        value: string | Brand;
+      } | null)
+    | ({
+        relationTo: 'spec-definitions';
+        value: string | SpecDefinition;
+      } | null)
+    | ({
+        relationTo: 'documents';
+        value: string | Document;
+      } | null)
+    | ({
+        relationTo: 'product-prices';
+        value: string | ProductPrice;
+      } | null)
+    | ({
+        relationTo: 'inventory-references';
+        value: string | InventoryReference;
+      } | null)
+    | ({
+        relationTo: 'media';
+        value: string | Media;
+      } | null)
+    | ({
+        relationTo: 'import-batches';
+        value: string | ImportBatch;
+      } | null)
+    | ({
         relationTo: 'users';
         value: string | User;
       } | null)
     | ({
         relationTo: 'roles';
         value: string | Role;
-      } | null)
-    | ({
-        relationTo: 'media';
-        value: string | Media;
       } | null)
     | ({
         relationTo: 'audit-logs';
@@ -336,41 +712,238 @@ export interface PayloadMigration {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "users_select".
+ * via the `definition` "products_select".
  */
-export interface UsersSelect<T extends boolean = true> {
+export interface ProductsSelect<T extends boolean = true> {
+  brand?: T;
+  manufacturerModel?: T;
   name?: T;
-  role?: T;
-  active?: T;
-  phone?: T;
+  primaryCategory?: T;
+  categories?: T;
+  modelKind?: T;
+  shortDescription?: T;
+  fullDescription?: T;
+  applications?: T;
+  warranty?: T;
+  specifications?:
+    | T
+    | {
+        definition?: T;
+        variant?: T;
+        valueText?: T;
+        valueNumber?: T;
+        valueNumberMax?: T;
+        valueBool?: T;
+        valueOptions?: T;
+        sourceUrl?: T;
+        verified?: T;
+        id?: T;
+      };
+  gallery?:
+    | T
+    | {
+        image?: T;
+        isMain?: T;
+        id?: T;
+      };
+  documents?: T;
+  related?:
+    | T
+    | {
+        product?: T;
+        relationType?: T;
+        id?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
+  productCode?: T;
+  slug?: T;
+  verificationStatus?: T;
+  publishStatus?: T;
+  priceDisplay?: T;
+  isFeatured?: T;
+  isNew?: T;
+  verificationNote?: T;
+  verifiedBy?: T;
+  verifiedAt?: T;
+  modelNormalized?: T;
   createdBy?: T;
   updatedBy?: T;
   updatedAt?: T;
   createdAt?: T;
-  email?: T;
-  resetPasswordToken?: T;
-  resetPasswordExpiration?: T;
-  salt?: T;
-  hash?: T;
-  resetPasswordRequestedAt?: T;
-  loginAttempts?: T;
-  lockUntil?: T;
-  sessions?:
-    | T
-    | {
-        id?: T;
-        createdAt?: T;
-        expiresAt?: T;
-      };
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "roles_select".
+ * via the `definition` "product-variants_select".
  */
-export interface RolesSelect<T extends boolean = true> {
+export interface ProductVariantsSelect<T extends boolean = true> {
+  product?: T;
+  variantName?: T;
+  manufacturerPartNumber?: T;
+  mpnNormalized?: T;
+  internalSku?: T;
+  isDefault?: T;
+  verificationStatus?: T;
+  lifecycle?: T;
+  sortOrder?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "categories_select".
+ */
+export interface CategoriesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
   code?: T;
-  label?: T;
+  sortOrder?: T;
   description?: T;
+  image?: T;
+  specDefinitions?:
+    | T
+    | {
+        definition?: T;
+        requiredForVerified?: T;
+        id?: T;
+      };
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
+  createdBy?: T;
+  updatedBy?: T;
+  parent?: T;
+  breadcrumbs?:
+    | T
+    | {
+        doc?: T;
+        url?: T;
+        label?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "brands_select".
+ */
+export interface BrandsSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  logo?: T;
+  description?: T;
+  website?: T;
+  partnerStatus?: T;
+  partnerCertificate?: T;
+  sortOrder?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "spec-definitions_select".
+ */
+export interface SpecDefinitionsSelect<T extends boolean = true> {
+  key?: T;
+  label?: T;
+  dataType?: T;
+  unit?: T;
+  options?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  groupLabel?: T;
+  filterable?: T;
+  comparable?: T;
+  showInCard?: T;
+  sortOrder?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "documents_select".
+ */
+export interface DocumentsSelect<T extends boolean = true> {
+  title?: T;
+  docType?: T;
+  brand?: T;
+  language?: T;
+  sourceUrl?: T;
+  verified?: T;
+  isPublic?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  _objectKey?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "product-prices_select".
+ */
+export interface ProductPricesSelect<T extends boolean = true> {
+  variant?: T;
+  priceType?: T;
+  amount?: T;
+  currency?: T;
+  vatIncluded?: T;
+  validFrom?: T;
+  validTo?: T;
+  note?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "inventory-references_select".
+ */
+export interface InventoryReferencesSelect<T extends boolean = true> {
+  variant?: T;
+  externalSystem?: T;
+  externalId?: T;
+  stockStatus?: T;
+  quantity?: T;
+  syncedAt?: T;
   createdBy?: T;
   updatedBy?: T;
   updatedAt?: T;
@@ -432,6 +1005,63 @@ export interface MediaSelect<T extends boolean = true> {
               filename?: T;
             };
       };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "import-batches_select".
+ */
+export interface ImportBatchesSelect<T extends boolean = true> {
+  fileName?: T;
+  status?: T;
+  summary?: T;
+  rows?: T;
+  snapshot?: T;
+  createdBy?: T;
+  rolledBackAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "users_select".
+ */
+export interface UsersSelect<T extends boolean = true> {
+  name?: T;
+  role?: T;
+  active?: T;
+  phone?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  email?: T;
+  resetPasswordToken?: T;
+  resetPasswordExpiration?: T;
+  salt?: T;
+  hash?: T;
+  resetPasswordRequestedAt?: T;
+  loginAttempts?: T;
+  lockUntil?: T;
+  sessions?:
+    | T
+    | {
+        id?: T;
+        createdAt?: T;
+        expiresAt?: T;
+      };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "roles_select".
+ */
+export interface RolesSelect<T extends boolean = true> {
+  code?: T;
+  label?: T;
+  description?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

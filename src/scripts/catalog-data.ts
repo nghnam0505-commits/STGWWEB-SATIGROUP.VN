@@ -1,0 +1,168 @@
+/** Dữ liệu khởi tạo catalog (docs/phase-1/04-database-erd-cms.md mục 4) */
+
+type SpecSeed = {
+  key: string
+  label: string
+  dataType: 'text' | 'number' | 'boolean' | 'enum' | 'multi_enum' | 'range'
+  unit?: string
+  options?: string[]
+  group?: string
+  filterable?: boolean
+  showInCard?: boolean
+}
+
+export const SPEC_DEFINITIONS: SpecSeed[] = [
+  // Switch / mạng
+  { key: 'number_of_ports', label: 'Số cổng', dataType: 'number', group: 'Cổng kết nối', filterable: true, showInCard: true },
+  { key: 'port_speed', label: 'Tốc độ cổng', dataType: 'multi_enum', options: ['100M', '1G', '2.5G', '10G', '25G', '40G', '100G'], group: 'Cổng kết nối', filterable: true },
+  { key: 'poe_standard', label: 'Chuẩn PoE', dataType: 'multi_enum', options: ['802.3af', '802.3at', '802.3bt'], group: 'Nguồn', filterable: true },
+  { key: 'poe_budget_w', label: 'Công suất PoE', dataType: 'number', unit: 'W', group: 'Nguồn', filterable: true, showInCard: true },
+  { key: 'uplink', label: 'Cổng uplink', dataType: 'text', group: 'Cổng kết nối' },
+  { key: 'layer', label: 'Layer', dataType: 'enum', options: ['L2', 'L2+', 'L3'], group: 'Tính năng', filterable: true },
+  { key: 'management', label: 'Quản lý', dataType: 'enum', options: ['Unmanaged', 'Smart', 'Managed', 'Cloud'], group: 'Tính năng', filterable: true },
+  { key: 'switching_capacity_gbps', label: 'Băng thông chuyển mạch', dataType: 'number', unit: 'Gbps', group: 'Hiệu năng' },
+  { key: 'wifi_standard', label: 'Chuẩn Wi-Fi', dataType: 'enum', options: ['Wi-Fi 5', 'Wi-Fi 6', 'Wi-Fi 6E', 'Wi-Fi 7'], group: 'Không dây', filterable: true },
+  { key: 'concurrent_users', label: 'Số người dùng đồng thời', dataType: 'number', group: 'Hiệu năng' },
+  { key: 'firewall_throughput_gbps', label: 'Thông lượng firewall', dataType: 'number', unit: 'Gbps', group: 'Hiệu năng' },
+  // Server / storage
+  { key: 'cpu', label: 'CPU', dataType: 'text', group: 'Xử lý', showInCard: true },
+  { key: 'cpu_sockets', label: 'Số socket CPU', dataType: 'number', group: 'Xử lý', filterable: true },
+  { key: 'memory', label: 'Bộ nhớ', dataType: 'text', group: 'Bộ nhớ' },
+  { key: 'max_memory_gb', label: 'RAM tối đa', dataType: 'number', unit: 'GB', group: 'Bộ nhớ' },
+  { key: 'storage_bays', label: 'Khay ổ cứng', dataType: 'text', group: 'Lưu trữ' },
+  { key: 'raid_controller', label: 'RAID controller', dataType: 'text', group: 'Lưu trữ' },
+  { key: 'network_interface', label: 'Giao tiếp mạng', dataType: 'text', group: 'Kết nối' },
+  { key: 'power_supply', label: 'Nguồn', dataType: 'text', group: 'Nguồn' },
+  { key: 'form_factor', label: 'Kiểu dáng', dataType: 'enum', options: ['Tower', '1U', '2U', '4U', 'Rack/Tower', 'Desktop'], group: 'Vật lý', filterable: true, showInCard: true },
+  { key: 'drive_bays', label: 'Số khay ổ', dataType: 'number', group: 'Lưu trữ', filterable: true },
+  // Rack / PDU
+  { key: 'rack_units', label: 'Chiều cao', dataType: 'number', unit: 'U', group: 'Vật lý', filterable: true, showInCard: true },
+  { key: 'dimensions_mm', label: 'Kích thước', dataType: 'text', unit: 'mm', group: 'Vật lý' },
+  { key: 'max_load_kg', label: 'Tải trọng tối đa', dataType: 'number', unit: 'kg', group: 'Vật lý' },
+  { key: 'pdu_type', label: 'Loại PDU', dataType: 'enum', options: ['Basic', 'Metered', 'Switched', 'Monitored'], group: 'Nguồn', filterable: true },
+  // UPS
+  { key: 'capacity_va', label: 'Công suất (VA)', dataType: 'number', unit: 'VA', group: 'Công suất', filterable: true, showInCard: true },
+  { key: 'capacity_w', label: 'Công suất (W)', dataType: 'number', unit: 'W', group: 'Công suất', filterable: true },
+  { key: 'input_voltage', label: 'Điện áp vào', dataType: 'text', group: 'Điện' },
+  { key: 'output_voltage', label: 'Điện áp ra', dataType: 'text', group: 'Điện' },
+  { key: 'runtime', label: 'Thời gian lưu điện', dataType: 'text', group: 'Pin' },
+  { key: 'topology', label: 'Công nghệ', dataType: 'enum', options: ['Offline', 'Line-interactive', 'Online double-conversion'], group: 'Công nghệ', filterable: true, showInCard: true },
+  { key: 'battery_type', label: 'Loại ắc quy', dataType: 'text', group: 'Pin' },
+  // CCTV
+  { key: 'resolution_mp', label: 'Độ phân giải', dataType: 'number', unit: 'MP', group: 'Hình ảnh', filterable: true, showInCard: true },
+  { key: 'lens', label: 'Ống kính', dataType: 'text', group: 'Hình ảnh' },
+  { key: 'ir_distance_m', label: 'Tầm hồng ngoại', dataType: 'number', unit: 'm', group: 'Hình ảnh', filterable: true },
+  { key: 'wdr', label: 'WDR', dataType: 'text', group: 'Hình ảnh' },
+  { key: 'compression', label: 'Chuẩn nén', dataType: 'multi_enum', options: ['H.264', 'H.265', 'H.265+', 'Smart H.265+'], group: 'Hình ảnh' },
+  { key: 'protection_rating', label: 'Chuẩn bảo vệ', dataType: 'multi_enum', options: ['IP66', 'IP67', 'IK10'], group: 'Vật lý', filterable: true },
+  { key: 'audio', label: 'Âm thanh', dataType: 'boolean', group: 'Tính năng', filterable: true },
+  { key: 'storage', label: 'Lưu trữ', dataType: 'text', group: 'Lưu trữ' },
+  { key: 'camera_form', label: 'Kiểu camera', dataType: 'enum', options: ['Bullet', 'Dome', 'Turret', 'PTZ', 'Fisheye'], group: 'Vật lý', filterable: true, showInCard: true },
+  { key: 'channels', label: 'Số kênh', dataType: 'number', group: 'Ghi hình', filterable: true, showInCard: true },
+  // Access control
+  { key: 'authentication_methods', label: 'Phương thức xác thực', dataType: 'multi_enum', options: ['Thẻ', 'Vân tay', 'Khuôn mặt', 'PIN', 'QR', 'Mobile'], group: 'Xác thực', filterable: true, showInCard: true },
+  { key: 'reader_type', label: 'Loại đầu đọc', dataType: 'text', group: 'Xác thực' },
+  { key: 'interface', label: 'Giao tiếp', dataType: 'multi_enum', options: ['Wiegand', 'OSDP', 'RS-485', 'TCP/IP'], group: 'Kết nối', filterable: true },
+  { key: 'number_of_doors', label: 'Số cửa', dataType: 'number', group: 'Kiểm soát', filterable: true },
+  { key: 'user_capacity', label: 'Dung lượng người dùng', dataType: 'number', group: 'Kiểm soát' },
+  { key: 'communication_protocol', label: 'Giao thức truyền thông', dataType: 'text', group: 'Kết nối' },
+  // Fire alarm / PA / BMS
+  { key: 'system_type', label: 'Loại hệ thống', dataType: 'enum', options: ['Thường (conventional)', 'Địa chỉ (addressable)', 'Hút khói (aspirating)'], group: 'Hệ thống', filterable: true },
+  { key: 'loops', label: 'Số loop', dataType: 'number', group: 'Hệ thống' },
+  { key: 'zones', label: 'Số vùng', dataType: 'number', group: 'Hệ thống' },
+  { key: 'power_output_w', label: 'Công suất ra', dataType: 'number', unit: 'W', group: 'Âm thanh' },
+  { key: 'certification', label: 'Chứng nhận', dataType: 'multi_enum', options: ['EN54', 'UL', 'FM', 'VdS'], group: 'Chứng nhận', filterable: true },
+  // AV
+  { key: 'camera_resolution', label: 'Độ phân giải camera', dataType: 'text', group: 'Hình ảnh', showInCard: true },
+  { key: 'field_of_view_deg', label: 'Góc nhìn', dataType: 'number', unit: '°', group: 'Hình ảnh' },
+  { key: 'zoom', label: 'Zoom', dataType: 'text', group: 'Hình ảnh' },
+  { key: 'microphone_pickup_m', label: 'Tầm thu micro', dataType: 'number', unit: 'm', group: 'Âm thanh' },
+  { key: 'connectivity', label: 'Kết nối', dataType: 'multi_enum', options: ['USB', 'HDMI', 'Wi-Fi', 'Bluetooth', 'LAN'], group: 'Kết nối', filterable: true },
+  { key: 'platform_certification', label: 'Chứng nhận nền tảng', dataType: 'multi_enum', options: ['Microsoft Teams', 'Zoom', 'Google Meet'], group: 'Tương thích', filterable: true },
+  // M&E
+  { key: 'rated_current_a', label: 'Dòng định mức', dataType: 'number', unit: 'A', group: 'Điện', filterable: true, showInCard: true },
+  { key: 'voltage', label: 'Điện áp', dataType: 'text', group: 'Điện' },
+  { key: 'number_of_poles', label: 'Số cực', dataType: 'enum', options: ['1P', '1P+N', '2P', '3P', '4P'], group: 'Điện', filterable: true },
+  { key: 'breaking_capacity_ka', label: 'Dòng cắt', dataType: 'number', unit: 'kA', group: 'Điện', filterable: true },
+  { key: 'protection_curve', label: 'Đặc tính bảo vệ', dataType: 'enum', options: ['B', 'C', 'D'], group: 'Bảo vệ', filterable: true },
+  { key: 'mounting_type', label: 'Kiểu lắp', dataType: 'enum', options: ['DIN rail', 'Cố định', 'Plug-in', 'Kéo ra (withdrawable)'], group: 'Lắp đặt', filterable: true },
+  // Cáp
+  { key: 'cable_category', label: 'Chủng loại cáp', dataType: 'enum', options: ['Cat5e', 'Cat6', 'Cat6A', 'OS2', 'OM3', 'OM4'], group: 'Cáp', filterable: true, showInCard: true },
+  { key: 'shielding', label: 'Chống nhiễu', dataType: 'enum', options: ['U/UTP', 'F/UTP', 'U/FTP', 'S/FTP'], group: 'Cáp', filterable: true },
+  { key: 'jacket', label: 'Vỏ cáp', dataType: 'enum', options: ['PVC', 'LSZH'], group: 'Cáp', filterable: true },
+  { key: 'length_m', label: 'Chiều dài', dataType: 'number', unit: 'm', group: 'Cáp' },
+  { key: 'connector', label: 'Đầu nối', dataType: 'text', group: 'Cáp' },
+  // Nội thất
+  { key: 'material', label: 'Chất liệu', dataType: 'text', group: 'Vật liệu' },
+  { key: 'color', label: 'Màu sắc', dataType: 'text', group: 'Vật liệu', filterable: true },
+  { key: 'adjustable', label: 'Điều chỉnh được', dataType: 'boolean', group: 'Tính năng', filterable: true },
+  // Máy tính / máy in
+  { key: 'display', label: 'Màn hình', dataType: 'text', group: 'Hiển thị' },
+  { key: 'print_technology', label: 'Công nghệ in', dataType: 'enum', options: ['Laser', 'Phun mực (ink tank)', 'In nhiệt'], group: 'In', filterable: true, showInCard: true },
+  { key: 'print_speed_ppm', label: 'Tốc độ in', dataType: 'number', unit: 'trang/phút', group: 'In' },
+]
+
+export type CategorySeed = { code: string; slug: string; name: string; description: string; specs: string[] }
+
+export const CATEGORIES: CategorySeed[] = [
+  {
+    code: 'NET', slug: 'network-wifi', name: 'Network & Wi-Fi',
+    description: 'Switch, Wi-Fi access point, router và firewall cho văn phòng, nhà máy, tòa nhà.',
+    specs: ['number_of_ports', 'port_speed', 'poe_standard', 'poe_budget_w', 'uplink', 'layer', 'management', 'switching_capacity_gbps', 'wifi_standard', 'concurrent_users', 'firewall_throughput_gbps'],
+  },
+  {
+    code: 'SRV', slug: 'server-storage', name: 'Server & Storage',
+    description: 'Máy chủ rack, tower và thiết bị lưu trữ NAS cho doanh nghiệp.',
+    specs: ['cpu', 'cpu_sockets', 'memory', 'max_memory_gb', 'storage_bays', 'drive_bays', 'raid_controller', 'network_interface', 'power_supply', 'form_factor'],
+  },
+  {
+    code: 'DCR', slug: 'data-center-rack-pdu', name: 'Data Center, Rack & PDU',
+    description: 'Tủ rack, cabinet, PDU và phụ kiện hạ tầng phòng máy chủ.',
+    specs: ['rack_units', 'dimensions_mm', 'max_load_kg', 'pdu_type', 'capacity_va', 'input_voltage'],
+  },
+  {
+    code: 'UPS', slug: 'ups-power-backup', name: 'UPS & Power Backup',
+    description: 'Bộ lưu điện UPS và giải pháp nguồn dự phòng.',
+    specs: ['capacity_va', 'capacity_w', 'input_voltage', 'output_voltage', 'runtime', 'topology', 'battery_type', 'form_factor'],
+  },
+  {
+    code: 'CAM', slug: 'cctv-video-surveillance', name: 'CCTV & Video Surveillance',
+    description: 'Camera IP, camera PTZ và đầu ghi hình NVR.',
+    specs: ['camera_form', 'resolution_mp', 'lens', 'ir_distance_m', 'wdr', 'compression', 'protection_rating', 'audio', 'storage', 'channels'],
+  },
+  {
+    code: 'ACS', slug: 'access-control-time-attendance', name: 'Access Control & Time Attendance',
+    description: 'Kiểm soát ra vào, chấm công, đầu đọc thẻ và phần mềm quản lý.',
+    specs: ['authentication_methods', 'reader_type', 'interface', 'number_of_doors', 'user_capacity', 'communication_protocol'],
+  },
+  {
+    code: 'FIR', slug: 'fire-alarm-pava-bms', name: 'Fire Alarm, PA/VA & BMS',
+    description: 'Báo cháy, âm thanh công cộng/thông báo sơ tán và quản lý tòa nhà.',
+    specs: ['system_type', 'loops', 'zones', 'power_output_w', 'certification'],
+  },
+  {
+    code: 'AVC', slug: 'video-conference-av', name: 'Video Conference & AV',
+    description: 'Thiết bị hội nghị truyền hình, camera, micro và màn hình tương tác.',
+    specs: ['camera_resolution', 'field_of_view_deg', 'zoom', 'microphone_pickup_m', 'connectivity', 'platform_certification'],
+  },
+  {
+    code: 'MNE', slug: 'me-electrical-equipment', name: 'M&E & Electrical Equipment',
+    description: 'Thiết bị đóng cắt, bảo vệ, biến tần và điều khiển cho hệ thống điện.',
+    specs: ['rated_current_a', 'voltage', 'number_of_poles', 'breaking_capacity_ka', 'protection_curve', 'mounting_type'],
+  },
+  {
+    code: 'CAB', slug: 'network-cable-fiber-accessories', name: 'Network Cable, Fiber & Accessories',
+    description: 'Cáp đồng, cáp quang, patch panel, module và phụ kiện đấu nối.',
+    specs: ['cable_category', 'shielding', 'jacket', 'length_m', 'connector', 'number_of_ports'],
+  },
+  {
+    code: 'INT', slug: 'office-interior-furniture', name: 'Office Interior & Furniture',
+    description: 'Bàn, ghế, tủ và nội thất văn phòng.',
+    specs: ['dimensions_mm', 'material', 'color', 'adjustable'],
+  },
+  {
+    code: 'OFF', slug: 'computer-printer-office-equipment', name: 'Computer, Printer & Office Equipment',
+    description: 'Máy tính, laptop, màn hình, máy in và thiết bị văn phòng.',
+    specs: ['cpu', 'memory', 'storage', 'display', 'form_factor', 'print_technology', 'print_speed_ppm', 'connectivity'],
+  },
+]
