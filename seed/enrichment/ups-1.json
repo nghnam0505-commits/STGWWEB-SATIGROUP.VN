@@ -1,0 +1,261 @@
+{
+ "products": [
+  {
+   "code": "SATI-UPS-0001",
+   "official_url": "https://www.apc.com/ph/en/product/SRV2KI/apc-easy-ups-online-2000va-1600w-tower-230v-4x-iec-c13-outlets-intelligent-card-slot-lcd/",
+   "specs": {
+    "capacity_va": "2000 VA",
+    "capacity_w": "1600 W",
+    "output_voltage": "230 V",
+    "topology": "Online double-conversion",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SRV2KI là UPS online chuyển đổi kép công suất 2000 VA/1600 W, dạng tower và điện áp 230 V."
+  },
+  {
+   "code": "SATI-UPS-0002",
+   "official_url": "https://www.apc.com/in/en/product/SRV3KI/apc-easy-ups-online-3kva-2400w-tower-230v-6x-iec-c13-+-1x-iec-c19-outlets-intelligent-card-slot-lcd/",
+   "specs": {
+    "capacity_va": "3000 VA",
+    "capacity_w": "2400 W",
+    "output_voltage": "230 V",
+    "topology": "Online double-conversion",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SRV3KI là UPS online chuyển đổi kép công suất 3000 VA/2400 W, dạng tower và điện áp 230 V."
+  },
+  {
+   "code": "SATI-UPS-0003",
+   "official_url": "https://www.apc.com/sg/en/product/SRT2200XLI/apc-smartups-online-2200va-tower-230v-8x-c13+2x-c19-iec-outlets-smartslot-extended-runtime-w-o-rail-kit/",
+   "specs": {
+    "capacity_va": "2200 VA",
+    "capacity_w": "1980 W",
+    "output_voltage": "230 V",
+    "topology": "Online double-conversion",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SRT2200XLI là UPS Smart-UPS online chuyển đổi kép công suất 2200 VA/1980 W, dạng tower và điện áp 230 V."
+  },
+  {
+   "code": "SATI-UPS-0004",
+   "official_url": "https://www.apc.com/id/en/product/SRT3000XLI/apc-smartups-online-3kva-tower-230v-8x-iec-c13+2x-iec-c19-outlets-smartslot-extended-runtime-rail-kit-excluded/",
+   "specs": {
+    "capacity_va": "3000 VA",
+    "capacity_w": "2700 W",
+    "output_voltage": "230 V",
+    "topology": "Online double-conversion",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SRT3000XLI là UPS Smart-UPS online chuyển đổi kép công suất 3000 VA/2700 W, dạng tower và điện áp 230 V."
+  },
+  {
+   "code": "SATI-UPS-0005",
+   "official_url": "https://www.apc.com/us/en/product/SRT5KXLI/apc-smartups-online-5kva-tower-230v-6x-c13+4x-c19-iec-outlets-network-card+smartslot-extended-runtime-w-o-rail-kit/",
+   "specs": {
+    "capacity_va": "5000 VA",
+    "capacity_w": "4500 W",
+    "output_voltage": "230 V",
+    "topology": "Online double-conversion",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SRT5KXLI là UPS Smart-UPS online chuyển đổi kép công suất 5000 VA/4500 W, dạng tower và điện áp 230 V."
+  },
+  {
+   "code": "SATI-UPS-0006",
+   "official_url": "https://www.apc.com/us/en/product/SRT10KXLI/apc-smartups-online-10kva-10kw-tower-230v-400v-6x-c13+4x-c19-iec-outlets-network-card+smartslot-extended-runtime-w-o-rail-kit/",
+   "specs": {
+    "capacity_va": "10000 VA",
+    "capacity_w": "10000 W",
+    "output_voltage": "230 V/400 V",
+    "topology": "Online double-conversion",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SRT10KXLI là UPS Smart-UPS online chuyển đổi kép công suất 10000 VA/10000 W, dạng tower và điện áp 230 V/400 V."
+  },
+  {
+   "code": "SATI-UPS-0007",
+   "official_url": "https://www.apc.com/nl/en/product/SMT1500IC/apc-smartups-line-interactive-1500va-tower-230v-8x-iec-c13-outlets-smartconnect-port+smartslot-avr-lcd/",
+   "specs": {
+    "capacity_va": "1500 VA",
+    "capacity_w": "1000 W",
+    "output_voltage": "230 V",
+    "topology": "Line-interactive",
+    "battery_type": "lead-acid",
+    "form_factor": "Tower"
+   },
+   "images": [],
+   "short_description": "APC SMT1500IC là UPS Smart-UPS line-interactive công suất 1500 VA/1000 W, dạng tower và điện áp 230 V."
+  },
+  {
+   "code": "SATI-UPS-0008",
+   "official_url": "https://www.eaton.com/au/en-gb/skuPage.9E2000I.html",
+   "specs": {
+    "capacity_va": "2000 VA",
+    "capacity_w": "1600 W",
+    "input_voltage": "230 V",
+    "output_voltage": "230 V default (220/230/240 V)",
+    "runtime": "16 min at half load",
+    "topology": "Online double-conversion",
+    "battery_type": "Valve Regulated Lead Acid (VRLA)",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://www.eaton.com/mdmfiles/PDM31586901/9E2000I_C/1000x1000_300dpi"
+   ],
+   "short_description": "Eaton 9E2000I là UPS online chuyển đổi kép dạng tower với công suất 2000 VA/1600 W."
+  },
+  {
+   "code": "SATI-UPS-0009",
+   "official_url": "https://www.eaton.com/ua/en-gb/skuPage.9E3000I.html",
+   "specs": {
+    "capacity_va": "3000 VA",
+    "capacity_w": "2400 W",
+    "input_voltage": "230 V",
+    "output_voltage": "230 V default (220/230/240 V)",
+    "runtime": "13.5 min at half load",
+    "topology": "Online double-conversion",
+    "battery_type": "Valve Regulated Lead Acid (VRLA)",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://www.eaton.com/mdmfiles/PDM31586905/9E3000I_C/500x500_72dpi"
+   ],
+   "short_description": "Eaton 9E3000I là UPS online chuyển đổi kép dạng tower với công suất 3000 VA/2400 W."
+  },
+  {
+   "code": "SATI-UPS-0010",
+   "official_url": "https://www.eaton.com/gb/en-gb/skuPage.9SX3000I.html",
+   "specs": {
+    "capacity_va": "3000 VA",
+    "capacity_w": "2700 W",
+    "input_voltage": "230 V",
+    "output_voltage": "230 V",
+    "topology": "Online double-conversion",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://www.eaton.com/mdmfiles/PDM25440019/9SX3000I_R/500x500_72dpi"
+   ],
+   "short_description": "Eaton 9SX3000I là UPS online chuyển đổi kép dạng tower với công suất 3000 VA/2700 W."
+  },
+  {
+   "code": "SATI-UPS-0011",
+   "official_url": "https://www.eaton.com/gb/en-gb/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/ups-runtime-graphs-emea.html",
+   "specs": {
+    "topology": "Online double-conversion"
+   },
+   "images": [],
+   "short_description": "Eaton 9SX5000I là UPS thuộc dòng 9SX sử dụng topology chuyển đổi kép trực tuyến."
+  },
+  {
+   "code": "SATI-UPS-0012",
+   "official_url": "https://www.vertiv.com/en-ca/products-catalog/critical-power/uninterruptible-power-supplies-ups/gxt5-2000irt2uxl-vertiv-liebert-gxt5-ups---2000va2000w-230v--online-rack-tower/",
+   "specs": {
+    "capacity_va": "2000VA",
+    "capacity_w": "2000W",
+    "input_voltage": "115-280VAC",
+    "output_voltage": "200/208/220/230/240VAC",
+    "runtime": "3.2 min at 100% load; 10.7 min at 50% load",
+    "topology": "Online double-conversion",
+    "battery_type": "valve-regulated, non-spillable, lead acid",
+    "form_factor": "Rack/Tower"
+   },
+   "images": [],
+   "short_description": "UPS Vertiv Liebert GXT5-2000IRT2UXL công suất 2000VA/2000W sử dụng công nghệ chuyển đổi kép trực tuyến và thiết kế rack/tower."
+  },
+  {
+   "code": "SATI-UPS-0013",
+   "official_url": "https://www.vertiv.com/en-us/support/tools-applications/gxt5-product-selector/",
+   "specs": {
+    "capacity_va": "3000VA",
+    "capacity_w": "3000W",
+    "input_voltage": "115-280VAC",
+    "output_voltage": "200/208/220/230/240VAC",
+    "runtime": "3.3 min at 100% load; 10.8 min at 50% load",
+    "topology": "Online double-conversion",
+    "battery_type": "valve-regulated, non-spillable, lead acid",
+    "form_factor": "Rack/Tower"
+   },
+   "images": [],
+   "short_description": "UPS Vertiv Liebert GXT5-3000IRT2UXL công suất 3000VA/3000W sử dụng công nghệ chuyển đổi kép trực tuyến và thiết kế rack/tower."
+  },
+  {
+   "code": "SATI-UPS-0014",
+   "official_url": "https://www.vertiv.com/en-asia/support/software-download/ups/gxt5/vertiv-liebert-gxt5-ups-5-10kva-230-mv-firmware-downloads/",
+   "specs": {
+    "capacity_va": "6000VA",
+    "capacity_w": "6000W",
+    "topology": "Online double-conversion",
+    "battery_type": "valve-regulated, non-spillable, lead acid"
+   },
+   "images": [],
+   "short_description": "UPS Vertiv Liebert GXT5-6000IRT5UXLN là UPS trực tuyến chuyển đổi kép công suất 6000VA/6000W dùng ắc quy axit chì điều chỉnh bằng van."
+  },
+  {
+   "code": "SATI-UPS-0015",
+   "official_url": "https://www.vertiv.com/48ed73/globalassets/products/critical-power/uninterruptible-power-supplies-ups/liebert-ita2-5-30kva-product-brochure.pdf",
+   "specs": {
+    "topology": "Online double-conversion",
+    "battery_type": "12V 9Ah battery blocks"
+   },
+   "images": [],
+   "short_description": "Vertiv Liebert ITA2 là dòng UPS chuyển đổi kép kỹ thuật số hoàn toàn dành cho công suất từ 5 đến 30kVA."
+  },
+  {
+   "code": "SATI-UPS-0016",
+   "official_url": "https://www.deltapowersolutions.com/en/mcis/1kva-3kva-single-phase-ups-rt-series-specifications.php",
+   "specs": {
+    "capacity_va": "3 kVA",
+    "capacity_w": "2.7 kW",
+    "input_voltage": "200/208/220/230/240 Vac",
+    "output_voltage": "200/208/220/230/240 Vac",
+    "runtime": "7 minutes typical",
+    "topology": "Online double-conversion",
+    "battery_type": "12V/9Ah sealed lead-acid battery",
+    "form_factor": "Tower/Rack"
+   },
+   "images": [],
+   "short_description": "Delta RT-3K là UPS online chuyển đổi kép công suất 3 kVA/2,7 kW với điện áp danh định 200/208/220/230/240 Vac."
+  },
+  {
+   "code": "SATI-UPS-0017",
+   "official_url": "https://www.deltapowersolutions.com/en/mcis/5kva-20kva-ups-rt-series-specifications.php",
+   "specs": {
+    "capacity_va": "5 kVA",
+    "capacity_w": "5 kW",
+    "input_voltage": "200/208/220/230/240 Vac",
+    "output_voltage": "200/208/220/230/240 Vac",
+    "runtime": "35.6 min (25% load, standard runtime model)",
+    "topology": "Online double-conversion",
+    "battery_type": "VRLA/Lithium-ion",
+    "form_factor": "Rack/Tower"
+   },
+   "images": [
+    "https://www.deltapowersolutions.com/media/images/products/Amplon-RT-5-10kVA-UPS-rear-veiw-emea-sea.jpg"
+   ],
+   "short_description": "Delta RT-5K là UPS online chuyển đổi kép công suất 5 kVA/5 kW với điện áp vào và ra danh định 200/208/220/230/240 Vac."
+  },
+  {
+   "code": "SATI-UPS-0020",
+   "official_url": "https://www.santak.com.cn/product/santak-tg-1000-500.html",
+   "specs": {
+    "capacity_va": "1000 VA",
+    "capacity_w": "600 W"
+   },
+   "images": [],
+   "short_description": "Santak TG1000 là UPS dự phòng công suất 1000 VA/600 W."
+  }
+ ]
+}

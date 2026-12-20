@@ -1,0 +1,280 @@
+{
+ "products": [
+  {
+   "code": "SATI-AVC-0001",
+   "official_url": "https://www.logitech.com/en-in/products/video-conferencing/room-solutions/rallybar.html",
+   "specs": {
+    "camera_resolution": "4K",
+    "field_of_view_deg": "90",
+    "zoom": "15x HD zoom",
+    "microphone_pickup_m": "7",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [
+    "https://resource.logitech.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/video-conferencing/rally-bar/buy/2026/gallery/rally-bar-front-angle-graphite-gallery-1.png?v=1",
+    "https://resource.logitech.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/video-conferencing/rally-bar/buy/gallery/rally-bar-graphite-05.png?v=1"
+   ],
+   "short_description": "Rally Bar là thanh video hội nghị tất-cả-trong-một cho phòng vừa đến lớn, tích hợp camera PTZ, loa và sáu micro beamforming."
+  },
+  {
+   "code": "SATI-AVC-0002",
+   "official_url": "https://www.logitech.com/en-in/products/video-conferencing/room-solutions/rallybarmini.html",
+   "specs": {
+    "camera_resolution": "4K",
+    "field_of_view_deg": "120",
+    "zoom": "4x HD digital zoom",
+    "microphone_pickup_m": "7",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [
+    "https://resource.logitech.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/video-conferencing/rally-bar-mini/buy/2026/gallery/rally-bar-mini-front-angle-graphite-gallery-1.png?v=1",
+    "https://resource.logitech.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/video-conferencing/rally-bar-mini/buy/2026/gallery/rally-bar-mini-3qtr-angle-graphite-gallery-4.png?v=1"
+   ],
+   "short_description": "Rally Bar Mini là thanh video hội nghị tất-cả-trong-một cho phòng nhỏ đến vừa, tích hợp camera PTZ, loa và sáu micro beamforming."
+  },
+  {
+   "code": "SATI-AVC-0003",
+   "official_url": "https://www.logitech.com/en-gb/products/video-conferencing/conference-cameras/rally-ultra-hd-ptz-camera.960-001227.html",
+   "specs": {
+    "camera_resolution": "4K",
+    "field_of_view_deg": "90",
+    "zoom": "15x HD zoom (5x optical, 3x digital)",
+    "connectivity": "USB",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [
+    "https://resource.logitech.com/content/dam/logitech/en/products/video-conferencing/rally/buy/rally-camera-gallery-1.png",
+    "https://resource.logitech.com/content/dam/logitech/en/products/video-conferencing/rally/buy/rally-camera-gallery-2.png"
+   ],
+   "short_description": "Rally Camera là camera PTZ độc lập với hệ thống hình ảnh Ultra-HD, zoom HD 15x và góc nhìn 90°."
+  },
+  {
+   "code": "SATI-AVC-0004",
+   "official_url": "https://www.logitech.com/en-us/products/video-conferencing/conference-cameras/meetup2.html",
+   "specs": {
+    "camera_resolution": "4K",
+    "field_of_view_deg": "120",
+    "zoom": "4x HD digital zoom",
+    "microphone_pickup_m": "7",
+    "connectivity": "USB, Wi-Fi, LAN",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [],
+   "short_description": "MeetUp 2 là thiết bị hội nghị tất-cả-trong-một cho không gian nhỏ, có camera 4K, góc nhìn 120° và sáu micro MEMS."
+  },
+  {
+   "code": "SATI-AVC-0005",
+   "official_url": "https://www.logitech.com/en-au/products/video-conferencing/accessories/mic-pod-for-rally.html",
+   "specs": {
+    "microphone_pickup_m": "4.5",
+    "platform_certification": "Microsoft Teams"
+   },
+   "images": [
+    "https://resource.logitech.com/w_320,h_204,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/video-conferencing/rally-mic-pod/rally-mic-pod-2026/mic-pod-for-rally-graphite-gallery-1.png"
+   ],
+   "short_description": "Rally Mic Pod là micro mở rộng dạng mô-đun với bốn micro đa hướng tạo tám chùm âm thanh, phạm vi thu 4,5 m."
+  },
+  {
+   "code": "SATI-AVC-0006",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a20",
+   "specs": {
+    "camera_resolution": "20MP, video 4K",
+    "field_of_view_deg": "120",
+    "microphone_pickup_m": "6",
+    "connectivity": "HDMI, Wi-Fi, LAN",
+    "platform_certification": "Microsoft Teams, Zoom"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20231030/20231030072705148f8b6131a403fa68081b04c36fcbf.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20231030/2023103007324446155239d3041f2a3093414c930cf3e.png"
+   ],
+   "short_description": "MeetingBar A20 là video bar tất cả trong một cho phòng họp nhỏ, tích hợp camera 20MP, micro 8 MEMS và loa."
+  },
+  {
+   "code": "SATI-AVC-0007",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a30",
+   "specs": {
+    "camera_resolution": "2 x 8MP, video 4K",
+    "field_of_view_deg": "120",
+    "zoom": "10x hybrid zoom (3.5x optical, 3x digital)",
+    "microphone_pickup_m": "6",
+    "connectivity": "HDMI, Wi-Fi, LAN",
+    "platform_certification": "Microsoft Teams, Zoom"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/other/20240613/202406130700011205e8685de4a2db88d4d02671cf027.webp"
+   ],
+   "short_description": "MeetingBar A30 là video bar tất cả trong một cho phòng họp vừa, dùng hệ thống camera kép 8MP với zoom hybrid 10x."
+  },
+  {
+   "code": "SATI-AVC-0008",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a40",
+   "specs": {
+    "camera_resolution": "2 x 48MP, 3840 × 2160",
+    "field_of_view_deg": "120",
+    "zoom": "6x digital zoom",
+    "microphone_pickup_m": "6",
+    "connectivity": "Wi-Fi, LAN",
+    "platform_certification": "Microsoft Teams, Zoom"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20240905/20240905084208707337.jpg",
+    "https://www.yealink.com/website-service/download/a40-sec1.jpg",
+    "https://www.yealink.com/website-service/download/a40-sec2.jpg"
+   ],
+   "short_description": "MeetingBar A40 là video bar tất cả trong một với hai camera 48MP, góc nhìn 120° và micro MEMS tích hợp."
+  },
+  {
+   "code": "SATI-AVC-0009",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-mvcs40",
+   "specs": {
+    "camera_resolution": "2 x 48MP",
+    "field_of_view_deg": "120",
+    "microphone_pickup_m": "6",
+    "connectivity": "Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20240618/20240618033157350ddf28f114058a6b13bd4c8b492c7.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20240401/2024040104174566025f41be247309f2cc3573b811492.png"
+   ],
+   "short_description": "MVC S40 là hệ thống Microsoft Teams Rooms cho phòng nhỏ đến vừa, gồm camera kép SmartVision 40 2 x 48MP và micro 8 MEMS."
+  },
+  {
+   "code": "SATI-AVC-0010",
+   "official_url": "https://www.yealink.com/en/product-detail/compatible-camera-uvc84",
+   "specs": {
+    "camera_resolution": "4K30",
+    "field_of_view_deg": "80",
+    "zoom": "36x HD zoom (12x optical, 3x digital)",
+    "connectivity": "USB"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20230904/202309040207442365d60c4414cb78b2cb14595cb35b7.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230904/20230904020741402c493d0ab40d1a29278a7a31c3a25.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230904/20230904020738686d22535224b3ca1a2a59ae9f76a74.png"
+   ],
+   "short_description": "UVC84 là camera PTZ USB 4K cho phòng vừa và lớn, có zoom quang 12x, zoom số 3x và góc nhìn 80°."
+  },
+  {
+   "code": "SATI-AVC-0011",
+   "official_url": "https://www.yealink.com/en/product-detail/compatible-camera-uvc86",
+   "specs": {
+    "camera_resolution": "4K",
+    "field_of_view_deg": "120",
+    "zoom": "20.4x HD zoom (12x optical, 1.7x digital)",
+    "connectivity": "USB, HDMI, LAN"
+   },
+   "images": [],
+   "short_description": "Yealink UVC86 là camera hội nghị 4K hai mắt (PTZ và toàn cảnh), hỗ trợ Auto Framing, Speaker Tracking và Presenter Tracking."
+  },
+  {
+   "code": "SATI-AVC-0012",
+   "official_url": "https://www.yealink.com/en/product-detail/conference-phone-cp965",
+   "specs": {
+    "microphone_pickup_m": "6",
+    "connectivity": "USB, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20220414/20220414064924349b648e3374d9793ddf84e56026f51.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220414/20220414075637838d8897c9a4479a980849021f521c2.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220414/202204140750145843de79cfa494393c0d8725108e478.png"
+   ],
+   "short_description": "Yealink CP965 là điện thoại hội nghị IP HD với mảng 13 micro thu âm 360° và màn hình cảm ứng 5 inch."
+  },
+  {
+   "code": "SATI-AVC-0013",
+   "official_url": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c08704960",
+   "specs": {
+    "camera_resolution": "4K UHD (3840 x 2160)",
+    "field_of_view_deg": "121",
+    "zoom": "5x digital",
+    "microphone_pickup_m": "4.57",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [],
+   "short_description": "Poly Studio X30 là video bar all-in-one với camera 4K UHD, góc nhìn rộng 121° và bốn micro MEMS."
+  },
+  {
+   "code": "SATI-AVC-0014",
+   "official_url": "https://www.hp.com/ie-en/products/accessories/product-details/product-specifications/2101738885",
+   "specs": {
+    "camera_resolution": "4K UHD (3840 x 2160)",
+    "field_of_view_deg": "121",
+    "zoom": "5x digital",
+    "microphone_pickup_m": "7.62",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [],
+   "short_description": "Poly Studio X50 là video bar all-in-one cho phòng họp cỡ vừa, tích hợp camera 4K và âm thanh hội nghị."
+  },
+  {
+   "code": "SATI-AVC-0015",
+   "official_url": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c08704988",
+   "specs": {
+    "camera_resolution": "4K UHD, 2 x 20 MP",
+    "field_of_view_deg": "120",
+    "zoom": "7.3x digital",
+    "microphone_pickup_m": "7.62",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [],
+   "short_description": "Poly Studio X70 là video bar all-in-one camera kép 4K 2 x 20 MP dành cho không gian họp lớn."
+  },
+  {
+   "code": "SATI-AVC-0016",
+   "official_url": "https://www.hp.com/us-en/poly/video-conferencing/usb/studio.html",
+   "specs": {
+    "camera_resolution": "4K UHD (3840 x 2160)",
+    "field_of_view_deg": "120",
+    "zoom": "5x digital",
+    "microphone_pickup_m": "4.5",
+    "connectivity": "USB, Wi-Fi, Bluetooth",
+    "platform_certification": "Microsoft Teams, Zoom, Google Meet"
+   },
+   "images": [],
+   "short_description": "Poly Studio USB là video bar USB với camera 4K góc nhìn 120°, micro tích hợp và loa."
+  },
+  {
+   "code": "SATI-AVC-0017",
+   "official_url": "https://communication.aver.com/model/cam520pro3",
+   "specs": {
+    "camera_resolution": "Ultra FHD",
+    "zoom": "36X total zoom",
+    "connectivity": "USB, HDMI, LAN"
+   },
+   "images": [],
+   "short_description": "AVer CAM520 Pro3 là camera hội nghị USB 3.1 cho phòng vừa và lớn, zoom tổng 36X và cảm biến Sony WDR."
+  },
+  {
+   "code": "SATI-AVC-0018",
+   "official_url": "https://communication.aver.com/model/cam550",
+   "specs": {
+    "camera_resolution": "4K",
+    "field_of_view_deg": "95",
+    "zoom": "24X total zoom (12X optical)",
+    "connectivity": "USB, HDMI, LAN"
+   },
+   "images": [],
+   "short_description": "AVer CAM550 là camera hội nghị PTZ hai ống kính 4K với ống kính AI góc nhìn 95° và zoom quang 12X."
+  },
+  {
+   "code": "SATI-AVC-0020",
+   "official_url": "https://www.maxhub.com/en/ucs15/",
+   "specs": {
+    "camera_resolution": "12MP, 3840 x 2160@30fps",
+    "field_of_view_deg": "120",
+    "zoom": "5x digital",
+    "connectivity": "USB, HDMI, Wi-Fi, LAN"
+   },
+   "images": [],
+   "short_description": "MAXHUB UC S15 là video bar all-in-one với camera 4K góc nhìn 120° và sáu micro MEMS."
+  }
+ ]
+}
