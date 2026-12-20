@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "code": "SATI-DCR-0004",
+      "official_url": "https://www.se.com/au/en/product/AP8886/apc-netshelter-metered-rack-pdu-0u-3ph-22kw-230v-32a-or-17-3kw-230v-24a-x30-c13-and-x12-c19-outlets-iec-309-3p+n+pe-cord",
+      "short_description": "Thanh nguồn PDU APC NetShelter Metered AP8886, 3 pha 230V 32A (22 kW), 0U, 30 ổ C13 và 12 ổ C19, đo dòng/áp/công suất từ xa qua card mạng.",
+      "specs": {
+        "pdu_type": "Metered",
+        "input_voltage": "230 V, 3 pha",
+        "rated_current_a": "32",
+        "connector": "Ra: 30× C13 + 12× C19; vào: IEC 309 3P+N+PE",
+        "management": "Đo lường từ xa qua Network Management Card (±3%)",
+        "mounting_type": "Gắn dọc tủ rack (Zero U)",
+        "rack_units": "0"
+      },
+      "images": [
+        "https://download.se.com/files?p_Doc_Ref=APC-EWAR-8V7T74_00&p_File_Type=rendition_369_jpg",
+        "https://download.se.com/files?p_Doc_Ref=SPD_EWAR-8V7LFZ_D_H&p_File_Type=rendition_369_jpg",
+        "https://download.se.com/files?p_Doc_Ref=SPD_EWAR-8V7M3Q_B_V&p_File_Type=rendition_369_jpg"
+      ]
+    },
+    {
+      "code": "SATI-DCR-0005",
+      "official_url": "https://www.se.com/id/en/product/AP8853/",
+      "short_description": "Thanh nguồn PDU APC NetShelter Metered AP8853, 1 pha 230V 32A (7,4 kW), 0U, 36 ổ C13 và 6 ổ C19, đo lường công suất từ xa.",
+      "specs": {
+        "pdu_type": "Metered",
+        "input_voltage": "230 V, 1 pha",
+        "rated_current_a": "32",
+        "capacity_w": "7400",
+        "connector": "Ra: 36× C13 + 6× C19; vào: IEC 309 2P+E",
+        "management": "Đo lường từ xa qua Network Management Card (±3%)",
+        "mounting_type": "Gắn dọc tủ rack (Zero U)",
+        "rack_units": "0"
+      },
+      "images": [
+        "https://download.se.com/files?p_Doc_Ref=SPD_LEAN-9A6SCZ_M_H&p_File_Type=rendition_1500_jpg",
+        "https://download.se.com/files?p_Doc_Ref=APC-EWAR-8EDV8A_00&p_File_Type=rendition_369_jpg",
+        "https://download.se.com/files?p_Doc_Ref=SPD_EWAR-8EDV8A_B_V&p_File_Type=rendition_369_jpg"
+      ]
+    },
+    {
+      "code": "SATI-DCR-0006",
+      "official_url": "https://www.se.com/hk/en/product/APDU9953/apc-rack-pdu-9000-switched-zerou-32a-230v-21-c13-3-c19/",
+      "short_description": "Thanh nguồn APC Rack PDU 9000 Switched APDU9953, 230V 32A, 0U, 21 ổ C13 và 3 ổ C19, bật/tắt và trình tự cấp nguồn từng ổ từ xa.",
+      "specs": {
+        "pdu_type": "Switched",
+        "input_voltage": "230 V",
+        "rated_current_a": "32",
+        "connector": "Ra: 21× C13 + 3× C19",
+        "management": "Giám sát và điều khiển từng ổ từ xa qua Network Management Card",
+        "mounting_type": "Gắn dọc tủ rack (Zero U)",
+        "rack_units": "0"
+      },
+      "images": [
+        "https://download.se.com/files?p_Doc_Ref=APDU9000_NMC_CLOSEUP_APP_FL_V&p_File_Type=rendition_1500_jpg",
+        "https://download.se.com/files?p_Doc_Ref=APDU9000_NETSHELTER_APP_FL_V&p_File_Type=rendition_369_jpg"
+      ]
+    },
+    {
+      "code": "SATI-DCR-0007",
+      "official_url": "https://www.se.com/za/en/product/AP9571A/rack-pdu-basic-1u-30a-208v-10c13/",
+      "short_description": "Thanh nguồn APC Rack PDU Basic dòng AP9571, gắn ngang 1U, 30A 208V, 10 ổ C13 (thông số theo trang AP9571A của hãng).",
+      "specs": {
+        "pdu_type": "Basic",
+        "input_voltage": "208 V",
+        "rated_current_a": "30",
+        "connector": "Ra: 10× C13",
+        "rack_units": "1",
+        "mounting_type": "Gắn ngang rack 1U"
+      },
+      "images": [
+        "https://download.se.com/files?p_Doc_Ref=SPD_MMAE-7UVSK6_B_H&p_File_Type=rendition_1500_jpg",
+        "https://download.se.com/files?p_Doc_Ref=APC-MMAE-7UVSK6_00&p_File_Type=rendition_369_jpg"
+      ]
+    },
+    {
+      "code": "SATI-DCR-0008",
+      "official_url": "https://www.se.com/my/en/product/ER6202/apc-easy-rack-42u-black-with-roof-castors-feet-4-brackets-and-side-panels-no-bottom-1991h-x-600w-x-1000d-mm",
+      "short_description": "Tủ rack APC Easy Rack ER6202 42U, màu đen, kích thước 1991 × 600 × 1000 mm, kèm nóc, bánh xe, chân tăng chỉnh, 4 thanh giá và vách hông (không đáy).",
+      "specs": {
+        "rack_units": "42",
+        "dimensions_mm": "1991 × 600 × 1000 (C × R × S)",
+        "color": "Đen",
+        "form_factor": "Tủ rack đứng 19\""
+      },
+      "images": [
+        "https://download.se.com/files?p_Doc_Ref=EASY_ER6282_FL_V&p_File_Type=rendition_369_jpg"
+      ]
+    },
+    {
+      "code": "SATI-DCR-0012",
+      "official_url": "https://www.vertiv.com/globalassets/shared/vertiv-geist-rpdu-br-en-emea-web_305837_0.pdf",
+      "short_description": "Dòng thanh nguồn rack Vertiv Geist (Basic, Monitored, Switched): module giám sát IMD thay nóng, ổ kết hợp C13/C19, đo công suất chính xác ±1%, chịu nhiệt tới 60°C (bản nhiệt độ cao), quản lý SNMPv3/SSH/HTTPS. Model cụ thể chọn theo cấu hình tủ.",
+      "specs": {
+        "pdu_type": "Basic / Monitored / Switched",
+        "connector": "Ổ kết hợp C13/C19 khóa U-Lock/P-Lock",
+        "management": "Gigabit Ethernet, SNMPv3, SSH, HTTP(S); daisy-chain; LCD tại chỗ",
+        "mounting_type": "Gắn dọc (0U) hoặc ngang"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-DCR-0013",
+      "official_url": "https://www.vertiv.com/en-asia/products-catalog/critical-power/uninterruptible-power-supplies-ups/vertiv-liebert-gxt5-ups-3000-10000va-208vac-ups/",
+      "short_description": "Dòng UPS online chuyển đổi kép Vertiv Liebert GXT5, dạng rack/tower chuyển đổi, công suất 3–20 kVA, hệ số công suất 0,9–1, hiệu suất tới 98% (ECO), pin thay nóng, khe card SNMP Intellislot.",
+      "specs": {
+        "topology": "Online double conversion",
+        "form_factor": "Rack/Tower chuyển đổi",
+        "battery_type": "VRLA, thay nóng; hỗ trợ tủ pin mở rộng",
+        "communication_protocol": "USB, RS-232; card Intellislot SNMP/Modbus/BACnet"
+      },
+      "images": [
+        "https://www.vertiv.com/4af508/globalassets/shared/gxt5-500lvrt2uxl_3-4-view-tower_liebert-gxt5-ups.jpg",
+        "https://www.vertiv.com/4a3986/globalassets/products/critical-power/uninterruptible-power-supplies-ups/vertiv-liebert-gxt5-ups-3000-20000va-208vac-ups/gxt5-ebc288vrt4u_top-front_liebert-gxt5-ups.jpg",
+        "https://www.vertiv.com/4a3919/globalassets/products/critical-power/uninterruptible-power-supplies-ups/vertiv-liebert-gxt5-ups-3000-20000va-208vac-ups/gxt5-15kmvrt11uxln_front.jpg"
+      ]
+    },
+    {
+      "code": "SATI-DCR-0025",
+      "official_url": "https://origin.chatsworth.com/teraframe",
+      "short_description": "Tủ rack Chatsworth TeraFrame cho trung tâm dữ liệu: tải tĩnh tới 1.360 kg, rộng 600/700/800 mm, cao 42U–52U, hỗ trợ giải pháp làm mát thụ động và quây kín lối đi (aisle containment).",
+      "specs": {
+        "max_load_kg": "1360 (tĩnh)",
+        "dimensions_mm": "Rộng 600/700/800",
+        "form_factor": "Tủ rack đứng 19\""
+      },
+      "images": []
+    }
+  ]
+}

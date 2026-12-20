@@ -1,0 +1,248 @@
+{
+  "products": [
+    {
+      "code": "SATI-SRV-0001",
+      "official_url": "https://www.delltechnologies.com/asset/de-de/products/servers/technical-support/poweredge-r260-spec-sheet.pdf",
+      "specs": {
+        "cpu": "1 x Intel Xeon E-2400 (tối đa 8 nhân) hoặc Intel Pentium G7400/G7400T",
+        "cpu_sockets": "1",
+        "memory": "4 khe DDR5 UDIMM ECC, tối đa 4400 MT/s",
+        "storage_bays": "Tối đa 2 x 3.5\" SAS/SATA hoặc 6 x 2.5\" hot-plug SAS/SATA",
+        "raid_controller": "HBA355i, PERC H355, PERC H755; BOSS-N1; S160",
+        "power_supply": "450 W Platinum hoặc 700 W Titanium (không dự phòng)",
+        "network_interface": "2 x 1GbE LOM + cổng iDRAC",
+        "rack_units": "1",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge R260 là máy chủ rack 1U một socket dùng Intel Xeon E-2400, 4 khe DDR5 và tối đa 6 ổ 2.5\" hot-plug."
+    },
+    {
+      "code": "SATI-SRV-0002",
+      "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r360-technical-guide.pdf",
+      "specs": {
+        "cpu": "1 x Intel Xeon E-2400 (tối đa 8 nhân) hoặc Intel Pentium",
+        "cpu_sockets": "1",
+        "memory": "4 khe DDR5 UDIMM ECC",
+        "max_memory_gb": "128",
+        "storage_bays": "Tối đa 8 x 2.5\" hoặc 4 x 3.5\" SAS/SATA",
+        "raid_controller": "PERC H355, H755, H355f, H755f, HBA355i; S160",
+        "power_supply": "2 nguồn dự phòng hot-swap 600 W Platinum hoặc 700 W Titanium",
+        "network_interface": "2 x 1GbE LOM",
+        "rack_units": "1",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge R360 là máy chủ rack 1U một socket Intel Xeon E-2400, tối đa 128 GB DDR5, 8 ổ 2.5\" và nguồn dự phòng hot-swap."
+    },
+    {
+      "code": "SATI-SRV-0003",
+      "official_url": "https://www.delltechnologies.com/asset/de-de/products/servers/technical-support/poweredge-r660xs-spec-sheet.pdf",
+      "specs": {
+        "cpu": "Tối đa 2 x Intel Xeon Scalable thế hệ 4/5 (tối đa 32 nhân/CPU)",
+        "cpu_sockets": "2",
+        "memory": "16 khe DDR5 RDIMM ECC, tối đa 5200 MT/s",
+        "max_memory_gb": "1536",
+        "storage_bays": "Trước: 4 x 3.5\" hoặc 8/10 x 2.5\" SAS/SATA/NVMe; sau: tối đa 2 x 2.5\"",
+        "raid_controller": "PERC H965i, H755, H755N, H355, HBA355i; BOSS-N1; S160",
+        "power_supply": "Nguồn dự phòng hot-swap 600–1800 W",
+        "network_interface": "2 x 1GbE LOM, tùy chọn OCP 3.0",
+        "rack_units": "1",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge R660xs là máy chủ rack 1U hai socket Intel Xeon Scalable thế hệ 4/5, 16 khe DDR5 (tối đa 1,5 TB) và tối đa 10 ổ 2.5\" NVMe/SAS/SATA."
+    },
+    {
+      "code": "SATI-SRV-0004",
+      "official_url": "https://www.delltechnologies.com/asset/de-ch/products/servers/technical-support/poweredge-r760xs-spec-sheet.pdf",
+      "specs": {
+        "cpu": "Tối đa 2 x Intel Xeon Scalable thế hệ 4/5 (tối đa 32 nhân/CPU)",
+        "cpu_sockets": "2",
+        "memory": "16 khe DDR5 RDIMM ECC, tối đa 5200 MT/s",
+        "max_memory_gb": "1536",
+        "storage_bays": "Trước: tối đa 12 x 3.5\" hoặc 16 x 2.5\" (+8 NVMe); sau: tối đa 2 x 2.5\"",
+        "raid_controller": "PERC H965i, H755, H755N, H355, HBA355i; BOSS-N1; S160",
+        "power_supply": "Nguồn dự phòng hot-swap 600–1800 W",
+        "network_interface": "2 x 1GbE LOM, tùy chọn OCP 3.0",
+        "rack_units": "2",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge R760xs là máy chủ rack 2U hai socket Intel Xeon Scalable thế hệ 4/5, 16 khe DDR5 (tối đa 1,5 TB) và tối đa 12 ổ 3.5\" hoặc 24 ổ 2.5\"."
+    },
+    {
+      "code": "SATI-SRV-0005",
+      "official_url": "https://www.delltechnologies.com/asset/de-de/products/servers/technical-support/poweredge-t160-spec-sheet.pdf",
+      "specs": {
+        "cpu": "1 x Intel Xeon 6300 / Xeon E-2400 (tối đa 8 nhân) hoặc Pentium G7400/G7400T",
+        "cpu_sockets": "1",
+        "memory": "4 khe DDR5 UDIMM ECC (tối đa 32 GB/khe), 4400 MT/s",
+        "storage_bays": "Tối đa 3 x 3.5\" SAS/SATA",
+        "raid_controller": "HBA355i, PERC H355, PERC H755; BOSS-N1; S160",
+        "power_supply": "300 W Bronze hoặc 500 W Platinum",
+        "network_interface": "2 x 1GbE LOM",
+        "form_factor": "Tower"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge T160 là máy chủ tháp nhỏ gọn một socket Intel Xeon E-2400/6300, 4 khe DDR5 và tối đa 3 ổ 3.5\"."
+    },
+    {
+      "code": "SATI-SRV-0006",
+      "official_url": "https://www.delltechnologies.com/asset/de-de/products/servers/technical-support/poweredge-t360-spec-sheet.pdf",
+      "specs": {
+        "cpu": "1 x Intel Xeon E-2400 (tối đa 8 nhân) hoặc Pentium G7400/G7400T",
+        "cpu_sockets": "1",
+        "memory": "4 khe DDR5 UDIMM ECC (tối đa 32 GB/khe), 4400 MT/s",
+        "storage_bays": "Tối đa 8 x 3.5\" SAS/SATA hoặc 8 x 2.5\" (qua adapter)",
+        "raid_controller": "HBA355i, PERC H355, PERC H755; BOSS-N1; S160",
+        "power_supply": "450 W Platinum; 600 W Platinum hoặc 700 W Titanium hot-swap dự phòng",
+        "network_interface": "2 x 1GbE LOM",
+        "form_factor": "Tower"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge T360 là máy chủ tháp 4.5U một socket Intel Xeon E-2400, 4 khe DDR5 và tối đa 8 ổ 3.5\", nguồn dự phòng tùy chọn."
+    },
+    {
+      "code": "SATI-SRV-0007",
+      "official_url": "https://www.delltechnologies.com/asset/de-ch/products/servers/technical-support/poweredge-r760-spec-sheet.pdf",
+      "specs": {
+        "cpu": "Tối đa 2 x Intel Xeon Scalable thế hệ 4 (56 nhân) hoặc thế hệ 5 (64 nhân)",
+        "cpu_sockets": "2",
+        "memory": "32 khe DDR5 RDIMM ECC, tối đa 5600 MT/s",
+        "max_memory_gb": "8192",
+        "storage_bays": "Trước: tối đa 12 x 3.5\", 24 x 2.5\" hoặc 16 x E3.S NVMe; sau: tối đa 4 x 2.5\"",
+        "raid_controller": "PERC H965i, H755, H755N, H355, HBA355i, H965e; BOSS-N1; S160",
+        "power_supply": "Nguồn dự phòng hot-swap 700–3200 W",
+        "network_interface": "Tùy chọn 2 x 1GbE LOM hoặc OCP 3.0",
+        "rack_units": "2",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Dell PowerEdge R760 là máy chủ rack 2U hai socket Intel Xeon Scalable thế hệ 4/5, 32 khe DDR5 (tối đa 8 TB) và tối đa 24 ổ 2.5\"."
+    },
+    {
+      "code": "SATI-SRV-0008",
+      "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50007009enw.html",
+      "short_description": "Máy chủ rack 1U một CPU HPE ProLiant DL20 Gen11 cho doanh nghiệp nhỏ và chi nhánh: Intel Xeon E-2400/6300, 4 khe DDR5 UDIMM, 4 cổng 1GbE tích hợp, khe PCIe 5.0.",
+      "specs": {
+        "cpu": "1× Intel Xeon E-2400 / Xeon 6300 hoặc Pentium G7400",
+        "cpu_sockets": "1",
+        "memory": "4 khe DDR5 UDIMM, tối đa 4800 MT/s",
+        "raid_controller": "Intel VROC SATA (RAID 0/1/5/10); tùy chọn HPE MR216i/MR408i Gen11",
+        "network_interface": "4 cổng 1GbE (Broadcom BCM5719) tích hợp; khe OCP 3.0",
+        "power_supply": "290 W tiêu chuẩn; tùy chọn Flex Slot 500/800/1000 W dự phòng",
+        "form_factor": "Rack 1U",
+        "rack_units": "1",
+        "storage": "2 LFF hoặc 4 SFF hot-plug (+2 SFF tùy chọn)"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-SRV-0009",
+      "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004315enw.html",
+      "short_description": "Máy chủ rack 1U một CPU HPE ProLiant DL320 Gen11, Intel Xeon Scalable thế hệ 4/5 (tối đa 60 nhân), 16 khe DDR5 (tối đa 2 TB), phù hợp ảo hóa và ứng dụng biên.",
+      "specs": {
+        "cpu": "1× Intel Xeon Scalable thế hệ 4/5, tối đa 60 nhân",
+        "cpu_sockets": "1",
+        "memory": "16 khe DDR5 RDIMM",
+        "max_memory_gb": "2048",
+        "raid_controller": "Intel VROC SATA; HPE MR/SR Gen11, NS204i-u boot",
+        "network_interface": "2 cổng 1GbE (Broadcom BCM5720) tích hợp; 1 khe OCP 3.0; 2 khe PCIe 5.0 x16",
+        "power_supply": "HPE Flex Slot 500–2000 W",
+        "form_factor": "Rack 1U",
+        "rack_units": "1",
+        "storage": "4 LFF, 8+2 SFF hoặc 12 LFF; tùy chọn 8 EDSFF"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-SRV-0010",
+      "official_url": "https://www.hpe.com/psnow/downloadDoc/a50004306enw.pdf",
+      "short_description": "Máy chủ rack 1U HPE ProLiant DL360 Gen11, hỗ trợ tối đa 2 CPU Intel Xeon Scalable thế hệ 4/5, 32 khe DIMM DDR5 (tối đa 8 TB), quản trị từ xa qua HPE iLO 6.",
+      "specs": {
+        "cpu": "Tối đa 2× Intel Xeon Scalable thế hệ 4/5 (tối đa 64 nhân/CPU)",
+        "cpu_sockets": "2",
+        "memory": "32 khe DIMM DDR5",
+        "max_memory_gb": "8192",
+        "raid_controller": "Intel VROC; HPE MR/SR Gen11",
+        "network_interface": "Khe OCP 3.0 (không có NIC tích hợp); cổng iLO 1GbE",
+        "power_supply": "HPE Flex Slot 500–2200 W, dự phòng",
+        "form_factor": "Rack 1U",
+        "rack_units": "1",
+        "storage": "Tối đa 20 EDSFF E3.S, hoặc 8+2 SFF, hoặc 4 LFF"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-SRV-0011",
+      "official_url": "https://www.hpe.com/psnow/downloadDoc/a50004307enw.pdf",
+      "short_description": "Máy chủ rack 2U HPE ProLiant DL380 Gen11 – dòng máy chủ đa dụng 2 CPU Intel Xeon Scalable thế hệ 4/5, 32 khe DDR5 (tối đa 8 TB), nhiều tùy chọn ổ đĩa SFF/LFF/EDSFF.",
+      "specs": {
+        "cpu": "Tối đa 2× Intel Xeon Scalable thế hệ 4/5 (tối đa 64 nhân/CPU)",
+        "cpu_sockets": "2",
+        "memory": "32 khe DIMM DDR5",
+        "max_memory_gb": "8192",
+        "raid_controller": "Intel VROC SATA/NVMe; HPE MR216i/MR408i/MR416i, SR932i-p Gen11",
+        "network_interface": "Khe OCP 3.0 hoặc card PCIe (không có LOM); cổng iLO 1GbE",
+        "power_supply": "HPE Flex Slot 800–2200 W, 1 hoặc 2 nguồn",
+        "form_factor": "Rack 2U",
+        "rack_units": "2",
+        "storage": "8/24 SFF (tối đa 30 SFF), 8/12 LFF (tối đa 16 LFF) hoặc tối đa 36 EDSFF"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-SRV-0012",
+      "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50007008enw.html",
+      "short_description": "Máy chủ tháp 4U một CPU HPE ProLiant ML30 Gen11 cho văn phòng nhỏ: Intel Xeon E-2400/6300, 4 khe DDR5 ECC (tối đa 128 GB), tối đa 8 ổ SFF hot-plug, 4 cổng 1GbE.",
+      "specs": {
+        "cpu": "1× Intel Xeon E-2400 / Xeon 6300 hoặc Pentium G7400 (tối đa 12 nhân)",
+        "cpu_sockets": "1",
+        "memory": "4 khe DDR5 UDIMM ECC",
+        "max_memory_gb": "128",
+        "raid_controller": "Intel VROC SATA (RAID 0/1/5/10); tùy chọn HPE MR216i/MR408i/MR416i",
+        "network_interface": "4 cổng 1GbE (Broadcom BCM5719) tích hợp",
+        "power_supply": "350 W hoặc Flex Slot 500/800/1000 W dự phòng",
+        "form_factor": "Tower 4U",
+        "storage": "8 SFF hot-plug hoặc 4 LFF"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-SRV-0013",
+      "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004308enw.html",
+      "short_description": "Máy chủ tháp HPE ProLiant ML350 Gen11 (4U, chuyển được sang rack 5U), 2 CPU Intel Xeon Scalable thế hệ 4/5, 32 khe DDR5 tối đa 8 TB, mở rộng tới 24 SFF.",
+      "specs": {
+        "cpu": "Tối đa 2× Intel Xeon Scalable thế hệ 4/5 (tối đa 64 nhân/CPU)",
+        "cpu_sockets": "2",
+        "memory": "32 khe DDR5 RDIMM",
+        "max_memory_gb": "8192",
+        "raid_controller": "Intel VROC SATA/NVMe; HPE MR216i/MR408i/MR416i, SR932i",
+        "network_interface": "Card OCP 3.0 hoặc PCIe; cổng iLO 1GbE",
+        "power_supply": "HPE Flex Slot 500–2200 W",
+        "form_factor": "Tower 4U (rack 5U với bộ chuyển đổi)",
+        "storage": "8 SFF hoặc 4 LFF; mở rộng tới 24 SFF / 12 LFF / 12 EDSFF"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-SRV-0014",
+      "official_url": "https://lenovopress.lenovo.com/ds0171",
+      "short_description": "Máy chủ rack 1U một CPU Lenovo ThinkSystem SR250 V3, Intel Xeon 6300/E-2400, 4 khe UDIMM DDR5 (tối đa 128 GB), tối đa 10 ổ 2.5\" hot-swap.",
+      "specs": {
+        "cpu": "1× Intel Xeon 6300 / E-2400, tối đa 8 nhân",
+        "cpu_sockets": "1",
+        "memory": "4 khe TruDDR5 UDIMM 5600 MHz ECC",
+        "max_memory_gb": "128",
+        "raid_controller": "Hỗ trợ RAID phần cứng hoặc HBA",
+        "network_interface": "2 cổng 1GbE tích hợp + 1 cổng quản trị 1GbE",
+        "power_supply": "300 W cố định hoặc 2 nguồn CRPS Titanium dự phòng",
+        "form_factor": "Rack 1U",
+        "rack_units": "1",
+        "storage": "4× 3.5\" SATA hoặc 8/10× 2.5\" hot-swap SAS/SATA; tùy chọn 2× M.2"
+      },
+      "images": []
+    }
+  ]
+}

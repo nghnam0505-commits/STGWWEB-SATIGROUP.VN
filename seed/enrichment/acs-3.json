@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "code": "SATI-ACS-0018",
+      "official_url": "https://docs.supremainc.com/en/device/xpass_2/product-specifications",
+      "short_description": "Đầu đọc thẻ RFID ngoài trời Suprema XPass 2: đọc EM/MIFARE/DESFire/FeliCa và thẻ di động NFC/BLE, chuẩn IP65/IP67 và IK08, hỗ trợ PoE, RS-485 (OSDP), Wiegand, lưu 200.000 người dùng.",
+      "specs": {
+        "reader_type": "RFID 125 kHz EM, 13.56 MHz MIFARE/DESFire/FeliCa; NFC/BLE (tùy model có HID Prox/iCLASS)",
+        "user_capacity": "200000",
+        "communication_protocol": "TCP/IP, RS-485 (OSDP V2), Wiegand vào/ra",
+        "poe_standard": "IEEE 802.3af",
+        "protection_rating": "IP65/IP67, IK08",
+        "power_supply": "12 VDC hoặc 24 VDC",
+        "mounting_type": "Gắn tường, ngoài trời"
+      },
+      "images": []
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "products": [
+    {
+      "code": "SATI-OFF-0009",
+      "official_url": "https://hp.com/lk-en/products/printers/product-details/35911612",
+      "short_description": "Máy in laser đen trắng HP LaserJet Pro 4003dn (2Z609A): tốc độ tới 40 trang/phút (A4), độ phân giải 1200 × 1200 dpi, cổng Gigabit Ethernet, in từ điện thoại qua HP Smart/AirPrint, công suất tới 80.000 trang/tháng.",
+      "specs": {
+        "print_technology": "Laser đen trắng",
+        "print_speed_ppm": "40 (A4)",
+        "interface": "USB 2.0, Gigabit Ethernet",
+        "connectivity": "HP Smart App, Apple AirPrint, Mopria"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-OFF-0015",
+      "official_url": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.html",
+      "short_description": "Máy trạm Lenovo ThinkStation P3 Tower (27 lít): Intel Core thế hệ 13 tới i9-13900K, chipset W680, tối đa 128 GB DDR5 ECC, hỗ trợ card NVIDIA RTX A5500, nguồn 80 PLUS Platinum tới 1100 W.",
+      "specs": {
+        "cpu": "Intel Core i3/i5/i7/i9 thế hệ 13 (tới i9-13900K)",
+        "memory": "4 khe DDR5-4800 UDIMM, hỗ trợ ECC",
+        "max_memory_gb": "128",
+        "storage": "Tối đa 6 ổ (3,5\"/2,5\"/M.2), RAID SATA/NVMe",
+        "power_supply": "500/750/1100 W, 80 PLUS Platinum",
+        "dimensions_mm": "180 × 370 × 415",
+        "form_factor": "Tower 27L"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-OFF-0017",
+      "official_url": "https://www.asus.com/laptops/for-work/expertbook/expertbook-b1-b1402-13th-gen-intel/",
+      "short_description": "Laptop doanh nghiệp ASUS ExpertBook B1 (B1402): màn hình 14\" NanoEdge, tới Intel Core i7 thế hệ 13, RAM tới 48 GB, SSD PCIe Gen 4 tới 2 TB, Wi-Fi 6E, cổng RJ45, đạt chuẩn độ bền MIL-STD 810H.",
+      "specs": {
+        "cpu": "Tới Intel Core i7 thế hệ 13",
+        "display": "14\" NanoEdge",
+        "memory": "Tới 48 GB",
+        "storage": "SSD M.2 NVMe PCIe Gen 4 tới 2 TB",
+        "connectivity": "Wi-Fi 6E; USB-C, USB-A, HDMI, RJ45"
+      },
+      "images": [
+        "https://dlcdnwebimgs.asus.com/gain/7ea8642c-5e5d-4f3f-9b2c-d80b1c2e21ed/",
+        "https://dlcdnwebimgs.asus.com/gain/4956de96-549b-453a-8bc6-c419e98a969b/w692",
+        "https://dlcdnwebimgs.asus.com/gain/8278cea6-079e-4bb1-9c72-c39611d25dc6/w800"
+      ]
+    },
+    {
+      "code": "SATI-OFF-0018",
+      "official_url": "https://asus.com/laptops/for-work/expertbook/expertbook-b5-b5404",
+      "short_description": "Laptop doanh nghiệp ASUS ExpertBook B5 (B5404): tới Intel Core Ultra 7 vPro, RAM DDR5 tới 64 GB, 2 SSD RAID tới 2 TB, vỏ kim loại từ 1,29 kg, 2 cổng Thunderbolt 4, pin tới 18 giờ, chuẩn MIL-STD-810H.",
+      "specs": {
+        "cpu": "Tới Intel Core Ultra 7 vPro",
+        "memory": "DDR5-5200, tới 64 GB (2 khe SO-DIMM)",
+        "storage": "2 SSD, RAID, tới 2 TB",
+        "connectivity": "2× Thunderbolt 4, HDMI 2.1, USB 3.2, RJ45",
+        "authentication_methods": "Vân tay, TPM 2.0; tùy chọn camera IR, đầu đọc smart card"
+      },
+      "images": [
+        "https://dlcdnwebimgs.asus.com/gain/ecf910e0-d9d4-4435-9f57-0ac5a77173be/w800"
+      ]
+    }
+  ]
+}

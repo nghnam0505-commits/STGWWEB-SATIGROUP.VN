@@ -1,0 +1,69 @@
+{
+  "products": [
+    {
+      "code": "SATI-MNE-0021",
+      "official_url": "https://www.chintglobal.com/global/en/products/low-voltage/iec/final-power-distribution/nxb-63h.html",
+      "short_description": "Dòng aptomat tép (MCB) CHINT NXB theo IEC/EN 60898-1, ví dụ NXB-63H: dòng định mức 1–63 A, 1P đến 4P, khả năng cắt 10 kA, đường cong B/C/D.",
+      "specs": {
+        "number_of_poles": "1P, 1P+N, 2P, 3P, 3P+N, 4P",
+        "breaking_capacity_ka": "10 (NXB-63H)",
+        "protection_curve": "B, C, D",
+        "voltage": "230/400 V AC",
+        "certification": "IEC/EN 60898-1",
+        "mounting_type": "Thanh DIN"
+      },
+      "images": [
+        "https://www.chintglobal.com/content/dam/chint/global/product-center/low-voltage/iec/final-power-distribution/mcb/nxb-63h/product-image/NXB-63H-C63-1P-MCB-2.png",
+        "https://www.chintglobal.com/content/dam/chint/global/product-center/low-voltage/iec/final-power-distribution/mcb/nxb-63h/product-image/NXB-63H-C63-2P-MCB-2.png"
+      ]
+    },
+    {
+      "code": "SATI-MNE-0022",
+      "official_url": "https://www.chintglobal.com/global/en/products/low-voltage/iec/secondary-power-distribution/nm8n.html",
+      "short_description": "Dòng aptomat khối (MCCB) CHINT NM8N theo IEC 60947: dòng định mức 16–1600 A, khả năng cắt tới 150 kA tại 415 V, bảo vệ nhiệt-từ hoặc điện tử, 1P–4P.",
+      "specs": {
+        "number_of_poles": "1P, 2P, 3P, 4P",
+        "breaking_capacity_ka": "Tới 150 (415 V)",
+        "protection_curve": "Nhiệt-từ hoặc điện tử",
+        "certification": "IEC 60947"
+      },
+      "images": [
+        "https://www.chintglobal.com/content/dam/chint/global/product-center/low-voltage/iec/secondary-power-distribution/mccb/nm8n/product-image/new/NM8N-125S%204P-MCCB-1.png"
+      ]
+    },
+    {
+      "code": "SATI-MNE-0023",
+      "official_url": "https://www.legrand.com/ecatalogue/en/catalog/products/mcb-dx3-10000a-3-pole-6a-curve-409495",
+      "short_description": "Dòng aptomat tép (MCB) Legrand DX³ theo EN/IEC 60898-1, ví dụ DX³ 409495: 3P 6 A đường cong D, khả năng cắt 10 kA tại 400 V (Icu 16 kA theo IEC 60947-2), rộng 3 module.",
+      "specs": {
+        "rated_current_a": "6 (409495)",
+        "number_of_poles": "3P",
+        "protection_curve": "D",
+        "breaking_capacity_ka": "10 (400 V, EN 60898)",
+        "voltage": "400 V AC",
+        "certification": "EN/IEC 60898-1, IEC 60947-2",
+        "mounting_type": "Thanh DIN, 3 module"
+      },
+      "images": [
+        "https://www.legrand.com/ecatalogue/sites/g/files/ocwmcr1676/files/ecat_assets/10-11-2023/14-00/LG-409495-WEB-R.jpg"
+      ]
+    },
+    {
+      "code": "SATI-MNE-0024",
+      "official_url": "https://www.legrand.com/ecatalogue/en/catalog/products/dpx3250-thermal-magnetic-release-circuit-breaker-3-poles-160a-and-breaking-capacity-36ka-420237",
+      "short_description": "Dòng aptomat khối Legrand DPX³ theo EN/IEC 60947-2, ví dụ DPX³250 3P 160 A: khả năng cắt 36 kA tại 400 V, bảo vệ nhiệt-từ chỉnh được, lắp thanh DIN hoặc tấm trong tủ XL³.",
+      "specs": {
+        "rated_current_a": "160 (DPX³250 – 420237)",
+        "number_of_poles": "3P",
+        "breaking_capacity_ka": "36 (400 V)",
+        "protection_curve": "Nhiệt-từ chỉnh được (0,8–1×In; 5–10×In)",
+        "voltage": "220–690 V AC",
+        "protection_rating": "IP30",
+        "certification": "EN/IEC 60947-2"
+      },
+      "images": [
+        "https://www.legrand.com/ecatalogue/sites/g/files/ocwmcr1676/files/ecat_assets/10-11-2023/13-30/420237-LEGRAND-1000.jpg"
+      ]
+    }
+  ]
+}

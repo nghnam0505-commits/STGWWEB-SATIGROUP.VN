@@ -1,0 +1,262 @@
+{
+  "products": [
+    {
+      "code": "SATI-NET-0002",
+      "official_url": "https://router.ru/upload/iblock/1e7/lae5hauzwr46s9rr64chrdmifo6tfv1a.pdf",
+      "short_description": "Switch Layer 2 smart managed Ruijie RG-S1920-24GT4SFP: 24 cổng Gigabit, 4 cổng SFP (2 combo), không quạt, quản lý Web/Ruijie Cloud. Nguồn: datasheet RG-S1920 của Ruijie.",
+      "specs": {
+        "number_of_ports": "28",
+        "port_speed": "24× 10/100/1000 RJ45",
+        "uplink": "4× 1G SFP (2 combo)",
+        "switching_capacity_gbps": "56",
+        "layer": "L2",
+        "management": "Smart managed (Web, Ruijie Cloud, CLI, SNMP)",
+        "input_voltage": "100–240 V AC",
+        "dimensions_mm": "440 × 189 × 43.6",
+        "form_factor": "Rack 1U"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-NET-0004",
+      "official_url": "https://reyee.ruijie.com/en-global/products/reyee-switch/smart-cctv-switch/es228gsp",
+      "short_description": "Switch PoE Reyee RG-ES228GS-P cho hệ thống camera: 24 cổng Gigabit PoE+ (tổng 370 W), 2 cổng Gigabit RJ45 và 2 cổng SFP uplink, quản lý qua Ruijie Cloud.",
+      "specs": {
+        "number_of_ports": "28",
+        "port_speed": "26× 10/100/1000 RJ45",
+        "uplink": "2× 1G SFP",
+        "poe_standard": "IEEE 802.3af/at",
+        "poe_budget_w": "370",
+        "switching_capacity_gbps": "56",
+        "layer": "L2",
+        "management": "Smart managed (Ruijie Cloud)",
+        "form_factor": "Rack 1U"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-01-05/738c0fbe9bfe4118b8fc9c2ee14764eb.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-01-05/65cf6e6c708a44a29499931232099f11.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-01-05/d3f40f850c614c3fb06c62bac33d3a62.png"
+      ]
+    },
+    {
+      "code": "SATI-NET-0005",
+      "official_url": "https://www.ruijie.com/vi-vn/products/switches/campus-switches/rg-s2910-24gt4xs-up-h",
+      "short_description": "Switch PoE quản lý Ruijie RG-S2910-24GT4XS-UP-H: 24 cổng Gigabit hỗ trợ PoE/PoE+/802.3bt, 4 cổng uplink 10G SFP+, định tuyến tĩnh/RIP/OSPF, quản lý qua Ruijie Cloud.",
+      "specs": {
+        "number_of_ports": "28",
+        "port_speed": "24× 10/100/1000 RJ45",
+        "uplink": "4× 10G SFP+",
+        "poe_standard": "IEEE 802.3af/at/bt",
+        "switching_capacity_gbps": "128",
+        "layer": "L2+",
+        "management": "Managed (SNMP, CLI, Web, SSH, Ruijie Cloud)",
+        "input_voltage": "100–240 V AC",
+        "dimensions_mm": "440 × 260 × 44",
+        "form_factor": "Rack 1U"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-NET-0006",
+      "official_url": "https://www.ruijie.com/th-th/products/switches/campus-switches/rg-s5750c-48gt4xs-h",
+      "short_description": "Switch Layer 3 Ruijie RG-S5750C-48GT4XS-H: 48 cổng Gigabit, 4 cổng 10G SFP+, 2 khe mở rộng, xếp chồng VSU tới 9 thiết bị, nguồn dự phòng 1+1.",
+      "specs": {
+        "number_of_ports": "52",
+        "port_speed": "48× 10/100/1000 RJ45",
+        "uplink": "4× 10G SFP+ + 2 khe mở rộng",
+        "switching_capacity_gbps": "256",
+        "layer": "L3",
+        "management": "Managed (CLI, SNMP v1/v2c/v3, Web, Ruijie Cloud)",
+        "power_supply": "Module nguồn dự phòng 1+1 hot-swap, tối đa 140 W",
+        "dimensions_mm": "440 × 300 × 44",
+        "form_factor": "Rack 1U"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-09-25/9abe3e2ef5bb4fe0b308ea5b0fe029eb.webp",
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-09-25/25fda42976ff471ca9aabbf0894cc8d4.webp",
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-09-25/7cecfdaa2d6f47c19138b53cc374c81c.webp"
+      ]
+    },
+    {
+      "code": "SATI-NET-0007",
+      "official_url": "https://www.ruijie.com/products/switches/campus-switches/rg-s6120-20xs4vs2qxs",
+      "short_description": "Switch Layer 3 lõi/tập trung Ruijie RG-S6120-20XS4VS2QXS: 20 cổng 10G SFP+, 4 cổng 25G SFP28, 2 cổng 40G QSFP+, xếp chồng VSU tới 4 thiết bị, nguồn dự phòng 1+1.",
+      "specs": {
+        "number_of_ports": "26",
+        "port_speed": "20× 10G SFP+, 4× 25G SFP28",
+        "uplink": "2× 40G QSFP+",
+        "switching_capacity_gbps": "912",
+        "layer": "L3",
+        "management": "Managed",
+        "power_supply": "2 module nguồn 150 W, dự phòng 1+1",
+        "dimensions_mm": "440 × 330 × 43.6",
+        "form_factor": "Rack 1U",
+        "rack_units": "1"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-04-23/60fdafed7fa6465181568bb5a497e280.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-05-14/dc5ba08adc3a42db863e815ae4386520.webp",
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-04-23/c9a2aae454584320837df5e5355c76a9.png"
+      ]
+    },
+    {
+      "code": "SATI-NET-0009",
+      "official_url": "https://www.ruijie.com/de-de/products/wireless/indoor-access-points/rg-ap820-l-v2",
+      "short_description": "Access point Wi-Fi 6 Ruijie RG-AP820-L(V2) băng tần kép, tốc độ tới 2,402 Gbps, 4 luồng MU-MIMO, cấp nguồn PoE 802.3af, quản lý qua Ruijie Cloud.",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6 (802.11ax)",
+        "port_speed": "1× 10/100/1000 RJ45",
+        "poe_standard": "IEEE 802.3af",
+        "concurrent_users": "1024 (khuyến nghị 120)",
+        "management": "Ruijie Cloud, Web, SNMP; chế độ Fat/Fit/Cloud",
+        "dimensions_mm": "153 × 193 × 26",
+        "mounting_type": "Gắn trần/tường"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/background/other/2025-09-15/20250908-172538-20250915-164848.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-09-28/f9a357f40b8849849c6ee94ee6a73349.webp",
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-01-02/785ebffc5f454c2fa2db6273d696780e.webp"
+      ]
+    },
+    {
+      "code": "SATI-NET-0010",
+      "official_url": "https://www.ruijie.com/products/wireless/indoor-access-points/rg-ap840-l",
+      "short_description": "Access point Wi-Fi 6 mật độ cao Ruijie RG-AP840-L: tốc độ tới 5,378 Gbps, 6 luồng, cổng uplink 5G, cấp nguồn PoE 802.3at/bt, quản lý qua Ruijie Cloud.",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6 (802.11ax)",
+        "port_speed": "1× 5GBASE-T, 1× 5GE SFP/RJ45 combo, 1× 1GbE",
+        "poe_standard": "IEEE 802.3af/at/bt (tối đa 40 W)",
+        "concurrent_users": "1024 (khuyến nghị 150)",
+        "management": "Ruijie Cloud, Web, SNMP; chế độ Fat/Fit/Cloud",
+        "dimensions_mm": "230 × 230 × 51",
+        "mounting_type": "Gắn trần/tường"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/669bcfe4f5084ddda8b3cbdc7307a36e.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/daa05cd57d374ac5a09882658c573d88.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/a159f7858b07499da4a4fc19c541682f.png"
+      ]
+    },
+    {
+      "code": "SATI-NET-0011",
+      "official_url": "https://reyee.ruijie.com/en-global/products/reyee-router/eg-series/rg-eg105g-v2",
+      "short_description": "Router cân bằng tải Reyee RG-EG105G: 5 cổng Gigabit, dual WAN, thông lượng 600 Mbps, khuyến nghị 100 người dùng, hỗ trợ VPN IPsec/OpenVPN/L2TP, quản lý qua app Reyee.",
+      "specs": {
+        "number_of_ports": "5",
+        "port_speed": "5× 10/100/1000 RJ45 (hỗ trợ 2 WAN)",
+        "concurrent_users": "100",
+        "management": "Ruijie Cloud, app Reyee",
+        "dimensions_mm": "206.5 × 108.5 × 28",
+        "mounting_type": "Để bàn"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/4-15/202241542287413.png",
+        "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/4-15/20224154252470.png",
+        "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/4-15/202241542802416.png"
+      ]
+    },
+    {
+      "code": "SATI-NET-0012",
+      "official_url": "https://reyee.ruijie.com/en-global/products/reyee-router/eg-series/rg-eg210g-p",
+      "short_description": "Router PoE Reyee RG-EG210G-P: 10 cổng Gigabit với 8 cổng PoE+ (70 W), thông lượng 600 Mbps, khuyến nghị 200 người dùng, VPN IPsec/OpenVPN, quản lý cloud miễn phí.",
+      "specs": {
+        "number_of_ports": "10",
+        "port_speed": "10× 10/100/1000 RJ45",
+        "poe_standard": "PoE+ (8 cổng)",
+        "poe_budget_w": "70",
+        "concurrent_users": "200",
+        "management": "Ruijie Cloud, app Reyee",
+        "dimensions_mm": "202 × 108 × 28",
+        "mounting_type": "Để bàn"
+      },
+      "images": [
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-11-05/09e5892e04e44859b9d35e2f0395ec82.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-11-05/d7167b84adf043ce8661ce22a8797d04.png",
+        "https://eo-sgp-cos.ruijie.com/background/other/2024-11-05/1061ab4e713b4817882583b55258e2fb.png"
+      ]
+    },
+    {
+      "code": "SATI-NET-0013",
+      "official_url": "https://reyee.ruijie.com/en-global/products/reyee-router/eg-series/rg-eg406xs/",
+      "short_description": "Router cloud Reyee RG-EG406XS: 5 cổng 2.5G và 1 cổng 10G SFP+, thông lượng tới 3,5 Gbps (Turbo), khuyến nghị 400 người dùng, tối đa 100 tunnel IPsec.",
+      "specs": {
+        "number_of_ports": "6",
+        "port_speed": "5× 2.5GBASE-T",
+        "uplink": "1× 10G SFP+",
+        "concurrent_users": "400",
+        "management": "Ruijie Cloud",
+        "dimensions_mm": "202 × 108 × 28",
+        "mounting_type": "Để bàn hoặc rack 1U"
+      },
+      "images": [
+        "https://open-singapore-1312056779.cos.accelerate.myqcloud.com/RG-EG406XS/RJ-img/xs01.webp",
+        "https://open-singapore-1312056779.cos.accelerate.myqcloud.com/RG-EG406XS/RJ-img/xs02.webp",
+        "https://open-singapore-1312056779.cos.accelerate.myqcloud.com/RG-EG406XS/RJ-img/xs03.webp"
+      ]
+    },
+    {
+      "code": "SATI-NET-0015",
+      "official_url": "https://www.cisco.com/c/en/us/products/collateral/switches/business-350-series-managed-switches/datasheet-c78-744156.html",
+      "specs": {
+        "layer": "L3",
+        "management": "Managed",
+        "number_of_ports": "28",
+        "port_speed": "1G",
+        "poe_standard": "802.3af, 802.3at",
+        "poe_budget_w": "195",
+        "uplink": "4 x Gigabit SFP",
+        "switching_capacity_gbps": "56",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Cisco CBS350-24P-4G là switch quản lý 24 cổng Gigabit PoE+ (ngân sách 195 W) kèm 4 cổng SFP Gigabit, năng lực chuyển mạch 56 Gbps."
+    },
+    {
+      "code": "SATI-NET-0016",
+      "official_url": "https://www.cisco.com/c/en/us/products/collateral/switches/business-350-series-managed-switches/datasheet-c78-744156.html",
+      "specs": {
+        "layer": "L3",
+        "management": "Managed",
+        "number_of_ports": "52",
+        "port_speed": "1G",
+        "uplink": "4 x Gigabit SFP",
+        "switching_capacity_gbps": "104",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Cisco CBS350-48T-4G là switch quản lý 48 cổng Gigabit RJ-45 kèm 4 cổng SFP Gigabit, năng lực chuyển mạch 104 Gbps."
+    },
+    {
+      "code": "SATI-NET-0017",
+      "official_url": "https://www.cisco.com/c/en/us/products/collateral/switches/business-350-series-managed-switches/datasheet-c78-744156.html",
+      "specs": {
+        "layer": "L3",
+        "management": "Managed",
+        "number_of_ports": "52",
+        "port_speed": "1G",
+        "poe_standard": "802.3af, 802.3at",
+        "poe_budget_w": "370",
+        "uplink": "4 x Gigabit SFP",
+        "switching_capacity_gbps": "104",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Cisco CBS350-48P-4G là switch quản lý 48 cổng Gigabit PoE+ (ngân sách 370 W) kèm 4 cổng SFP Gigabit, năng lực chuyển mạch 104 Gbps."
+    },
+    {
+      "code": "SATI-NET-0018",
+      "official_url": "https://www.cisco.com/c/en/us/products/collateral/switches/business-350-series-managed-switches/datasheet-c78-744156.html",
+      "specs": {
+        "layer": "L3",
+        "management": "Managed",
+        "number_of_ports": "28",
+        "port_speed": "1G, 10G",
+        "uplink": "4 x 10 Gigabit SFP+",
+        "switching_capacity_gbps": "128",
+        "form_factor": "Rack"
+      },
+      "images": [],
+      "short_description": "Cisco CBS350-24T-4X là switch quản lý 24 cổng Gigabit RJ-45 kèm 4 cổng SFP+ 10G, năng lực chuyển mạch 128 Gbps."
+    }
+  ]
+}
