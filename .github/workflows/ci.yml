@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: satigroup
+          POSTGRES_PASSWORD: satigroup
+          POSTGRES_DB: satigroup
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U satigroup"
+          --health-interval 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgres://satigroup:satigroup@localhost:5432/satigroup
+      PAYLOAD_SECRET: ci-only-secret-not-used-anywhere-else
+      NEXT_PUBLIC_SERVER_URL: http://localhost:3000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.5
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Bật extension PostgreSQL
+        run: psql "$DATABASE_URL" -c "CREATE EXTENSION IF NOT EXISTS unaccent; CREATE EXTENSION IF NOT EXISTS pg_trgm;"
+      - name: Lint
+        run: pnpm lint
+      - name: Type check
+        run: pnpm typecheck
+      - name: Test (unit + tích hợp DB)
+        run: pnpm test:int
+      - name: Kiểm tra migration chạy được trên database trống
+        run: |
+          psql "$DATABASE_URL" -c "CREATE DATABASE migcheck"
+          DATABASE_URL=postgres://satigroup:satigroup@localhost:5432/migcheck pnpm migrate
+      - name: Build
+        run: pnpm build
