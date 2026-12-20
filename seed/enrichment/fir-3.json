@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "code": "SATI-FIR-0001",
+      "official_url": "https://www.tsr.co.th/downloads/Bosch_FPA5000.pdf",
+      "short_description": "Tủ báo cháy địa chỉ dạng module Bosch FPA-5000 (Modular Fire Panel 5000): module vòng LSN tới 254 thiết bị/vòng, màn hình cảm ứng 5,7\", kết nối mạng CAN ngang hàng và Ethernet/OPC tới hệ thống BIS.",
+      "specs": {
+        "system_type": "Địa chỉ (LSN), dạng module",
+        "display": "Màn hình cảm ứng 5,7\" kèm bàn phím",
+        "communication_protocol": "CAN bus ngang hàng; Ethernet/OPC tới BIS"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-FIR-0002",
+      "official_url": "https://cdn.commerce.boschsecurity.com/public/documents/FAP_425_Data_sheet_enUS_120740678155.pdf",
+      "short_description": "Đầu báo khói quang địa chỉ Bosch FAP-425-O (dòng 420/425, LSN improved), tự động đặt địa chỉ, vùng bảo vệ 120 m², điện áp 15–33 VDC.",
+      "specs": {
+        "system_type": "Địa chỉ LSN improved",
+        "input_voltage": "15–33 VDC",
+        "protection_rating": "IP41 (IP43 với phụ kiện)",
+        "dimensions_mm": "Ø 99,5 × 52 (không đế)",
+        "certification": "VdS"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-FIR-0003",
+      "official_url": "https://cdn.commerce.boschsecurity.com/public/documents/FAP_425_Data_sheet_enUS_120740678155.pdf",
+      "short_description": "Đầu báo đa cảm biến Bosch FAP-425-DOTC thuộc dòng FAP-425 (LSN improved): kết hợp cảm biến quang kép, nhiệt và hóa học (CO) để giảm báo giả; vùng bảo vệ 120 m², điện áp 15–33 VDC.",
+      "specs": {
+        "system_type": "Địa chỉ LSN improved",
+        "input_voltage": "15–33 VDC",
+        "protection_rating": "IP41 (IP43 với phụ kiện)",
+        "dimensions_mm": "Ø 99,5 × 52 (không đế)"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-FIR-0004",
+      "official_url": "https://cdn.commerce.boschsecurity.com/public/documents/AVENAR_panel_2000_Data_sheet_enUS_82034422283.pdf",
+      "short_description": "Tủ trung tâm báo cháy địa chỉ Bosch AVENAR panel 2000: tới 4 vòng LSN (1016 thiết bị), màn hình cảm ứng màu 7\", kết nối mạng tới 32 nút (bản Premium), đạt CE, VdS.",
+      "specs": {
+        "system_type": "Địa chỉ (LSN improved)",
+        "loops": "4",
+        "display": "Màn hình cảm ứng màu 7\" 800×480",
+        "input_voltage": "100–240 VAC",
+        "battery_type": "Ắc quy 12 V 24–45 Ah",
+        "certification": "CE, VdS",
+        "dimensions_mm": "638 × 440 × 149 (gắn tường)"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-FIR-0012",
+      "official_url": "https://buildings.honeywell.com/us/en/products/by-category/fire-life-safety/control-panels/fire-alarm-control-panels/nfs2-3030-intelligent-fire-alarm-control-panel",
+      "short_description": "Tủ báo cháy địa chỉ thông minh Notifier NFS2-3030 (dòng ONYX): 1–10 vòng SLC, tối đa 3.180 thiết bị địa chỉ, màn hình LCD 640 ký tự, đạt UL 864, FM, ULC.",
+      "specs": {
+        "system_type": "Địa chỉ thông minh",
+        "loops": "10",
+        "user_capacity": "3180",
+        "display": "LCD 640 ký tự",
+        "certification": "UL 864, UL 1076, ULC-S527, FM, CSFM"
+      },
+      "images": [
+        "https://honeywell.scene7.com/is/image/Honeywell65/hbt-fire-nfs2-3030-cpu2-3030nd-primaryimage"
+      ]
+    },
+    {
+      "code": "SATI-FIR-0013",
+      "official_url": "https://buildings.honeywell.com/us/en/products/by-category/fire-life-safety/control-panels/fire-alarm-control-panels/nfs-320-intelligent-addressable-fire-alarm-control-panel",
+      "short_description": "Tủ báo cháy địa chỉ Notifier NFS-320 (dòng ONYX): lập trình tại chỗ, khung tháo rời dễ lắp đặt, kết nối mạng NOTI-FIRE-NET/ONYXWorks (tới 200 nút), tùy chọn bộ truyền tin IP/GSM.",
+      "specs": {
+        "system_type": "Địa chỉ thông minh",
+        "communication_protocol": "NOTI-FIRE-NET, ONYXWorks; tùy chọn IP/GSM"
+      },
+      "images": [
+        "https://honeywell.scene7.com/is/image/Honeywell65/hbt-fire-nfs-320-fire-alarm-control-panel-primaryimage"
+      ]
+    },
+    {
+      "code": "SATI-FIR-0019",
+      "official_url": "https://buildings.honeywell.com/us/en/products/by-category/control-panels/building-controls/plant-and-integration-controllers/ciper-model-50-controller",
+      "short_description": "Bộ điều khiển BMS Honeywell CIPer Model 50 cho điều khiển thiết bị trung tâm và tích hợp hệ thống, nền tảng Niagara N4, BACnet IP/MS-TP, mở rộng tới 2.500 điểm.",
+      "specs": {
+        "communication_protocol": "BACnet IP, BACnet MS/TP (ANSI/ASHRAE 135-2012)",
+        "platform_certification": "Niagara N4 Framework",
+        "user_capacity": "2500"
+      },
+      "images": [
+        "https://honeywell.scene7.com/is/image/Honeywell65/hbt-BMS-P1923486-primaryimage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "products": [
+    {
+      "code": "SATI-CAB-0006",
+      "official_url": "https://www.commscope.com/product-type/cables/twisted-pair-cables/category-6-cables/1071e",
+      "short_description": "Cáp mạng CommScope SYSTIMAX GigaSPEED XL 1071E Cat6 U/UTP 4 đôi, lõi đồng đặc 23 AWG, băng thông tới 300 MHz, hỗ trợ PoE IEEE 802.3bt, đạt ANSI/TIA-568.2-D và ISO/IEC 11801 Class E.",
+      "specs": {
+        "cable_category": "Cat6",
+        "shielding": "U/UTP",
+        "jacket": "PVC (CMR/CMG)",
+        "material": "Đồng đặc 23 AWG",
+        "certification": "ANSI/TIA-568.2-D, ISO/IEC 11801 Class E, EN 50288-6-1"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-CAB-0007",
+      "official_url": "https://www.commscope.com/product-type/cables/twisted-pair-cables/category-6a-cables/2091b",
+      "short_description": "Cáp mạng CommScope SYSTIMAX GigaSPEED X10D 2091B Cat6A U/UTP, lõi đồng đặc 23 AWG, băng thông tới 550 MHz, hỗ trợ PoE IEEE 802.3bt, đạt ANSI/TIA-568.2-D và ISO/IEC 11801 Class EA.",
+      "specs": {
+        "cable_category": "Cat6A",
+        "shielding": "U/UTP",
+        "jacket": "PVC (CMP/FT6)",
+        "material": "Đồng đặc 23 AWG",
+        "certification": "ANSI/TIA-568.2-D, ISO/IEC 11801 Class EA"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-CAB-0010",
+      "official_url": "https://panduit.com/content/dam/panduit/en/website/landing-pages/documents/tx6000-utp-copper-cable-ww-cosp141.pdf",
+      "short_description": "Cáp mạng Panduit TX6000 Cat6 UTP: lõi đồng đặc 23 AWG, vỏ PVC chống cháy, đạt hiệu năng kênh tới 250 MHz (kiểm tra tới 550 MHz), hỗ trợ PoE 802.3af/at.",
+      "specs": {
+        "cable_category": "Cat6",
+        "shielding": "UTP",
+        "jacket": "PVC chống cháy (UL 1685)",
+        "material": "Đồng đặc 23 AWG",
+        "certification": "ANSI/TIA-568-C.2, ISO/IEC 11801 Class E"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-CAB-0011",
+      "official_url": "https://www.panduit.com/content/dam/panduit/en/website/landing-pages/documents/tx6a-sd-10gig-utp-patch-cords-matrix-technology-cosp300-ww-eng.pdf",
+      "short_description": "Hệ thống cáp đồng Panduit TX6A 10Gig Cat6A UTP với công nghệ MaTriX, hỗ trợ 10GBASE-T, PoE 802.3af/at, đạt ANSI/TIA-568-C.2 Cat6A và ISO 11801 Class EA.",
+      "specs": {
+        "cable_category": "Cat6A",
+        "shielding": "UTP",
+        "certification": "ANSI/TIA-568-C.2, ISO 11801 Class EA"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-CAB-0018",
+      "official_url": "https://www.legrand.com.au/en/catalog/products/legrand-lcs3-cat6-rj45-keystone-lcs-jack-black-033181",
+      "short_description": "Nhân mạng Legrand LCS³ Cat6 RJ45 dạng keystone UTP (mã 033181), lắp kiểu snap-in, hỗ trợ Gigabit Ethernet.",
+      "specs": {
+        "cable_category": "Cat6",
+        "shielding": "UTP",
+        "connector": "RJ45 keystone",
+        "color": "Đen (033181)"
+      },
+      "images": [
+        "https://assets.legrand.com/pim/PHOTOS-WEB/LEGRAND/03/033181-LEGRAND-1000.jpg"
+      ]
+    },
+    {
+      "code": "SATI-CAB-0023",
+      "official_url": "https://mikrotik.com/product/s_rj10",
+      "short_description": "Module MikroTik S+RJ10 chuyển cổng SFP+ thành cổng đồng RJ45, hỗ trợ tốc độ 10M đến 10G, khoảng cách tới 100 m qua cáp Cat6.",
+      "specs": {
+        "form_factor": "SFP+",
+        "connector": "RJ45",
+        "port_speed": "10M/100M/1G/2.5G/5G/10G",
+        "length_m": "Tới 100 (Cat6)"
+      },
+      "images": [
+        "https://cdn.mikrotik.com/web-assets/rb_images/1351_lg.webp",
+        "https://cdn.mikrotik.com/web-assets/rb_images/1351_tm.webp"
+      ]
+    },
+    {
+      "code": "SATI-CAB-0024",
+      "official_url": "https://techspecs.ui.com/unifi/accessories/10gbps-direct-attach-cable",
+      "short_description": "Cáp đồng gắn trực tiếp Ubiquiti UniFi UACC-DAC-SFP10 SFP+ – SFP+, tốc độ 1/10 Gbps, có các độ dài 0,5 m, 1 m và 3 m.",
+      "specs": {
+        "connector": "SFP+ – SFP+",
+        "port_speed": "1/10 Gbps",
+        "material": "Đồng"
+      },
+      "images": []
+    },
+    {
+      "code": "SATI-CAB-0025",
+      "official_url": "https://techspecs.ui.com/unifi/accessories/10-gbps-multi-mode-optical-module",
+      "short_description": "Module quang SFP+ đa mode Ubiquiti UACC-OM-MM-10G-D, tốc độ 1/10 Gbps, bước sóng 850 nm, khoảng cách tới 300 m, đầu nối LC song công.",
+      "specs": {
+        "form_factor": "SFP+",
+        "port_speed": "1/10 Gbps",
+        "connector": "Duplex LC UPC",
+        "length_m": "Tới 300 (multi-mode)"
+      },
+      "images": []
+    }
+  ]
+}

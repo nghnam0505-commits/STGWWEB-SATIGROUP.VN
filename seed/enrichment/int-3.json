@@ -1,0 +1,83 @@
+{
+  "products": [
+    {
+      "code": "SATI-INT-0013",
+      "official_url": "https://www.steelcase.com/asia-en/products/office-chairs/steelcase-series-1",
+      "short_description": "Ghế văn phòng công thái học Steelcase Series 1: lưng lưới 3D Microknit hoặc Air Back, tựa lưng ngả tự điều chỉnh theo trọng lượng, tựa thắt lưng chỉnh được, tay 4D, chân nhôm, tải trọng tới 400 lbs, bảo hành trọn đời có giới hạn.",
+      "specs": {
+        "adjustable": "Chiều cao & độ sâu ghế, độ ngả, tựa thắt lưng, tay 4D",
+        "max_load_kg": "181 (400 lbs)",
+        "material": "Lưng lưới, chân nhôm đánh bóng",
+        "dimensions_mm": "Cao tổng 927–1048; cao mặt ngồi 420–547"
+      },
+      "images": [
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_656,w_1166/v1695622748/23-0190585_16x9.jpg",
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_287,w_382/v1675867728/23-0191234.jpg"
+      ]
+    },
+    {
+      "code": "SATI-INT-0014",
+      "official_url": "https://www.steelcase.com/asia-en/products/office-chairs/steelcase-series-2",
+      "short_description": "Ghế văn phòng Steelcase Series 2: lưng Air LiveBack linh hoạt 2 chiều, tựa ngả tự điều chỉnh theo trọng lượng, tựa thắt lưng chỉnh cao thấp, tay 4D, tải trọng tới 400 lbs, bảo hành trọn đời có giới hạn.",
+      "specs": {
+        "adjustable": "Độ ngả (boost, khóa thẳng), tựa thắt lưng, tay 4D",
+        "max_load_kg": "181 (400 lbs)",
+        "material": "Lưng polypropylene Air LiveBack, tùy chọn 3D Microknit/bọc nệm"
+      },
+      "images": [
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_287,w_382/v1671821925/21-0169147_1x1.jpg",
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_287,w_382/v1671822005/21-0169150_1x1.jpg",
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_287,w_382/v1671822068/21-0169151_1x1.jpg"
+      ]
+    },
+    {
+      "code": "SATI-INT-0015",
+      "official_url": "https://www.steelcase.com/asia-en/products/office-chairs/think/",
+      "short_description": "Ghế văn phòng Steelcase Think: hệ thống lưng LiveBack ôm theo cột sống, tựa ngả tự điều chỉnh theo trọng lượng (boost +20%), tựa thắt lưng chỉnh được, tay 4D, tải trọng tới 400 lbs, ít chi tiết dễ tái chế.",
+      "specs": {
+        "adjustable": "Độ ngả (boost, mid stop, khóa thẳng), tựa thắt lưng, tay 4D",
+        "max_load_kg": "181 (400 lbs)",
+        "dimensions_mm": "Rộng ~724; sâu 559–616; cao 947–1067"
+      },
+      "images": [
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_287,w_382/v1682018394/23-0204801.jpg",
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_656,w_1166/v1687701115/23-0206009.jpg",
+        "https://images.steelcase.com/image/upload/c_fill,q_auto,f_auto,h_656,w_1166/v1698165678/23-0212711_16x9.jpg"
+      ]
+    },
+    {
+      "code": "SATI-INT-0016",
+      "official_url": "https://www.ikea.com/be/en/p/bekant-desk-sit-stand-white-s69022537/",
+      "short_description": "Bàn làm việc đứng/ngồi IKEA BEKANT 160 × 80 cm, chỉnh độ cao 65–125 cm bằng nút bấm, tải tối đa 70 kg, mặt bàn melamine, khung thép sơn tĩnh điện, bảo hành 10 năm.",
+      "specs": {
+        "dimensions_mm": "1600 × 800; cao 650–1250",
+        "max_load_kg": "70",
+        "adjustable": "Chỉnh độ cao bằng nút bấm",
+        "material": "Mặt ván dăm phủ melamine; khung thép sơn tĩnh điện",
+        "color": "Trắng"
+      },
+      "images": [
+        "https://www.ikea.com/be/en/images/products/bekant-desk-sit-stand-white__0921730_pe787947_s5.jpg",
+        "https://www.ikea.com/be/en/images/products/bekant-desk-sit-stand-white__0855228_pe714377_s5.jpg",
+        "https://www.ikea.com/be/en/images/products/bekant-desk-sit-stand-white__1079340_pe857503_s5.jpg"
+      ]
+    },
+    {
+      "code": "SATI-INT-0020",
+      "official_url": "https://www.ikea.com/be/en/p/mittzon-desk-white-s59528113/",
+      "short_description": "Bàn làm việc IKEA MITTZON 140 × 80 cm, chỉnh độ cao 65–85 cm khi lắp đặt, tải tối đa 50 kg, mặt melamine, khung thép sơn tĩnh điện, có máng quản lý cáp, bảo hành 10 năm.",
+      "specs": {
+        "dimensions_mm": "1400 × 800; cao 650–850",
+        "max_load_kg": "50",
+        "adjustable": "Đặt độ cao khi lắp đặt",
+        "material": "Mặt ván dăm phủ melamine; khung thép sơn tĩnh điện",
+        "color": "Trắng"
+      },
+      "images": [
+        "https://www.ikea.com/be/en/images/products/mittzon-desk-white__1206043_pe907363_s5.jpg",
+        "https://www.ikea.com/be/en/images/products/mittzon-desk-white__1274122_pe930196_s5.jpg",
+        "https://www.ikea.com/be/en/images/products/mittzon-desk-white__1274510_pe930343_s5.jpg"
+      ]
+    }
+  ]
+}
