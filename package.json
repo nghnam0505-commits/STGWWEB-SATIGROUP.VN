@@ -24,9 +24,11 @@
     "seed:catalog": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-catalog.ts",
     "seed:content": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-content.ts",
     "seed:visuals": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-visuals.ts",
+    "s3:init": "node src/scripts/ensure-buckets.mjs",
     "seed:enrich": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-enrich.ts"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "3.1194.0",
     "@payloadcms/db-postgres": "3.97.0",
     "@payloadcms/email-nodemailer": "3.97.0",
     "@payloadcms/next": "3.97.0",
