@@ -1,0 +1,61 @@
+# Nginx reverse proxy – envsubst thay ${SERVER_NAME}, ${BASIC_AUTH} khi container khởi động
+limit_req_zone $binary_remote_addr zone=login:10m rate=5r/m;
+limit_req_zone $binary_remote_addr zone=forms:10m rate=10r/m;
+limit_req_zone $binary_remote_addr zone=api:10m rate=30r/s;
+
+server {
+    listen 80;
+    server_name ${SERVER_NAME};
+
+    location /.well-known/acme-challenge/ { root /var/www/certbot; }
+    location / { return 301 https://$host$request_uri; }
+}
+
+server {
+    listen 443 ssl;
+    http2 on;
+    server_name ${SERVER_NAME};
+
+    ssl_certificate     /etc/letsencrypt/live/${SERVER_NAME}/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/${SERVER_NAME}/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:SSL:10m;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    server_tokens off;
+
+    # Giới hạn dung lượng upload (BOQ tối đa 25 MB/file, 5 file)
+    client_max_body_size 130m;
+
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml text/plain;
+
+    # Basic Auth cho staging (đặt BASIC_AUTH=off khi go-live)
+    auth_basic "${BASIC_AUTH}";
+    auth_basic_user_file /etc/nginx/basic-auth.htpasswd;
+
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+
+    location = /api/users/login {
+        limit_req zone=login burst=3 nodelay;
+        proxy_pass http://app:3000;
+    }
+
+    location /api/ {
+        limit_req zone=api burst=60 nodelay;
+        proxy_pass http://app:3000;
+    }
+
+    location /_next/static/ {
+        proxy_pass http://app:3000;
+        expires 365d;
+        add_header Cache-Control "public, immutable";
+    }
+
+    location / {
+        proxy_pass http://app:3000;
+    }
+}

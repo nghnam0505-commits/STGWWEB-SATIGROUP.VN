@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+/* Design tokens – Enterprise Technology (docs/phase-1/05-wireframe.md) */
+@theme {
+  --color-navy-950: #061224;
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #12305a;
+  --color-navy-700: #1a417a;
+  --color-brand-700: #0f4fb0;
+  --color-brand-600: #1565d8;
+  --color-brand-500: #2f7cf0;
+  --color-brand-100: #e3eefd;
+  --color-brand-50: #f1f6fe;
+  --color-gray-50: #f3f5f8;
+  --color-gray-100: #e8ecf1;
+  --color-gray-200: #d5dbe3;
+  --color-gray-400: #8a95a3;
+  --color-gray-600: #5b6675;
+  --color-gray-800: #2a323d;
+  --color-success-600: #15803d;
+  --color-warning-600: #b45309;
+  --color-danger-600: #c62828;
+
+  --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --radius-card: 0.75rem;
+  --shadow-card: 0 1px 2px rgb(11 31 58 / 0.06), 0 4px 16px rgb(11 31 58 / 0.06);
+}
+
+@layer base {
+  html {
+    color: var(--color-gray-800);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
