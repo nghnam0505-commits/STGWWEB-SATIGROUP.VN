@@ -17,7 +17,20 @@ export const metadata: Metadata = {
     template: '%s | SatiGroup',
   },
   description:
-    'SatiGroup cung cấp giải pháp tích hợp hệ thống, thiết bị công nghệ, thi công hạ tầng ICT, Data Center, M&E, ELV và nội thất văn phòng.',
+    'Sati Group cung cấp giải pháp viễn thông, Data Center, hạ tầng CNTT, camera, kiểm soát ra vào, PCCC, âm thanh, cơ điện M&E và nội thất văn phòng. Thiết bị chính hãng, thi công trọn gói.',
+  applicationName: 'SatiGroup',
+  icons: {
+    icon: [{ url: '/favicon.ico', sizes: '32x32' }, { url: '/brand/favicon-64.png', type: 'image/png', sizes: '64x64' }],
+    apple: '/apple-touch-icon.png',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'vi_VN',
+    siteName: 'SatiGroup',
+    images: [{ url: '/brand/og-default.jpg', width: 1200, height: 630, alt: 'Công ty Cổ phần Sati Group' }],
+  },
+  twitter: { card: 'summary_large_image', images: ['/brand/og-default.jpg'] },
+  formatDetection: { telephone: true, email: true, address: false },
   // Chặn index cho đến khi go-live (Phase 7)
   robots: process.env.ALLOW_INDEXING === 'true' ? undefined : { index: false, follow: false },
 }
@@ -26,7 +39,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#0b1f3a',
+  themeColor: '#ff8426',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

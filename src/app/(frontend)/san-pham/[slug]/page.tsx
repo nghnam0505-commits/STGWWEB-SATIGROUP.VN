@@ -6,6 +6,7 @@ import React from 'react'
 
 import { CompareBar, CompareToggle } from '@/components/catalog/CompareToggle'
 import { ProductGrid } from '@/components/catalog/ProductCard'
+import { CategoryIcon } from '@/components/icons/CategoryIcon'
 import { ButtonLink } from '@/components/ui/Button'
 import { Badge, Breadcrumb, Container } from '@/components/ui/Display'
 import { DOCUMENT_TYPES } from '@/lib/catalog/constants'
@@ -56,6 +57,7 @@ export default async function ProductPage({ params }: Props) {
     mpn: product.manufacturerModel,
     sku: product.productCode ?? undefined,
     brand: card.brand ? { '@type': 'Brand', name: card.brand.name } : undefined,
+    category: card.category?.name,
     image: images.map((i) => i.url),
     description: product.shortDescription ?? undefined,
     url: `${SITE.url}/san-pham/${product.slug}`,
@@ -94,6 +96,7 @@ export default async function ProductPage({ params }: Props) {
             </div>
           ) : (
             <div className="flex aspect-square flex-col items-center justify-center gap-2 rounded-card border border-dashed border-gray-200 bg-gray-50 text-center">
+              <CategoryIcon code={card.category?.code} size="lg" />
               <span className="text-xl font-bold text-gray-400">{card.brand?.name}</span>
               <span className="font-mono text-sm text-gray-400">{product.manufacturerModel}</span>
               <span className="text-xs text-gray-400">Hình ảnh đang được cập nhật</span>

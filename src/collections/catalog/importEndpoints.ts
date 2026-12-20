@@ -2,7 +2,7 @@ import type { Endpoint, PayloadRequest } from 'payload'
 
 import { roleOf } from '@/access'
 import { can } from '@/access/roles'
-import { BULK_MAX, bulkSetPublish } from '@/lib/catalog/bulk'
+import { BULK_MAX, bulkSetPublish, bulkSetVerification } from '@/lib/catalog/bulk'
 import { buildExport, buildTemplate, commitImport, MAX_FILE_BYTES, planImport, readRows, rollbackBatch, summarize } from '@/lib/catalog/excel'
 
 const XLSX = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
@@ -94,6 +94,36 @@ export const bulkPublishEndpoint: Endpoint = {
         ids,
         allVerifiedDrafts: body.allVerifiedDrafts === true,
         categoryId: typeof body.categoryId === 'string' ? body.categoryId : undefined,
+      })
+      return Response.json(result)
+    } catch (e) {
+      return err(400, e instanceof Error ? e.message : 'Thao tác thất bại.')
+    }
+  },
+}
+
+export const bulkVerifyEndpoint: Endpoint = {
+  // POST /api/products/bulk-verify  { action: 'verify'|'unverify', ids?: string[], allPending?: boolean, categoryId?: string, includeSpecs?: boolean }
+  path: '/bulk-verify',
+  method: 'post',
+  handler: async (req) => {
+    if (!req.user || !can(roleOf(req), 'products', 'verify')) return err(403, 'Bạn không có quyền xác minh sản phẩm.')
+    let body: { action?: string; ids?: unknown; allPending?: unknown; categoryId?: unknown; includeSpecs?: unknown }
+    try {
+      body = await (req as unknown as Request).json()
+    } catch {
+      return err(400, 'Dữ liệu gửi lên không hợp lệ.')
+    }
+    const action = body.action === 'unverify' ? 'unverify' : body.action === 'verify' ? 'verify' : null
+    if (!action) return err(400, 'Thao tác không hợp lệ.')
+    const ids = Array.isArray(body.ids) ? body.ids.slice(0, BULK_MAX + 1).map(String) : undefined
+    try {
+      const result = await bulkSetVerification(req, {
+        action,
+        ids,
+        allPending: body.allPending === true,
+        categoryId: typeof body.categoryId === 'string' ? body.categoryId : undefined,
+        includeSpecs: body.includeSpecs !== false,
       })
       return Response.json(result)
     } catch (e) {

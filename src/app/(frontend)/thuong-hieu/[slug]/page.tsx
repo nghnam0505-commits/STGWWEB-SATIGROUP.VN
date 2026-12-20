@@ -17,7 +17,9 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const brand = await getBrandBySlug(slug)
   if (!brand) return { title: 'Không tìm thấy thương hiệu' }
   const p = readListParams(await searchParams)
+  const logo = typeof brand.logo === 'object' ? (brand.logo as Media | null) : null
   return {
+    openGraph: logo?.url ? { images: [{ url: logo.url, alt: `Logo ${brand.name}` }] } : undefined,
     title: brand.seo?.title || `Thiết bị ${brand.name}`,
     description: brand.seo?.description || brand.description || `Sản phẩm ${brand.name} – tư vấn, báo giá và tích hợp dự án bởi SatiGroup.`,
     alternates: { canonical: brand.seo?.canonical || `/thuong-hieu/${brand.slug}` },

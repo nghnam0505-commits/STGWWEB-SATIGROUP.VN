@@ -1,24 +1,10 @@
 import Link from 'next/link'
 import React from 'react'
 
+import { SolutionIcon } from '@/components/icons/CategoryIcon'
 import { Badge } from '@/components/ui/Display'
 import { mediaOf } from '@/lib/content/queries'
 import type { Post, Project, Solution } from '@/payload-types'
-
-const ICONS: Record<string, string> = {
-  'ict-infrastructure': '🖧',
-  'data-center': '🗄',
-  'network-wifi': '📶',
-  'cctv-security': '📹',
-  'access-control': '🔐',
-  'fire-alarm': '🔥',
-  'pa-va': '📢',
-  bms: '🏢',
-  me: '⚡',
-  'office-interior': '🪑',
-  'smart-office': '💡',
-  'video-conference': '🎥',
-}
 
 export function SolutionCard({ s }: { s: Solution }) {
   const img = mediaOf(s.image)
@@ -28,11 +14,12 @@ export function SolutionCard({ s }: { s: Solution }) {
         // eslint-disable-next-line @next/next/no-img-element
         <img src={img.sizes?.card?.url || img.url} alt={img.alt} loading="lazy" className="mb-4 aspect-[16/9] w-full rounded object-cover" />
       ) : (
-        <span aria-hidden className="mb-3 flex size-11 items-center justify-center rounded-lg bg-brand-50 text-2xl">
-          {ICONS[s.slug] ?? '◆'}
-        </span>
+        <SolutionIcon slug={s.slug} className="mb-3" />
       )}
-      <h3 className="text-lg font-semibold text-navy-900 group-hover:text-brand-700">{s.title}</h3>
+      <h3 className="flex items-center gap-2 text-lg font-semibold text-navy-900 group-hover:text-brand-700">
+        {img?.url ? <SolutionIcon slug={s.slug} size="sm" /> : null}
+        {s.title}
+      </h3>
       <p className="mt-2 flex-1 text-sm text-gray-600">{s.summary}</p>
       <span className="mt-4 text-sm font-semibold text-brand-600">Xem giải pháp →</span>
     </Link>

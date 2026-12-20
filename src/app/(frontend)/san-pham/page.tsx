@@ -3,6 +3,7 @@ import Link from 'next/link'
 import React from 'react'
 
 import { CatalogListing } from '@/components/catalog/CatalogListing'
+import { CategoryIcon } from '@/components/icons/CategoryIcon'
 import { SearchBox } from '@/components/catalog/SearchBox'
 import { Breadcrumb, Container } from '@/components/ui/Display'
 import { isFilteredView, readListParams, type SP } from '@/lib/catalog/params'
@@ -45,8 +46,9 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
           <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-4">
             {topLevel.map((c) => (
               <li key={c.id}>
-                <Link href={`/danh-muc/${c.slug}`} className="flex h-full items-center justify-between gap-2 rounded-card border border-gray-100 bg-white px-4 py-3 text-sm font-medium text-navy-900 shadow-card hover:border-brand-500">
-                  <span>{c.name}</span>
+                <Link href={`/danh-muc/${c.slug}`} className="group flex h-full items-center gap-3 rounded-card border border-gray-100 bg-white px-4 py-3 text-sm font-medium text-navy-900 shadow-card transition hover:border-brand-500">
+                  <CategoryIcon code={c.code} className="transition group-hover:bg-brand-500 group-hover:text-navy-950" />
+                  <span className="flex-1">{c.name}</span>
                   {counts.byCategory.get(c.id) ? <span className="text-xs text-gray-400">{counts.byCategory.get(c.id)}</span> : null}
                 </Link>
               </li>

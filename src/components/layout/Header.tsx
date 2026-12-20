@@ -12,15 +12,20 @@ export async function Header() {
   const SITE = await getSiteSettings()
   return (
     <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/95 backdrop-blur">
-      <div className="hidden bg-navy-900 text-xs text-gray-100 md:block">
+      <div className="hidden border-b-2 border-brand-500 bg-navy-900 text-xs text-gray-100 md:block">
         <Container className="flex h-9 items-center gap-6">
           <a href={SITE.hotlineHref} className="hover:text-white">☎ {SITE.hotline}</a>
           <a href={`mailto:${SITE.email}`} className="hover:text-white">✉ {SITE.email}</a>
         </Container>
       </div>
       <Container className="flex h-16 items-center gap-6">
-        <Link href="/" className="text-xl font-extrabold tracking-tight text-navy-900" aria-label="SatiGroup – Trang chủ">
-          Sati<span className="text-brand-600">Group</span>
+        <Link href="/" className="flex shrink-0 items-center gap-3" aria-label="Sati Group – Trang chủ">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/logo-square.png" alt="" width={44} height={44} className="size-11 rounded-sm" />
+          <span className="leading-tight">
+            <span className="block text-base font-extrabold uppercase tracking-tight text-navy-900">Sati Group</span>
+            <span className="hidden text-[11px] font-semibold uppercase tracking-wide text-brand-700 xl:block">Hợp tác kinh doanh – Chia sẻ giá trị</span>
+          </span>
         </Link>
         <nav aria-label="Menu chính" className="hidden flex-1 lg:block">
           <ul className="flex items-center gap-5 text-sm font-medium text-navy-900">

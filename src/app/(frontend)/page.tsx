@@ -3,6 +3,8 @@ import React from 'react'
 
 import { SearchBox } from '@/components/catalog/SearchBox'
 import { PostCard, ProjectCard, SolutionCard } from '@/components/content/Cards'
+import { BrandLogoGrid, ClientLogos } from '@/components/content/Logos'
+import { CategoryIcon } from '@/components/icons/CategoryIcon'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { ButtonLink } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Display'
@@ -44,12 +46,16 @@ export default async function HomePage() {
   const steps = s?.processSteps ?? []
   const certs = s?.certificates ?? []
   const commitments = s?.commitments ?? []
+  const clients = s?.clients ?? []
   const base = SITE.url.replace(/\/$/, '')
   const orgLd = {
     '@context': 'https://schema.org',
     '@type': ['Organization', 'LocalBusiness'],
     '@id': `${base}/#organization`,
-    name: 'SatiGroup',
+    name: 'Sati Group',
+    alternateName: 'SatiGroup',
+    logo: `${base}/brand/logo-square.png`,
+    image: `${base}/brand/og-default.jpg`,
     legalName: site.legalName,
     url: base,
     taxID: site.taxCode,
@@ -73,8 +79,9 @@ export default async function HomePage() {
       <section className="relative overflow-hidden bg-navy-900 text-white">
         {heroImg?.url ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={heroImg.url} alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover opacity-25" />
+          <img src={heroImg.url} alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover opacity-45" />
         ) : null}
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/80 to-navy-950/20" />
         <Container className="relative py-20 md:py-28">
           {s?.heroEyebrow ? <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-500">{s.heroEyebrow}</p> : null}
           <h1 className="max-w-3xl text-3xl font-bold leading-tight md:text-5xl">{s?.heroTitle || 'Tích hợp hệ thống ICT, Data Center, ELV, M&E và nội thất văn phòng'}</h1>
@@ -113,8 +120,9 @@ export default async function HomePage() {
             .filter((c) => !c.parent)
             .map((c) => (
               <li key={c.id}>
-                <Link href={`/danh-muc/${c.slug}`} className="flex h-full items-center justify-between gap-2 rounded-card border border-gray-100 bg-white px-4 py-4 text-sm font-medium text-navy-900 shadow-card hover:border-brand-500">
-                  <span>{c.name}</span>
+                <Link href={`/danh-muc/${c.slug}`} className="group flex h-full items-center gap-3 rounded-card border border-gray-100 bg-white px-4 py-4 text-sm font-medium text-navy-900 shadow-card transition hover:border-brand-500">
+                  <CategoryIcon code={c.code} className="transition group-hover:bg-brand-500 group-hover:text-navy-950" />
+                  <span className="flex-1">{c.name}</span>
                   {counts.byCategory.get(c.id) ? <span className="text-xs text-gray-400">{counts.byCategory.get(c.id)}</span> : null}
                 </Link>
               </li>
@@ -125,23 +133,7 @@ export default async function HomePage() {
       {/* 4. Thương hiệu */}
       {brands.length ? (
         <Section id="brands" title="Thương hiệu chúng tôi cung cấp" action={<Link href="/thuong-hieu" className="text-sm font-semibold text-brand-600 hover:underline">Tất cả thương hiệu →</Link>}>
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-            {brands.map((b) => {
-              const logo = mediaOf(b.logo)
-              return (
-                <li key={b.id}>
-                  <Link href={`/thuong-hieu/${b.slug}`} className="flex h-20 items-center justify-center rounded-card border border-gray-100 bg-white px-4 grayscale transition hover:border-brand-500 hover:grayscale-0">
-                    {logo?.url ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={logo.url} alt={logo.alt || b.name} loading="lazy" className="max-h-10 w-auto object-contain" />
-                    ) : (
-                      <span className="text-base font-bold text-gray-600">{b.name}</span>
-                    )}
-                  </Link>
-                </li>
-              )
-            })}
-          </ul>
+          <BrandLogoGrid brands={brands} />
         </Section>
       ) : null}
 
@@ -149,12 +141,19 @@ export default async function HomePage() {
       {projects.length ? (
         <Section id="portfolio" title="Dự án tiêu biểu" muted action={<Link href="/du-an" className="text-sm font-semibold text-brand-600 hover:underline">Xem dự án →</Link>}>
           <ul className="grid gap-4 md:grid-cols-3">
-            {projects.slice(0, 3).map((p) => (
+            {projects.slice(0, 6).map((p) => (
               <li key={p.id}>
                 <ProjectCard p={p} />
               </li>
             ))}
           </ul>
+        </Section>
+      ) : null}
+
+      {/* 5b. Khách hàng tiêu biểu */}
+      {clients.length ? (
+        <Section id="clients" title="Khách hàng tiêu biểu">
+          <ClientLogos clients={clients} />
         </Section>
       ) : null}
 

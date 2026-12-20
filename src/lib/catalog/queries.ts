@@ -25,7 +25,7 @@ export type ProductCard = {
   productCode: string | null
   modelKind: 'model' | 'family_or_series'
   brand: { name: string; slug: string } | null
-  category: { name: string; slug: string } | null
+  category: { name: string; slug: string; code: string | null } | null
   image: { url: string; alt: string; width?: number | null; height?: number | null } | null
   shortDescription: string | null
   price: ReturnType<typeof priceLabel>
@@ -127,7 +127,7 @@ function toCard(p: Product, prices: Map<string, PriceInfo>): ProductCard {
     productCode: p.productCode ?? null,
     modelKind: p.modelKind ?? 'model',
     brand: brand ? { name: brand.name, slug: brand.slug } : null,
-    category: cat ? { name: cat.name, slug: cat.slug } : null,
+    category: cat ? { name: cat.name, slug: cat.slug, code: cat.code ?? null } : null,
     image: mainImage(p),
     shortDescription: p.shortDescription ?? null,
     price: priceLabel(p.priceDisplay, prices.get(p.id) ?? null),
@@ -405,6 +405,27 @@ export const getPublicProductBySlug = cache(async (slug: string): Promise<Produc
   const relatedProducts = (product.related ?? [])
     .map((r) => asObj<Product>(r.product))
     .filter((p): p is Product => Boolean(p && p.publishStatus === 'published' && p.verificationStatus === 'verified'))
+  // Bổ sung tự động khi biên tập chưa chọn đủ: cùng danh mục chính, ưu tiên cùng thương hiệu
+  const RELATED_MAX = 6
+  if (relatedProducts.length < RELATED_MAX) {
+    const catId = idOf(product.primaryCategory)
+    if (catId) {
+      const brandId = idOf(product.brand)
+      const exclude = [product.id, ...relatedProducts.map((p) => p.id)]
+      const more = await payload.find({
+        collection: 'products',
+        ...PUBLIC,
+        where: { and: [{ primaryCategory: { equals: catId } }, { id: { not_in: exclude } }] },
+        limit: 24,
+        depth: 1,
+        select: CARD_SELECT,
+        sort: '-isFeatured',
+        locale: 'vi',
+      })
+      const ranked = [...more.docs].sort((a, b) => Number(idOf(b.brand) === brandId) - Number(idOf(a.brand) === brandId))
+      relatedProducts.push(...(ranked.slice(0, RELATED_MAX - relatedProducts.length) as Product[]))
+    }
+  }
   const relPrices = await publicPrices(relatedProducts.map((p) => p.id))
 
   return {

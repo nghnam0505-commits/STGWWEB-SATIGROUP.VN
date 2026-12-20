@@ -19,6 +19,17 @@ export const Pages: CollectionConfig = {
     { name: 'title', label: 'Tiêu đề', type: 'text', required: true, localized: true },
     { name: 'intro', label: 'Đoạn mở đầu', type: 'textarea', localized: true },
     { name: 'content', label: 'Nội dung', type: 'richText', required: true, localized: true },
+    { name: 'cover', label: 'Ảnh đại diện (tùy chọn)', type: 'upload', relationTo: 'media', admin: { description: 'Hiện cạnh nội dung và làm ảnh chia sẻ mạng xã hội.' } },
+    {
+      name: 'gallery',
+      label: 'Bộ ảnh minh họa (tùy chọn)',
+      type: 'array',
+      admin: { description: 'Hiện dạng lưới ảnh bên dưới nội dung, ví dụ các lĩnh vực hoạt động.' },
+      fields: [
+        { name: 'image', label: 'Ảnh', type: 'upload', relationTo: 'media', required: true },
+        { name: 'caption', label: 'Chú thích', type: 'text', localized: true },
+      ],
+    },
     slugField(),
     statusField,
     seoGroup,
