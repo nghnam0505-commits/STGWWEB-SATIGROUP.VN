@@ -7,6 +7,7 @@ import { ProductGrid } from '@/components/catalog/ProductCard'
 import { ProjectCard } from '@/components/content/Cards'
 import { PageHeader } from '@/components/content/PageHeader'
 import { Rich } from '@/components/content/Rich'
+import { CategoryIcon } from '@/components/icons/CategoryIcon'
 import { ButtonLink } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Display'
 import { getProjects, getSolutionBySlug, mediaOf, publicProductCards } from '@/lib/content/queries'
@@ -71,7 +72,8 @@ export default async function SolutionPage({ params }: Props) {
               <ul className="space-y-1.5 text-sm">
                 {cats.map((c) => (
                   <li key={c.id}>
-                    <Link href={`/danh-muc/${c.slug}`} className="text-brand-600 hover:underline">
+                    <Link href={`/danh-muc/${c.slug}`} className="flex items-center gap-2 text-brand-600 hover:underline">
+                      <CategoryIcon code={c.code} size="sm" />
                       {c.name}
                     </Link>
                   </li>

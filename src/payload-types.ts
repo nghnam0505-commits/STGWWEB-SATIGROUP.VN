@@ -725,6 +725,20 @@ export interface Page {
     [k: string]: unknown;
   };
   /**
+   * Hiện cạnh nội dung và làm ảnh chia sẻ mạng xã hội.
+   */
+  cover?: (string | null) | Media;
+  /**
+   * Hiện dạng lưới ảnh bên dưới nội dung, ví dụ các lĩnh vực hoạt động.
+   */
+  gallery?:
+    | {
+        image: string | Media;
+        caption?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
    * Để trống sẽ tự tạo từ tiêu đề.
    */
   slug: string;
@@ -1399,6 +1413,14 @@ export interface PagesSelect<T extends boolean = true> {
   title?: T;
   intro?: T;
   content?: T;
+  cover?: T;
+  gallery?:
+    | T
+    | {
+        image?: T;
+        caption?: T;
+        id?: T;
+      };
   slug?: T;
   status?: T;
   seo?:
@@ -1698,6 +1720,17 @@ export interface SiteSetting {
       }[]
     | null;
   /**
+   * Logo khách hàng hiện ở trang chủ và trang giới thiệu. Chỉ thêm khách hàng đồng ý nêu tên.
+   */
+  clients?:
+    | {
+        name: string;
+        logo?: (string | null) | Media;
+        website?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
    * Chỉ thêm chứng nhận có file thật. Để trống để ẩn.
    */
   certificates?:
@@ -1747,6 +1780,14 @@ export interface SiteSettingsSelect<T extends boolean = true> {
     | {
         title?: T;
         description?: T;
+        id?: T;
+      };
+  clients?:
+    | T
+    | {
+        name?: T;
+        logo?: T;
+        website?: T;
         id?: T;
       };
   certificates?:

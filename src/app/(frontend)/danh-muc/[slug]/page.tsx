@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import React from 'react'
 
 import { CatalogListing } from '@/components/catalog/CatalogListing'
+import { CategoryIcon } from '@/components/icons/CategoryIcon'
 import { SearchBox } from '@/components/catalog/SearchBox'
 import { Breadcrumb, Container } from '@/components/ui/Display'
 import { isFilteredView, readListParams, type SP } from '@/lib/catalog/params'
@@ -41,9 +42,12 @@ export default async function CategoryPage({ params, searchParams }: Props) {
     <Container className="py-8">
       <Breadcrumb items={[{ label: 'Trang chủ', href: '/' }, { label: 'Sản phẩm', href: '/san-pham' }, { label: category.name }]} />
       <div className="mt-4 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-        <div>
+        <div className="flex items-start gap-4">
+          <CategoryIcon code={category.code} size="lg" />
+          <div>
           <h1 className="text-2xl font-bold text-navy-900 md:text-3xl">{category.name}</h1>
           {category.description ? <p className="mt-1 max-w-2xl text-sm text-gray-600">{category.description}</p> : null}
+          </div>
         </div>
         <SearchBox defaultValue={p.q} className="w-full md:max-w-md" />
       </div>

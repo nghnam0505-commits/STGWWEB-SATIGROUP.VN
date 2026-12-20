@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 
+import { CategoryIcon } from '@/components/icons/CategoryIcon'
 import { Badge } from '@/components/ui/Display'
 import type { ProductCard as Card } from '@/lib/catalog/queries'
 
@@ -15,7 +16,10 @@ export function ProductCard({ p }: { p: Card }) {
             // eslint-disable-next-line @next/next/no-img-element
             <img src={p.image.url} alt={p.image.alt} width={p.image.width ?? undefined} height={p.image.height ?? undefined} loading="lazy" className="h-full w-full object-contain p-4" />
           ) : (
-            <span className="px-4 text-center text-sm font-semibold text-gray-400">{p.brand?.name ?? 'SatiGroup'}</span>
+            <span className="flex flex-col items-center gap-2 px-4 text-center">
+              <CategoryIcon code={p.category?.code} size="lg" />
+              <span className="text-sm font-semibold text-gray-500">{p.brand?.name ?? 'Sati Group'}</span>
+            </span>
           )}
         </div>
       </Link>

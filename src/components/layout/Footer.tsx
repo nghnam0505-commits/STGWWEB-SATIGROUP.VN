@@ -13,6 +13,8 @@ export async function Footer() {
     <footer className="mt-24 bg-navy-950 text-sm text-gray-200">
       <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-2">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/logo-square.png" alt="Sati Group" width={64} height={64} className="mb-3 size-16 rounded-sm" loading="lazy" />
           <p className="text-base font-bold uppercase text-white">{SITE.legalName}</p>
           <p>MST: {SITE.taxCode}</p>
           <p>{SITE.address}</p>

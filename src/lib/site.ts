@@ -1,7 +1,7 @@
 /** Thông tin doanh nghiệp. Sẽ chuyển sang global `site-settings` có thể sửa trong CMS ở Phase 4. */
 export const SITE = {
   name: 'SatiGroup',
-  legalName: 'Công ty Cổ phần SatiGroup',
+  legalName: 'Công ty Cổ phần Sati Group',
   taxCode: '0318406347',
   address: '270 Lý Thường Kiệt, Phường Diên Hồng, TP. Hồ Chí Minh',
   hotline: '0901.800.118',

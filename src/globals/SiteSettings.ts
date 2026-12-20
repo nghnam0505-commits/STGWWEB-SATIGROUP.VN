@@ -15,7 +15,7 @@ export const SiteSettings: GlobalConfig = {
         {
           label: 'Doanh nghiệp',
           fields: [
-            { name: 'legalName', label: 'Tên pháp lý', type: 'text', required: true, defaultValue: 'Công ty Cổ phần SatiGroup' },
+            { name: 'legalName', label: 'Tên pháp lý', type: 'text', required: true, defaultValue: 'Công ty Cổ phần Sati Group' },
             { name: 'taxCode', label: 'Mã số thuế', type: 'text', defaultValue: '0318406347' },
             { name: 'address', label: 'Địa chỉ', type: 'text', localized: true, defaultValue: '270 Lý Thường Kiệt, Phường Diên Hồng, TP. Hồ Chí Minh' },
             { name: 'hotline', label: 'Hotline', type: 'text', defaultValue: '0901.800.118' },
@@ -72,6 +72,17 @@ export const SiteSettings: GlobalConfig = {
               fields: [
                 { name: 'title', label: 'Tiêu đề', type: 'text', required: true, localized: true },
                 { name: 'description', label: 'Mô tả', type: 'textarea', localized: true },
+              ],
+            },
+            {
+              name: 'clients',
+              label: 'Khách hàng tiêu biểu',
+              type: 'array',
+              admin: { description: 'Logo khách hàng hiện ở trang chủ và trang giới thiệu. Chỉ thêm khách hàng đồng ý nêu tên.' },
+              fields: [
+                { name: 'name', label: 'Tên khách hàng', type: 'text', required: true },
+                { name: 'logo', label: 'Logo', type: 'upload', relationTo: 'media' },
+                { name: 'website', label: 'Website (tùy chọn)', type: 'text' },
               ],
             },
             {

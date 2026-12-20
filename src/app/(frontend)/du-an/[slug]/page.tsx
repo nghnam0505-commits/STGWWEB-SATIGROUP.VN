@@ -18,7 +18,9 @@ type Props = { params: Promise<{ slug: string }> }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await getProjectBySlug((await params).slug)
   if (!p) return { title: 'Không tìm thấy dự án' }
+  const img = (p.gallery ?? []).filter((g) => g.ownedBySatigroup).map((g) => mediaOf(g.image)).find((m) => m?.url)
   return {
+    openGraph: img?.url ? { images: [{ url: img.url, alt: img.alt }] } : undefined,
     title: p.seo?.title || p.title,
     description: p.seo?.description || p.summary || `${p.title}${p.location ? ` – ${p.location}` : ''}`,
     alternates: { canonical: p.seo?.canonical || `/du-an/${p.slug}` },
