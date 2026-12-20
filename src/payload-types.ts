@@ -79,6 +79,8 @@ export interface Config {
     projects: Project;
     posts: Post;
     pages: Page;
+    'rfq-requests': RfqRequest;
+    'rfq-files': RfqFile;
     media: Media;
     'import-batches': ImportBatch;
     users: User;
@@ -103,6 +105,8 @@ export interface Config {
     projects: ProjectsSelect<false> | ProjectsSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
+    'rfq-requests': RfqRequestsSelect<false> | RfqRequestsSelect<true>;
+    'rfq-files': RfqFilesSelect<false> | RfqFilesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     'import-batches': ImportBatchesSelect<false> | ImportBatchesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
@@ -736,6 +740,68 @@ export interface Page {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "rfq-requests".
+ */
+export interface RfqRequest {
+  id: string;
+  code?: string | null;
+  type: 'quote' | 'boq' | 'contact';
+  name: string;
+  company?: string | null;
+  phone: string;
+  email: string;
+  taxCode?: string | null;
+  province?: string | null;
+  consentAt?: string | null;
+  message?: string | null;
+  solution?: (string | null) | Solution;
+  items?:
+    | {
+        product?: (string | null) | Product;
+        model: string;
+        quantity?: number | null;
+        note?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  files?: (string | RfqFile)[] | null;
+  sourceUrl?: string | null;
+  internalNotes?: string | null;
+  quotedAmount?: number | null;
+  status: 'new' | 'processing' | 'quoted' | 'won' | 'lost' | 'spam';
+  assignedTo?: (string | null) | User;
+  firstHandledAt?: string | null;
+  notifiedAt?: string | null;
+  ipHash?: string | null;
+  userAgent?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "rfq-files".
+ */
+export interface RfqFile {
+  id: string;
+  /**
+   * Đồng bộ từ yêu cầu báo giá để giới hạn quyền tải.
+   */
+  assignedTo?: (string | null) | User;
+  _objectKey?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "import-batches".
  */
 export interface ImportBatch {
@@ -877,6 +943,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'pages';
         value: string | Page;
+      } | null)
+    | ({
+        relationTo: 'rfq-requests';
+        value: string | RfqRequest;
+      } | null)
+    | ({
+        relationTo: 'rfq-files';
+        value: string | RfqFile;
       } | null)
     | ({
         relationTo: 'media';
@@ -1308,6 +1382,63 @@ export interface PagesSelect<T extends boolean = true> {
   updatedBy?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "rfq-requests_select".
+ */
+export interface RfqRequestsSelect<T extends boolean = true> {
+  code?: T;
+  type?: T;
+  name?: T;
+  company?: T;
+  phone?: T;
+  email?: T;
+  taxCode?: T;
+  province?: T;
+  consentAt?: T;
+  message?: T;
+  solution?: T;
+  items?:
+    | T
+    | {
+        product?: T;
+        model?: T;
+        quantity?: T;
+        note?: T;
+        id?: T;
+      };
+  files?: T;
+  sourceUrl?: T;
+  internalNotes?: T;
+  quotedAmount?: T;
+  status?: T;
+  assignedTo?: T;
+  firstHandledAt?: T;
+  notifiedAt?: T;
+  ipHash?: T;
+  userAgent?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "rfq-files_select".
+ */
+export interface RfqFilesSelect<T extends boolean = true> {
+  assignedTo?: T;
+  _objectKey?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
