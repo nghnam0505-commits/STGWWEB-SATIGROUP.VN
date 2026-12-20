@@ -121,19 +121,9 @@ fi
 
 step "7/8 Build và khởi động (lần đầu mất 5–10 phút)"
 $COMPOSE up -d --build postgres s3
-# Tạo bucket; S3 (RustFS) cần vài giây để sẵn sàng nên thử lại tới khi bucket tồn tại
-aws_s3() {
-  docker run --rm --network satigroup_default -e AWS_ACCESS_KEY_ID="$S3_ACCESS_KEY_ID" -e AWS_SECRET_ACCESS_KEY="$S3_SECRET_ACCESS_KEY" \
-    -e AWS_DEFAULT_REGION="${S3_REGION:-us-east-1}" amazon/aws-cli --endpoint-url http://s3:9000 "$@"
-}
-for b in "$S3_BUCKET_PUBLIC" "$S3_BUCKET_PRIVATE"; do
-  ok=false
-  for _ in $(seq 1 30); do
-    if aws_s3 s3api head-bucket --bucket "$b" >/dev/null 2>&1 || aws_s3 s3 mb "s3://$b" >/dev/null 2>&1; then ok=true; break; fi
-    sleep 3
-  done
-  $ok && echo "Bucket $b: OK" || { echo "Không tạo được bucket $b trên S3 – kiểm tra: docker compose logs s3"; exit 1; }
-done
+# Tạo bucket bằng Node (image aws-cli không chạy trên CPU cũ thiếu x86-64-v2)
+$COMPOSE --profile tools build tools
+$COMPOSE --profile tools run --rm tools pnpm s3:init || { echo "Không tạo được bucket S3 – kiểm tra: docker compose logs s3"; exit 1; }
 if $TUNNEL; then $COMPOSE up -d --build app nginx; else $COMPOSE up -d --build app nginx certbot; fi
 echo -n "Chờ website khởi động"
 for _ in $(seq 1 60); do
