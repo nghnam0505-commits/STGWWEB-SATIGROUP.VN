@@ -1,0 +1,47 @@
+# Nginx sau Cloudflare Tunnel: Cloudflare lo HTTPS, nginx chỉ nghe HTTP trên 127.0.0.1 (xem docker-compose.tunnel.yml).
+# Vì chỉ cloudflared truy cập được cổng này, header CF-Connecting-IP là IP thật của khách.
+map $http_cf_connecting_ip $client_ip {
+    ''      $remote_addr;
+    default $http_cf_connecting_ip;
+}
+limit_req_zone $client_ip zone=login:10m rate=5r/m;
+limit_req_zone $client_ip zone=api:10m rate=30r/s;
+
+server {
+    listen 80;
+    server_name ${SERVER_NAME};
+    server_tokens off;
+
+    client_max_body_size 55m;
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml text/plain;
+
+    # Basic Auth cho staging (đặt BASIC_AUTH=off khi go-live)
+    auth_basic "${BASIC_AUTH}";
+    auth_basic_user_file /etc/nginx/basic-auth.htpasswd;
+
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $client_ip;
+    proxy_set_header X-Forwarded-For $client_ip;
+    proxy_set_header X-Forwarded-Proto https;
+
+    location = /api/users/login {
+        limit_req zone=login burst=3 nodelay;
+        proxy_pass http://app:3000;
+    }
+
+    location /api/ {
+        limit_req zone=api burst=60 nodelay;
+        proxy_pass http://app:3000;
+    }
+
+    location /_next/static/ {
+        proxy_pass http://app:3000;
+        expires 365d;
+        add_header Cache-Control "public, immutable";
+    }
+
+    location / {
+        proxy_pass http://app:3000;
+    }
+}

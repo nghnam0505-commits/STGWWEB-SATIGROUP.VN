@@ -1,0 +1,14 @@
+# Dùng khi máy chủ nhận truy cập qua Cloudflare Tunnel (cloudflared), không mở cổng 80/443:
+#   docker compose -f docker-compose.prod.yml -f docker-compose.tunnel.yml up -d
+# Nginx chỉ nghe trên 127.0.0.1:${HTTP_PORT:-8081}; trong Cloudflare Zero Trust trỏ hostname về http://localhost:8081
+services:
+  nginx:
+    ports: !override
+      - '127.0.0.1:${HTTP_PORT:-8081}:80'
+    volumes: !override
+      - ./docker/nginx/tunnel.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./docker/nginx/basic-auth.htpasswd:/etc/nginx/basic-auth.htpasswd:ro
+
+  # Cloudflare lo chứng chỉ HTTPS → không cần certbot
+  certbot:
+    profiles: ['certbot']
