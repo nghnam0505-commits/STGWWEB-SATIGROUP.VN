@@ -3,9 +3,9 @@
 import Link from 'next/link'
 import React, { useEffect, useState } from 'react'
 
-import { MAIN_NAV, SITE } from '@/lib/site'
+import { MAIN_NAV } from '@/lib/site'
 
-export function MobileMenu() {
+export function MobileMenu({ hotline, hotlineHref, email }: { hotline: string; hotlineHref: string; email: string }) {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
@@ -44,8 +44,8 @@ export function MobileMenu() {
             </ul>
           </nav>
           <div className="mt-6 space-y-2 text-sm text-gray-600">
-            <a href={SITE.hotlineHref} className="block">☎ {SITE.hotline}</a>
-            <a href={`mailto:${SITE.email}`} className="block">✉ {SITE.email}</a>
+            <a href={hotlineHref} className="block">☎ {hotline}</a>
+            <a href={`mailto:${email}`} className="block">✉ {email}</a>
           </div>
           <div className="fixed inset-x-0 bottom-0 border-t border-gray-100 bg-white p-4">
             <Link

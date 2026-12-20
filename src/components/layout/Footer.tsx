@@ -2,9 +2,13 @@ import Link from 'next/link'
 import React from 'react'
 
 import { Container } from '@/components/ui/Display'
-import { PRODUCT_GROUPS, SITE, SOLUTION_GROUPS } from '@/lib/site'
+import { getCategories } from '@/lib/catalog/queries'
+import { getSiteSettings, getSolutions } from '@/lib/content/queries'
 
-export function Footer() {
+export async function Footer() {
+  const [SITE, solutions, categories] = await Promise.all([getSiteSettings(), getSolutions(), getCategories()]).catch(
+    async () => [await getSiteSettings(), [], []] as const,
+  )
   return (
     <footer className="mt-24 bg-navy-950 text-sm text-gray-200">
       <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
@@ -22,16 +26,20 @@ export function Footer() {
         <div>
           <p className="mb-3 font-semibold text-white">Giải pháp</p>
           <ul className="space-y-1.5">
-            {SOLUTION_GROUPS.slice(0, 6).map((name) => (
-              <li key={name}>{name}</li>
+            {solutions.slice(0, 6).map((x) => (
+              <li key={x.id}>
+                <Link href={`/giai-phap/${x.slug}`} className="hover:text-white">{x.title}</Link>
+              </li>
             ))}
           </ul>
         </div>
         <div>
           <p className="mb-3 font-semibold text-white">Sản phẩm</p>
           <ul className="space-y-1.5">
-            {PRODUCT_GROUPS.slice(0, 6).map((name) => (
-              <li key={name}>{name}</li>
+            {categories.filter((c) => !c.parent).slice(0, 6).map((c) => (
+              <li key={c.id}>
+                <Link href={`/danh-muc/${c.slug}`} className="hover:text-white">{c.name}</Link>
+              </li>
             ))}
           </ul>
         </div>
@@ -41,6 +49,7 @@ export function Footer() {
             <li><Link href="/yeu-cau-bao-gia" className="hover:text-white">Yêu cầu báo giá</Link></li>
             <li><Link href="/gui-boq" className="hover:text-white">Gửi BOQ</Link></li>
             <li><Link href="/tai-lieu" className="hover:text-white">Tài liệu kỹ thuật</Link></li>
+            <li><Link href="/gioi-thieu" className="hover:text-white">Giới thiệu</Link></li>
             <li><Link href="/lien-he" className="hover:text-white">Liên hệ</Link></li>
           </ul>
         </div>

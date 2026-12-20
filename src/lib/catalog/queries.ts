@@ -417,6 +417,24 @@ export const getPublicProductBySlug = cache(async (slug: string): Promise<Produc
   }
 })
 
+/** Thẻ sản phẩm công khai theo danh sách id (giữ thứ tự), dùng cho giải pháp / dự án / tin tức */
+export async function getProductCardsByIds(ids: string[]): Promise<ProductCard[]> {
+  if (!ids.length) return []
+  const payload = await getPayloadClient()
+  const res = await payload.find({
+    collection: 'products',
+    ...PUBLIC,
+    where: { id: { in: ids.slice(0, 50) } },
+    pagination: false,
+    depth: 1,
+    select: CARD_SELECT,
+    locale: 'vi',
+  })
+  const prices = await publicPrices(res.docs.map((p) => p.id))
+  const order = new Map(ids.map((id, i) => [id, i]))
+  return (res.docs as Product[]).sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0)).map((p) => toCard(p, prices))
+}
+
 /** Sản phẩm cho trang so sánh (tối đa 4) */
 export async function getProductsForCompare(slugs: string[]) {
   const payload = await getPayloadClient()

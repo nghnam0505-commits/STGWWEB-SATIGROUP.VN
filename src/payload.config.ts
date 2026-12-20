@@ -20,6 +20,11 @@ import { ProductPrices } from './collections/catalog/ProductPrices'
 import { Products } from './collections/catalog/Products'
 import { ProductVariants } from './collections/catalog/ProductVariants'
 import { SpecDefinitions } from './collections/catalog/SpecDefinitions'
+import { Pages } from './collections/content/Pages'
+import { Posts } from './collections/content/Posts'
+import { Projects } from './collections/content/Projects'
+import { Solutions } from './collections/content/Solutions'
+import { SiteSettings } from './globals/SiteSettings'
 import { Media } from './collections/Media'
 import { Roles } from './collections/Roles'
 import { Users } from './collections/Users'
@@ -70,12 +75,17 @@ export default buildConfig({
     Documents,
     ProductPrices,
     InventoryReferences,
+    Solutions,
+    Projects,
+    Posts,
+    Pages,
     Media,
     ImportBatches,
     Users,
     Roles,
     AuditLogs,
   ]),
+  globals: [SiteSettings],
   editor: richTextEditor,
   // Chỉ chấp nhận cookie đăng nhập từ chính domain của website
   cors: [serverURL],

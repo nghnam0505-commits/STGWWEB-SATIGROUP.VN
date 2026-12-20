@@ -7,6 +7,9 @@ import { SITE } from '@/lib/site'
 
 import './globals.css'
 
+// Header/footer đọc cài đặt từ CMS ở mỗi request: không prerender lúc build (build không có database)
+export const dynamic = 'force-dynamic'
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {

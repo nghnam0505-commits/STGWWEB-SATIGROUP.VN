@@ -75,6 +75,10 @@ export interface Config {
     documents: Document;
     'product-prices': ProductPrice;
     'inventory-references': InventoryReference;
+    solutions: Solution;
+    projects: Project;
+    posts: Post;
+    pages: Page;
     media: Media;
     'import-batches': ImportBatch;
     users: User;
@@ -95,6 +99,10 @@ export interface Config {
     documents: DocumentsSelect<false> | DocumentsSelect<true>;
     'product-prices': ProductPricesSelect<false> | ProductPricesSelect<true>;
     'inventory-references': InventoryReferencesSelect<false> | InventoryReferencesSelect<true>;
+    solutions: SolutionsSelect<false> | SolutionsSelect<true>;
+    projects: ProjectsSelect<false> | ProjectsSelect<true>;
+    posts: PostsSelect<false> | PostsSelect<true>;
+    pages: PagesSelect<false> | PagesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     'import-batches': ImportBatchesSelect<false> | ImportBatchesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
@@ -109,8 +117,12 @@ export interface Config {
     defaultIDType: string;
   };
   fallbackLocale: ('false' | 'none' | 'null') | false | null | ('vi' | 'en') | ('vi' | 'en')[];
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    'site-settings': SiteSetting;
+  };
+  globalsSelect: {
+    'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+  };
   locale: 'vi' | 'en';
   widgets: {
     collections: CollectionsWidget;
@@ -259,6 +271,7 @@ export interface Brand {
    * Bắt buộc khi chọn "Đối tác ủy quyền".
    */
   partnerCertificate?: (string | null) | Document;
+  showOnHome?: boolean | null;
   sortOrder?: number | null;
   seo?: {
     title?: string | null;
@@ -522,6 +535,207 @@ export interface InventoryReference {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "solutions".
+ */
+export interface Solution {
+  id: string;
+  title: string;
+  summary: string;
+  image?: (string | null) | Media;
+  content?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  benefits?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  relatedCategories?: (string | Category)[] | null;
+  /**
+   * Chỉ sản phẩm đã xác minh + công khai mới hiện trên website.
+   */
+  featuredProducts?: (string | Product)[] | null;
+  isFeatured?: boolean | null;
+  sortOrder?: number | null;
+  /**
+   * Để trống sẽ tự tạo từ tiêu đề.
+   */
+  slug: string;
+  status: 'draft' | 'published';
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Tên khách hàng chỉ hiện khi tick "Được phép nêu tên khách hàng". Chỉ dùng ảnh công trình của SatiGroup.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "projects".
+ */
+export interface Project {
+  id: string;
+  title: string;
+  location?: string | null;
+  year?: number | null;
+  clientName?: string | null;
+  clientPublic?: boolean | null;
+  summary?: string | null;
+  scope?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  content?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  /**
+   * Chỉ ảnh do SatiGroup chụp / sở hữu. Không dùng ảnh stock.
+   */
+  gallery?:
+    | {
+        image: string | Media;
+        ownedBySatigroup?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  solutions?: (string | Solution)[] | null;
+  products?: (string | Product)[] | null;
+  dataSource?: ('confirmed' | 'legacy_site') | null;
+  isFeatured?: boolean | null;
+  sortOrder?: number | null;
+  /**
+   * Để trống sẽ tự tạo từ tiêu đề.
+   */
+  slug: string;
+  status: 'draft' | 'published';
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts".
+ */
+export interface Post {
+  id: string;
+  title: string;
+  category?: ('technical' | 'company' | 'product' | 'project') | null;
+  excerpt?: string | null;
+  cover?: (string | null) | Media;
+  content: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  };
+  relatedProducts?: (string | Product)[] | null;
+  /**
+   * Để trống sẽ tự tạo từ tiêu đề.
+   */
+  slug: string;
+  status: 'draft' | 'published';
+  publishedAt?: string | null;
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages".
+ */
+export interface Page {
+  id: string;
+  title: string;
+  intro?: string | null;
+  content: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  };
+  /**
+   * Để trống sẽ tự tạo từ tiêu đề.
+   */
+  slug: string;
+  status: 'draft' | 'published';
+  seo?: {
+    title?: string | null;
+    description?: string | null;
+    canonical?: string | null;
+    ogImage?: (string | null) | Media;
+  };
+  createdBy?: (string | null) | User;
+  updatedBy?: (string | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "import-batches".
  */
 export interface ImportBatch {
@@ -647,6 +861,22 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'inventory-references';
         value: string | InventoryReference;
+      } | null)
+    | ({
+        relationTo: 'solutions';
+        value: string | Solution;
+      } | null)
+    | ({
+        relationTo: 'projects';
+        value: string | Project;
+      } | null)
+    | ({
+        relationTo: 'posts';
+        value: string | Post;
+      } | null)
+    | ({
+        relationTo: 'pages';
+        value: string | Page;
       } | null)
     | ({
         relationTo: 'media';
@@ -849,6 +1079,7 @@ export interface BrandsSelect<T extends boolean = true> {
   website?: T;
   partnerStatus?: T;
   partnerCertificate?: T;
+  showOnHome?: T;
   sortOrder?: T;
   seo?:
     | T
@@ -944,6 +1175,135 @@ export interface InventoryReferencesSelect<T extends boolean = true> {
   stockStatus?: T;
   quantity?: T;
   syncedAt?: T;
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "solutions_select".
+ */
+export interface SolutionsSelect<T extends boolean = true> {
+  title?: T;
+  summary?: T;
+  image?: T;
+  content?: T;
+  benefits?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  relatedCategories?: T;
+  featuredProducts?: T;
+  isFeatured?: T;
+  sortOrder?: T;
+  slug?: T;
+  status?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "projects_select".
+ */
+export interface ProjectsSelect<T extends boolean = true> {
+  title?: T;
+  location?: T;
+  year?: T;
+  clientName?: T;
+  clientPublic?: T;
+  summary?: T;
+  scope?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  content?: T;
+  gallery?:
+    | T
+    | {
+        image?: T;
+        ownedBySatigroup?: T;
+        id?: T;
+      };
+  solutions?: T;
+  products?: T;
+  dataSource?: T;
+  isFeatured?: T;
+  sortOrder?: T;
+  slug?: T;
+  status?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts_select".
+ */
+export interface PostsSelect<T extends boolean = true> {
+  title?: T;
+  category?: T;
+  excerpt?: T;
+  cover?: T;
+  content?: T;
+  relatedProducts?: T;
+  slug?: T;
+  status?: T;
+  publishedAt?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
+  createdBy?: T;
+  updatedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages_select".
+ */
+export interface PagesSelect<T extends boolean = true> {
+  title?: T;
+  intro?: T;
+  content?: T;
+  slug?: T;
+  status?: T;
+  seo?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        canonical?: T;
+        ogImage?: T;
+      };
   createdBy?: T;
   updatedBy?: T;
   updatedAt?: T;
@@ -1119,6 +1479,112 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-settings".
+ */
+export interface SiteSetting {
+  id: string;
+  legalName: string;
+  taxCode?: string | null;
+  address?: string | null;
+  hotline?: string | null;
+  email?: string | null;
+  workingHours?: string | null;
+  mapEmbedUrl?: string | null;
+  zaloUrl?: string | null;
+  heroEyebrow?: string | null;
+  heroTitle?: string | null;
+  heroSubtitle?: string | null;
+  heroImage?: (string | null) | Media;
+  /**
+   * Để trống để ẩn khối số liệu.
+   */
+  stats?:
+    | {
+        value: string;
+        label: string;
+        id?: string | null;
+      }[]
+    | null;
+  processSteps?:
+    | {
+        title: string;
+        description?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  commitments?:
+    | {
+        title: string;
+        description?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Chỉ thêm chứng nhận có file thật. Để trống để ẩn.
+   */
+  certificates?:
+    | {
+        title: string;
+        issuer?: string | null;
+        image?: (string | null) | Media;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-settings_select".
+ */
+export interface SiteSettingsSelect<T extends boolean = true> {
+  legalName?: T;
+  taxCode?: T;
+  address?: T;
+  hotline?: T;
+  email?: T;
+  workingHours?: T;
+  mapEmbedUrl?: T;
+  zaloUrl?: T;
+  heroEyebrow?: T;
+  heroTitle?: T;
+  heroSubtitle?: T;
+  heroImage?: T;
+  stats?:
+    | T
+    | {
+        value?: T;
+        label?: T;
+        id?: T;
+      };
+  processSteps?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        id?: T;
+      };
+  commitments?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        id?: T;
+      };
+  certificates?:
+    | T
+    | {
+        title?: T;
+        issuer?: T;
+        image?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
