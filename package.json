@@ -20,18 +20,21 @@
     "typecheck": "tsc --noEmit",
     "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate",
     "migrate:create": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:create",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "seed:catalog": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-catalog.ts"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.97.0",
     "@payloadcms/email-nodemailer": "3.97.0",
     "@payloadcms/next": "3.97.0",
+    "@payloadcms/plugin-nested-docs": "3.97.0",
     "@payloadcms/richtext-lexical": "3.97.0",
     "@payloadcms/storage-s3": "3.97.0",
     "@payloadcms/translations": "3.97.0",
     "@payloadcms/ui": "3.97.0",
     "cross-env": "^7.0.3",
     "dotenv": "16.4.7",
+    "exceljs": "^4.4.0",
     "graphql": "^16.8.1",
     "next": "16.4.6",
     "payload": "3.97.0",
