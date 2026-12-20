@@ -7,8 +7,9 @@ import { en } from '@payloadcms/translations/languages/en'
 import { vi } from '@payloadcms/translations/languages/vi'
 import path from 'path'
 import { buildConfig } from 'payload'
-import sharp from 'sharp'
 import { fileURLToPath } from 'url'
+
+import { loadSharp } from './lib/media/sharp'
 
 import { AuditLogs } from './collections/AuditLogs'
 import { Brands } from './collections/catalog/Brands'
@@ -127,7 +128,7 @@ export default buildConfig({
         },
       })
     : undefined,
-  sharp,
+  sharp: await loadSharp(),
   plugins: [
     nestedDocsPlugin({
       collections: ['categories'],

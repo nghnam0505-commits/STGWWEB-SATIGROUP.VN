@@ -25,3 +25,7 @@
 | 6 | Ảnh đã tải lên trước Phase 6 vẫn giữ bản thu nhỏ định dạng cũ (chỉ ảnh mới tạo WebP) | Thấp | Tải lại nếu cần |
 | 6 | CSP hiện ở mức tối thiểu (frame-ancestors, base-uri, object-src, form-action); chưa giới hạn script-src vì trang quản trị Payload cần inline script | Thấp | Xem xét sau go-live |
 | 6 | Bộ đệm redirect 60 giây theo từng tiến trình: sửa redirect trong CMS có hiệu lực sau tối đa 1 phút | — | Cố ý |
+
+## VPS có CPU ảo đời cũ (không hỗ trợ x86-64-v2 / SSE4.1)
+- Thư viện ảnh `sharp` (cả bản native lẫn WebAssembly) không chạy được trên loại CPU này. `src/lib/media/sharp.ts` sẽ tự bỏ qua sharp: website và upload vẫn hoạt động, ảnh được lưu nguyên bản nhưng không tạo cỡ thu nhỏ/WebP. Log khởi động in cảnh báo `[media] Không nạp được sharp`.
+- Cách khắc phục triệt để: yêu cầu nhà cung cấp VPS đổi CPU model sang `host` (host-passthrough) hoặc loại có x86-64-v2, rồi build lại (`docker compose ... up -d --build app`). Có thể tạo lại các cỡ ảnh bằng cách lưu lại từng ảnh trong trang quản trị.
