@@ -138,7 +138,7 @@ $COMPOSE --profile tools run --rm tools pnpm seed:catalog
 $COMPOSE --profile tools run --rm tools pnpm seed:content
 
 # Sao lưu hằng ngày 02:00
-( crontab -l 2>/dev/null | grep -v 'satigroup/scripts/backup.sh'; echo "0 2 * * * cd $DIR && ./scripts/backup.sh >> /var/log/satigroup-backup.log 2>&1" ) | crontab -
+( { crontab -l 2>/dev/null || true; } | { grep -v 'satigroup/scripts/backup.sh' || true; }; echo "0 2 * * * cd $DIR && ./scripts/backup.sh >> /var/log/satigroup-backup.log 2>&1" ) | crontab -
 
 echo
 echo "==================== XONG ===================="
