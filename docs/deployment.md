@@ -18,6 +18,26 @@ Script làm toàn bộ các mục 1, 3, 4, 5, 7 bên dưới: tường lửa, sw
 
 Seed/migrate thủ công: `docker compose -f docker-compose.prod.yml --profile tools run --rm tools pnpm seed:content`.
 
+### 0b. Máy chủ đã dùng Cloudflare Tunnel (VPS hiện tại, chạy chung với PMS)
+
+VPS 103.1.237.59 đang chạy ứng dụng PMS qua `cloudflared`, không mở cổng 80/443. Staging chạy song song, không đụng PMS:
+
+1. Cloudflare DNS: xóa bản ghi A `staging` nếu đã tạo.
+2. Cloudflare Zero Trust → Networks → Tunnels → tunnel của PMS → Public Hostname → Add: `staging.satigroup.vn`, Service `HTTP` → `localhost:8081`.
+   (Nếu cloudflared dùng file `/etc/cloudflared/config.yml` thay vì cấu hình trên dashboard: thêm rule `hostname: staging.satigroup.vn` / `service: http://localhost:8081` trước rule `http_status:404`, rồi `sudo systemctl restart cloudflared`.)
+3. Trên VPS:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/nghnam0505-commits/STGWWEB-SATIGROUP.VN/main/scripts/install-staging.sh -o install.sh
+sudo bash install.sh staging.satigroup.vn --tunnel
+```
+
+Chế độ `--tunnel`: không kiểm tra bản ghi A, không mở cổng tường lửa, không chạy `apt upgrade`, không xin chứng chỉ Let's Encrypt (Cloudflare lo HTTPS), nginx staging chỉ nghe `127.0.0.1:8081` (đổi bằng `HTTP_PORT=...`). Mọi lệnh compose sau đó thêm `-f docker-compose.tunnel.yml`:
+
+```bash
+docker compose -f docker-compose.prod.yml -f docker-compose.tunnel.yml up -d app
+```
+
 ## 1. Chuẩn bị máy chủ (làm một lần)
 
 ```bash
