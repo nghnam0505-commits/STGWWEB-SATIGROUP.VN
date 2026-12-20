@@ -3,11 +3,13 @@ import React from 'react'
 
 import { ButtonLink } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Display'
-import { MAIN_NAV, SITE } from '@/lib/site'
+import { getSiteSettings } from '@/lib/content/queries'
+import { MAIN_NAV } from '@/lib/site'
 
 import { MobileMenu } from './MobileMenu'
 
-export function Header() {
+export async function Header() {
+  const SITE = await getSiteSettings()
   return (
     <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/95 backdrop-blur">
       <div className="hidden bg-navy-900 text-xs text-gray-100 md:block">
@@ -35,7 +37,7 @@ export function Header() {
           <ButtonLink href="/yeu-cau-bao-gia" size="sm" className="hidden sm:inline-flex">
             Yêu cầu báo giá
           </ButtonLink>
-          <MobileMenu />
+          <MobileMenu hotline={SITE.hotline} hotlineHref={SITE.hotlineHref} email={SITE.email} />
         </div>
       </Container>
     </header>

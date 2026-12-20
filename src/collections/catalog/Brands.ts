@@ -54,6 +54,7 @@ export const Brands: CollectionConfig = {
           ? 'Cần tải giấy chứng nhận trước khi ghi "Đối tác ủy quyền".'
           : true,
     },
+    { name: 'showOnHome', label: 'Hiện ở "Thương hiệu chúng tôi cung cấp" (trang chủ)', type: 'checkbox', defaultValue: false, admin: { position: 'sidebar' } },
     { name: 'sortOrder', label: 'Thứ tự', type: 'number', defaultValue: 0, admin: { position: 'sidebar' } },
     seoGroup,
     ...systemFields,

@@ -21,7 +21,8 @@
     "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate",
     "migrate:create": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:create",
     "format": "prettier --write .",
-    "seed:catalog": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-catalog.ts"
+    "seed:catalog": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-catalog.ts",
+    "seed:content": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-content.ts"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.97.0",
