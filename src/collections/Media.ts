@@ -18,9 +18,10 @@ export const Media: CollectionConfig = {
   upload: {
     mimeTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/avif'], // không nhận SVG để tránh XSS
     imageSizes: [
-      { name: 'thumbnail', width: 320 },
-      { name: 'card', width: 640 },
-      { name: 'large', width: 1280 },
+      // Ảnh thu nhỏ chuyển sang WebP để trang tải nhanh; ảnh gốc giữ nguyên định dạng
+      { name: 'thumbnail', width: 320, formatOptions: { format: 'webp', options: { quality: 80 } } },
+      { name: 'card', width: 640, formatOptions: { format: 'webp', options: { quality: 80 } } },
+      { name: 'large', width: 1280, formatOptions: { format: 'webp', options: { quality: 82 } } },
     ],
     adminThumbnail: 'thumbnail',
     focalPoint: true,

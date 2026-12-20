@@ -3,6 +3,7 @@ import type { Payload } from 'payload'
 
 import { hit } from './rateLimit'
 import { checkFiles, MIN_FILL_MS, parseLeadForm, type LeadErrors } from './validate'
+import { scanBuffer } from './virusScan'
 
 export type LeadResult = { ok: true; code: string } | { ok: false; errors: LeadErrors }
 
@@ -39,6 +40,16 @@ export async function submitLead(payload: Payload, fd: FormData, meta: { ip: str
   if (data.type === 'boq' && checked.files.length === 0 && !errors.files) errors.files = 'Vui lòng đính kèm file BOQ hoặc bản vẽ.'
 
   if (Object.keys(errors).length) return { ok: false, errors }
+
+  // Quét virus (nếu đã cấu hình ClamAV). Nhiễm → từ chối; ClamAV lỗi → vẫn nhận nhưng ghi log
+  for (const f of checked.files) {
+    const scan = await scanBuffer(f.data)
+    if (scan.status === 'infected') {
+      payload.logger.warn({ signature: scan.signature }, 'Chặn file nhiễm mã độc từ form khách')
+      return { ok: false, errors: { files: `File "${f.name}" không an toàn và đã bị từ chối.` } }
+    }
+    if (scan.status === 'error') payload.logger.error({ message: scan.message }, 'Không quét được virus file khách gửi')
+  }
 
   // Chỉ giữ liên kết tới sản phẩm/giải pháp đang công khai
   const productIds = [...new Set(data.items.map((i) => i.product).filter(Boolean))] as string[]

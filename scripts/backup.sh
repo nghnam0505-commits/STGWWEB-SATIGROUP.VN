@@ -23,4 +23,20 @@ ls -1t "$DEST"/db-*.dump | tail -n +15 | xargs -r rm --
 ls -1t "$DEST"/s3-*.tar.gz | tail -n +15 | xargs -r rm --
 
 echo "[$(date)] Xong: $DEST/db-$STAMP.dump, $DEST/s3-$STAMP.tar.gz"
-echo "Nhớ đồng bộ thư mục $DEST ra kho lưu trữ ngoài máy chủ (rclone, S3 khác...)."
+
+# Đẩy bản sao ra kho S3 ngoài máy chủ (khuyến nghị). Cấu hình trong .env:
+#   BACKUP_S3_ENDPOINT=https://...  BACKUP_S3_BUCKET=satigroup-backup
+#   BACKUP_S3_ACCESS_KEY_ID=...     BACKUP_S3_SECRET_ACCESS_KEY=...  BACKUP_S3_REGION=auto
+if [[ -n "${BACKUP_S3_BUCKET:-}" ]]; then
+  echo "[$(date)] Đẩy bản sao ra s3://$BACKUP_S3_BUCKET ..."
+  for f in "db-$STAMP.dump" "s3-$STAMP.tar.gz"; do
+    docker run --rm -v "$DEST":/backup:ro \
+      -e AWS_ACCESS_KEY_ID="$BACKUP_S3_ACCESS_KEY_ID" -e AWS_SECRET_ACCESS_KEY="$BACKUP_S3_SECRET_ACCESS_KEY" \
+      -e AWS_DEFAULT_REGION="${BACKUP_S3_REGION:-auto}" \
+      amazon/aws-cli ${BACKUP_S3_ENDPOINT:+--endpoint-url "$BACKUP_S3_ENDPOINT"} \
+      s3 cp "/backup/$f" "s3://$BACKUP_S3_BUCKET/$(hostname)/$f" --only-show-errors
+  done
+  echo "[$(date)] Đã đẩy bản sao ra ngoài máy chủ."
+else
+  echo "CẢNH BÁO: chưa cấu hình BACKUP_S3_BUCKET – bản sao chỉ nằm trên máy chủ này."
+fi

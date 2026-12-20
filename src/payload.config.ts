@@ -23,6 +23,7 @@ import { SpecDefinitions } from './collections/catalog/SpecDefinitions'
 import { Pages } from './collections/content/Pages'
 import { RfqFiles } from './collections/leads/RfqFiles'
 import { RfqRequests } from './collections/leads/RfqRequests'
+import { Redirects } from './collections/seo/Redirects'
 import { Posts } from './collections/content/Posts'
 import { Projects } from './collections/content/Projects'
 import { Solutions } from './collections/content/Solutions'
@@ -92,6 +93,7 @@ export default buildConfig({
     Pages,
     RfqRequests,
     RfqFiles,
+    Redirects,
     Media,
     ImportBatches,
     Users,
