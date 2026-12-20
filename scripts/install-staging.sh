@@ -87,7 +87,7 @@ EMAIL_FROM_NAME=SatiGroup
 RFQ_NOTIFY_EMAIL=admin@satigroup.vn
 
 # Staging: bật Basic Auth, chặn Google index
-BASIC_AUTH=Staging SatiGroup
+BASIC_AUTH="Staging SatiGroup"
 ALLOW_INDEXING=false
 
 CLAMAV_HOST=
