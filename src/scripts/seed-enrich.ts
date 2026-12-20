@@ -4,6 +4,8 @@
  * - Thông số thêm vào luôn "chưa xác minh", kèm link nguồn; ảnh ghi nguồn, chưa xác minh quyền
  * - KHÔNG đổi trạng thái xác minh / công khai của sản phẩm
  * - Ảnh được tải trực tiếp từ website hãng lúc chạy (cần Internet); lỗi tải thì bỏ qua ảnh đó
+ * - Tải logo cho hãng chưa có logo từ seed/assets/brand-logos.json
+ * - Cuối cùng điền SEO mặc định (meta title/description/ảnh OG) cho sản phẩm còn trống
  * Chạy: pnpm seed:enrich   (chạy lại an toàn)
  */
 import config from '@payload-config'
@@ -34,8 +36,8 @@ const defByKey = new Map(defs.docs.map((d) => [d.key, d as SpecDefinition]))
 // Bỏ ảnh không phải ảnh sản phẩm (bìa datasheet, logo, banner)
 const NOT_PRODUCT = /cover-datasheet|logo|banner|icon|sprite|placeholder/i
 
-async function download(url: string): Promise<{ data: Buffer; mimetype: string; ext: string } | null> {
-  if (!isSafeImageUrl(url) || NOT_PRODUCT.test(url)) return null
+async function download(url: string, allowLogo = false): Promise<{ data: Buffer; mimetype: string; ext: string } | null> {
+  if (!isSafeImageUrl(url) || (!allowLogo && NOT_PRODUCT.test(url))) return null
   try {
     const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SatiGroupCatalog/1.0)' } })
     if (!res.ok) return null
@@ -118,6 +120,52 @@ for (const [code, it] of items) {
     nProducts++
   }
 }
+// Logo hãng còn thiếu
+const LOGOS = path.resolve(process.cwd(), 'seed/assets/brand-logos.json')
+if (!noImages && fs.existsSync(LOGOS)) {
+  // Mỗi hãng có thể có nhiều link dự phòng; dùng link đầu tiên tải được
+  const logos = JSON.parse(fs.readFileSync(LOGOS, 'utf8')) as Record<string, { url: string; source: string }[]>
+  let nLogo = 0
+  for (const [slug, list] of Object.entries(logos)) {
+    const b = (await payload.find({ collection: 'brands', where: { slug: { equals: slug } }, limit: 1, depth: 0, overrideAccess: true })).docs[0]
+    if (!b || b.logo) continue
+    let file: Awaited<ReturnType<typeof download>> = null
+    let l = list[0]
+    for (const cand of list) {
+      file = await download(cand.url, true)
+      if (file) {
+        l = cand
+        break
+      }
+    }
+    if (!file || !l) {
+      payload.logger.warn(`Không tải được logo ${slug}`)
+      continue
+    }
+    const media = await payload.create({
+      collection: 'media',
+      ...sys(),
+      data: { alt: `Logo ${b.name}`, source: l.source, rightsVerified: false },
+      file: { data: file.data, mimetype: file.mimetype, name: `logo-${slug}.${file.ext}`, size: file.data.length },
+    })
+    await payload.update({ collection: 'brands', id: b.id, ...sys(), data: { logo: media.id } })
+    nLogo++
+  }
+  payload.logger.info(`Logo hãng: thêm ${nLogo}`)
+}
+
+// SEO mặc định cho mọi sản phẩm còn trống (hook của Products tự điền khi lưu)
+let nSeo = 0
+const all = await payload.find({ collection: 'products', pagination: false, depth: 0, overrideAccess: true, locale: 'vi' })
+for (const p of all.docs) {
+  const seo = (p.seo ?? {}) as { title?: string | null; description?: string | null; ogImage?: unknown }
+  const hasImage = (p.gallery ?? []).length > 0
+  if (seo.title && seo.description && (seo.ogImage || !hasImage)) continue
+  await payload.update({ collection: 'products', id: p.id, ...sys(), data: {}, locale: 'vi' })
+  nSeo++
+}
+payload.logger.info(`SEO: điền mặc định cho ${nSeo} sản phẩm`)
+
 payload.logger.info(`Cập nhật ${nProducts} sản phẩm: +${nSpecs} thông số (chưa xác minh), +${nImgs} ảnh, +${nDesc} mô tả ngắn; ${nImgFail} ảnh không tải được (bỏ qua)`)
 payload.logger.info('Xong.')
 process.exit(0)

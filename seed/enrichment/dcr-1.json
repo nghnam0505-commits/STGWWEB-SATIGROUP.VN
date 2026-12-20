@@ -4,7 +4,7 @@
    "code": "SATI-DCR-0001",
    "official_url": "https://www.apc.com/us/en/product/AR3100/",
    "specs": {
-    "rack_height": "42U",
+    "rack_units": "42U",
     "width": "600 mm",
     "depth": "1070 mm"
    },
@@ -15,7 +15,7 @@
    "code": "SATI-DCR-0002",
    "official_url": "https://www.apc.com/us/en/product/AR3300/",
    "specs": {
-    "rack_height": "42U",
+    "rack_units": "42U",
     "width": "600 mm",
     "depth": "1070 mm"
    },
@@ -26,7 +26,7 @@
    "code": "SATI-DCR-0003",
    "official_url": "https://www.apc.com/us/en/product/AR3350/",
    "specs": {
-    "rack_height": "42U",
+    "rack_units": "42U",
     "width": "600 mm",
     "depth": "1070 mm"
    },
@@ -38,7 +38,7 @@
    "official_url": "https://www.eaton.com/us/en-us/skuPage.9PXEBM240RT.html",
    "specs": {
     "type": "Extended battery module (EBM)",
-    "rack_height": "3U"
+    "rack_units": "3U"
    },
    "images": [],
    "short_description": "Mô-đun pin mở rộng Eaton 9PX EBM cao 3U dùng cho các UPS 9PX."
@@ -47,8 +47,8 @@
    "code": "SATI-DCR-0016",
    "official_url": "https://www.rittal.com/com-en/products/PG20231215ITI101/PG20240402ITI203/PRO107764?variantId=5309136",
    "specs": {
-    "rack_height": "42 U",
-    "mounting_rails": "482.6 mm (19 inch) mounting angles",
+    "rack_units": "42 U",
+    "mounting_type_x": "482.6 mm (19 inch) mounting angles",
     "protection_rating": "IP55"
    },
    "images": [],
@@ -58,8 +58,8 @@
    "code": "SATI-DCR-0017",
    "official_url": "https://www.rittal.com/us-en_US/products/PG20231215ITI101/PG20240402ITI203/PRO136492?variantId=9982225",
    "specs": {
-    "rack_height": "42 U",
-    "dimensions": "2000 x 800 x 1000 mm (H x W x D)",
+    "rack_units": "42 U",
+    "dimensions_mm": "2000 x 800 x 1000 mm (H x W x D)",
     "material": "Carbon steel",
     "viewing_door": "Polycarbonate, 3 mm",
     "mounting": "19 inch mounting angles"
@@ -80,7 +80,7 @@
    "code": "SATI-DCR-0010",
    "official_url": "https://www.se.com/ww/en/product-range/61827-netshelter-sx/",
    "specs": {
-    "rack_height": "42U"
+    "rack_units": "42U"
    },
    "images": [],
    "short_description": "NetShelter SX 42U là tủ rack 42U thuộc dòng NetShelter SX của Schneider Electric."
@@ -89,7 +89,7 @@
    "code": "SATI-DCR-0011",
    "official_url": "https://www.vertiv.com/en-us/products-catalog/facilities-enclosures-and-racks/racks-and-containment/vertiv-vr-rack/",
    "specs": {
-    "rack_height": "42U"
+    "rack_units": "42U"
    },
    "images": [],
    "short_description": "Vertiv VR Rack 42U là tủ rack 42U thuộc dòng VR Rack của Vertiv."
@@ -108,7 +108,7 @@
    "code": "SATI-DCR-0019",
    "official_url": "https://assets.legrand.com/pim/NP-FT-GT/LCS3_SERVERCABINET-TDV05-Print-Ready_EN.pdf",
    "specs": {
-    "rack_height": "42U"
+    "rack_units": "42U"
    },
    "images": [],
    "short_description": "Tủ rack server LCS³ cao 42U của Legrand dành cho máy chủ, switch, patch panel, router và thiết bị lưu trữ."

@@ -9,6 +9,7 @@ import { setSystemFields, systemFields } from '@/hooks/systemFields'
 
 import { bulkPublishEndpoint, bulkVerifyEndpoint, productImportEndpoints } from './importEndpoints'
 import { seoGroup } from './seoFields'
+import { buildProductSeoDescription, buildProductSeoTitle } from '@/lib/catalog/seo'
 
 /** Điều kiện để một sản phẩm hiển thị công khai */
 export const PUBLIC_PRODUCT_WHERE: Where = {
@@ -76,6 +77,33 @@ export const Products: CollectionConfig = {
           const brandName = brand?.name ?? ''
           if (!data.name && !originalDoc?.name) data.name = `${brandName} ${model}`.trim()
           if (!data.slug && !originalDoc?.slug) data.slug = slugify(`${brandName} ${model}`)
+        }
+
+        // SEO mặc định: điền meta title/description/ảnh OG khi còn trống
+        const seo = { ...(originalDoc?.seo ?? {}), ...(data.seo ?? {}) } as { title?: string | null; description?: string | null; ogImage?: unknown }
+        const name = (data.name ?? originalDoc?.name) as string | undefined
+        if (name && (!seo.title || !seo.description || !seo.ogImage)) {
+          const catId = relId(data.primaryCategory ?? originalDoc?.primaryCategory)
+          const [brandDoc, catDoc] = await Promise.all([
+            brandId ? req.payload.findByID({ collection: 'brands', id: brandId, depth: 0, req }).catch(() => null) : null,
+            catId ? req.payload.findByID({ collection: 'categories', id: catId, depth: 0, req }).catch(() => null) : null,
+          ])
+          const input = {
+            name,
+            model,
+            brand: brandDoc?.name,
+            category: catDoc?.name,
+            shortDescription: (data.shortDescription ?? originalDoc?.shortDescription) as string | null | undefined,
+          }
+          if (!seo.title) seo.title = buildProductSeoTitle(input)
+          if (!seo.description) seo.description = buildProductSeoDescription(input)
+          if (!seo.ogImage) {
+            const gallery = (data.gallery ?? originalDoc?.gallery ?? []) as { image?: unknown; isMain?: boolean | null }[]
+            const main = gallery.find((g) => g.isMain) ?? gallery[0]
+            const img = relId(main?.image)
+            if (img) seo.ogImage = img
+          }
+          data.seo = { ...seo, ogImage: relId(seo.ogImage) }
         }
         return data
       },
