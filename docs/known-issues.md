@@ -9,7 +9,7 @@
 | 2 | Sao lưu chưa tự đẩy ra kho ngoài máy chủ, chưa có quét virus file upload | Trung bình | Phase 6 |
 | 3 | Bộ lọc/facet tính trong bộ nhớ trên danh sách sản phẩm công khai của danh mục. Đủ nhanh tới vài nghìn mã; nếu vượt ~10.000 mã cần chuyển sang SQL + cache | Thấp | Theo dõi khi catalog lớn |
 | 3 | Cả 300 sản phẩm seed đang "Chờ xác minh" nên website chưa hiển thị sản phẩm nào (đúng quy tắc). Cần kỹ thuật xác minh thông số + nguồn rồi công khai trong admin | Trung bình | Việc nhập liệu của SatiGroup |
-| 3 | Import Excel không đổi trạng thái xác minh/công khai (cố ý). Chưa có thao tác công khai hàng loạt | Thấp | Thêm bulk action nếu cần |
+| 3 | Import Excel không đổi trạng thái xác minh/công khai (cố ý); dùng nút "Công khai hàng loạt" trong danh sách sản phẩm | — | Đã có |
 | 3 | Import Excel không xóa giá trị thông số (ô trống = không đổi) | Thấp | Xóa trong admin |
 | 3 | Trang `/yeu-cau-bao-gia` (nút báo giá trên trang sản phẩm) làm ở Phase 5 | Trung bình | Phase 5 |
 | 3 | Ảnh sản phẩm dùng `<img>`; tối ưu ảnh (next/image + S3 loader) và sitemap sản phẩm làm ở Phase 6 | Thấp | Phase 6 |

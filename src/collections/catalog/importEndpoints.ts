@@ -2,6 +2,7 @@ import type { Endpoint, PayloadRequest } from 'payload'
 
 import { roleOf } from '@/access'
 import { can } from '@/access/roles'
+import { BULK_MAX, bulkSetPublish } from '@/lib/catalog/bulk'
 import { buildExport, buildTemplate, commitImport, MAX_FILE_BYTES, planImport, readRows, rollbackBatch, summarize } from '@/lib/catalog/excel'
 
 const XLSX = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
@@ -71,6 +72,35 @@ export const productImportEndpoints: Endpoint[] = [
     },
   },
 ]
+
+export const bulkPublishEndpoint: Endpoint = {
+  // POST /api/products/bulk-publish  { action: 'publish'|'unpublish', ids?: string[], allVerifiedDrafts?: boolean, categoryId?: string }
+  path: '/bulk-publish',
+  method: 'post',
+  handler: async (req) => {
+    if (!req.user || !can(roleOf(req), 'products', 'publish')) return err(403, 'Bạn không có quyền công khai sản phẩm.')
+    let body: { action?: string; ids?: unknown; allVerifiedDrafts?: unknown; categoryId?: unknown }
+    try {
+      body = await (req as unknown as Request).json()
+    } catch {
+      return err(400, 'Dữ liệu gửi lên không hợp lệ.')
+    }
+    const action = body.action === 'unpublish' ? 'unpublish' : body.action === 'publish' ? 'publish' : null
+    if (!action) return err(400, 'Thao tác không hợp lệ.')
+    const ids = Array.isArray(body.ids) ? body.ids.slice(0, BULK_MAX + 1).map(String) : undefined
+    try {
+      const result = await bulkSetPublish(req, {
+        action,
+        ids,
+        allVerifiedDrafts: body.allVerifiedDrafts === true,
+        categoryId: typeof body.categoryId === 'string' ? body.categoryId : undefined,
+      })
+      return Response.json(result)
+    } catch (e) {
+      return err(400, e instanceof Error ? e.message : 'Thao tác thất bại.')
+    }
+  },
+}
 
 export const importBatchEndpoints: Endpoint[] = [
   {

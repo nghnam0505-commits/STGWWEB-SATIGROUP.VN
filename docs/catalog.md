@@ -22,7 +22,11 @@ Mã sản phẩm tự sinh: `SATI-{mã nhóm}-{0001}` (NET, SRV, DCR, UPS, CAM, 
 2. Tải PDF datasheet vào **Tài liệu** (ghi nguồn URL của hãng), tick Công khai + Đã xác minh, gắn vào sản phẩm.
 3. Ảnh: chỉ dùng ảnh đúng model, ghi nguồn ảnh.
 4. Đổi **Trạng thái xác minh** → Đã xác minh (vai trò Kỹ thuật/Super Admin).
-5. Product Manager đổi **Trạng thái xuất bản** → Công khai.
+5. Product Manager đổi **Trạng thái xuất bản** → Công khai, hoặc dùng **Công khai hàng loạt** ở đầu danh sách sản phẩm:
+   - *Công khai đã chọn*: tick các dòng rồi bấm. Sản phẩm chưa xác minh bị bỏ qua và liệt kê lý do.
+   - *Gỡ công khai đã chọn*: đưa về Nháp (ẩn khỏi web).
+   - *Công khai tất cả SP đã xác minh*: công khai mọi sản phẩm đã xác minh đang ở Nháp.
+   - Chỉ Super Admin và Product Manager thấy thanh này. Mỗi thay đổi được ghi nhật ký.
 
 ## Trang công khai
 

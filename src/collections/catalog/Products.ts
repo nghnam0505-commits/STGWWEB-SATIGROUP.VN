@@ -7,7 +7,7 @@ import { normalizeModel, slugify } from '@/lib/catalog/normalize'
 import { searchPublicProducts } from '@/lib/catalog/search'
 import { setSystemFields, systemFields } from '@/hooks/systemFields'
 
-import { productImportEndpoints } from './importEndpoints'
+import { bulkPublishEndpoint, productImportEndpoints } from './importEndpoints'
 import { seoGroup } from './seoFields'
 
 /** Điều kiện để một sản phẩm hiển thị công khai */
@@ -36,6 +36,7 @@ export const Products: CollectionConfig = {
     listSearchableFields: ['manufacturerModel', 'productCode', 'modelNormalized'],
     group: 'Catalog',
     pagination: { defaultLimit: 50 },
+    components: { beforeListTable: ['@/components/admin/BulkPublish#BulkPublish'] },
   },
   access: {
     read: readProducts,
@@ -58,6 +59,7 @@ export const Products: CollectionConfig = {
       },
     },
     ...productImportEndpoints,
+    bulkPublishEndpoint,
   ],
   // Chống trùng: một hãng không thể có 2 sản phẩm cùng model (sau chuẩn hóa)
   indexes: [{ fields: ['brand', 'modelNormalized'], unique: true }],
