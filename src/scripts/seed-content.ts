@@ -11,7 +11,7 @@ import { COMMITMENTS, HOME_BRANDS, LEGACY_PROJECTS, PAGES, PROCESS, SOLUTIONS, S
 
 const payload = await getPayload({ config })
 const ctx = { skipAudit: true }
-const findOne = async (collection: 'solutions' | 'projects' | 'pages' | 'categories' | 'brands', field: string, value: string) =>
+const findOne = async (collection: 'solutions' | 'projects' | 'pages' | 'categories' | 'brands' | 'redirects', field: string, value: string) =>
   (await payload.find({ collection, where: { [field]: { equals: value } }, limit: 1, depth: 0, overrideAccess: true })).docs[0]
 
 const catIds = async (slugs: string[]) => (await Promise.all(slugs.map((s) => findOne('categories', 'slug', s)))).filter(Boolean).map((c) => c!.id)
@@ -93,5 +93,19 @@ for (const name of HOME_BRANDS) {
   const b = await findOne('brands', 'name', name)
   if (b && !(b as { showOnHome?: boolean }).showOnHome) await payload.update({ collection: 'brands', id: b.id, overrideAccess: true, context: ctx, data: { showOnHome: true } })
 }
+// Chuyển hướng URL của website cũ (landing 1 trang có tham số ?lang=)
+const LEGACY_REDIRECTS = [
+  { from: '/?lang=en', to: '/', note: 'Website cũ – bản tiếng Anh' },
+  { from: '/?lang=vi', to: '/', note: 'Website cũ – bản tiếng Việt' },
+  { from: '/index.html', to: '/', note: 'Website cũ' },
+]
+n = 0
+for (const r of LEGACY_REDIRECTS) {
+  if (await findOne('redirects', 'from', r.from)) continue
+  await payload.create({ collection: 'redirects', overrideAccess: true, context: ctx, data: { ...r, permanent: true, active: true } })
+  n++
+}
+payload.logger.info(`Chuyển hướng: tạo ${n}`)
+
 payload.logger.info('Xong.')
 process.exit(0)

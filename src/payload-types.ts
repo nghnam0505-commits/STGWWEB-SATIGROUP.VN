@@ -81,6 +81,7 @@ export interface Config {
     pages: Page;
     'rfq-requests': RfqRequest;
     'rfq-files': RfqFile;
+    redirects: Redirect;
     media: Media;
     'import-batches': ImportBatch;
     users: User;
@@ -107,6 +108,7 @@ export interface Config {
     pages: PagesSelect<false> | PagesSelect<true>;
     'rfq-requests': RfqRequestsSelect<false> | RfqRequestsSelect<true>;
     'rfq-files': RfqFilesSelect<false> | RfqFilesSelect<true>;
+    redirects: RedirectsSelect<false> | RedirectsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     'import-batches': ImportBatchesSelect<false> | ImportBatchesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
@@ -801,6 +803,31 @@ export interface RfqFile {
   focalY?: number | null;
 }
 /**
+ * Chuyển URL cũ sang URL mới. Hệ thống áp dụng trong tối đa 1 phút sau khi lưu.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "redirects".
+ */
+export interface Redirect {
+  id: string;
+  /**
+   * Ví dụ: /san-pham-cu hoặc /?lang=en (không gồm tên miền).
+   */
+  from: string;
+  /**
+   * Đường dẫn trong website (/san-pham/abc) hoặc URL đầy đủ https://…
+   */
+  to: string;
+  /**
+   * Bỏ chọn để dùng chuyển hướng tạm thời (302).
+   */
+  permanent?: boolean | null;
+  active?: boolean | null;
+  note?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "import-batches".
  */
@@ -951,6 +978,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'rfq-files';
         value: string | RfqFile;
+      } | null)
+    | ({
+        relationTo: 'redirects';
+        value: string | Redirect;
       } | null)
     | ({
         relationTo: 'media';
@@ -1439,6 +1470,19 @@ export interface RfqFilesSelect<T extends boolean = true> {
   height?: T;
   focalX?: T;
   focalY?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "redirects_select".
+ */
+export interface RedirectsSelect<T extends boolean = true> {
+  from?: T;
+  to?: T;
+  permanent?: T;
+  active?: T;
+  note?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

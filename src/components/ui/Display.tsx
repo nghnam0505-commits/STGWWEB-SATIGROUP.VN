@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import React from 'react'
 
+import { JsonLd } from '@/components/seo/JsonLd'
 import { cn } from '@/lib/cn'
+import { SITE } from '@/lib/site'
 
 export function Card({ className, children }: { className?: string; children: React.ReactNode }) {
   return <div className={cn('rounded-card border border-gray-100 bg-white shadow-card', className)}>{children}</div>
@@ -24,8 +26,20 @@ export type Crumb = { label: string; href?: string }
 
 /** Breadcrumb (schema BreadcrumbList sẽ được thêm ở Phase 6) */
 export function Breadcrumb({ items }: { items: Crumb[] }) {
+  const base = SITE.url.replace(/\/$/, '')
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: item.label,
+      ...(item.href ? { item: `${base}${item.href}` } : {}),
+    })),
+  }
   return (
     <nav aria-label="Breadcrumb" className="text-sm text-gray-600">
+      <JsonLd data={ld} />
       <ol className="flex flex-wrap items-center gap-1">
         {items.map((item, i) => (
           <li key={`${item.label}-${i}`} className="flex items-center gap-1">

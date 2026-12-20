@@ -24,8 +24,8 @@ server {
     add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
     server_tokens off;
 
-    # Giới hạn dung lượng upload (BOQ tối đa 25 MB/file, 5 file)
-    client_max_body_size 130m;
+    # Giới hạn dung lượng upload (form BOQ: 5 file × 20 MB, tổng 50 MB – kiểm tra lại trong ứng dụng)
+    client_max_body_size 55m;
 
     gzip on;
     gzip_types text/css application/javascript application/json image/svg+xml text/plain;

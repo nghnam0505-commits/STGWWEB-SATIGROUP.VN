@@ -42,6 +42,17 @@ services:
     expose:
       - '9000'
 
+  # Quét virus file khách gửi (tùy chọn, ~1–1,5 GB RAM). Bật: docker compose --profile clamav up -d
+  # và đặt CLAMAV_HOST=clamav trong .env
+  clamav:
+    image: clamav/clamav:stable
+    restart: unless-stopped
+    profiles: ['clamav']
+    expose:
+      - '3310'
+    volumes:
+      - clamdb:/var/lib/clamav
+
   nginx:
     image: nginx:1.29-alpine
     restart: unless-stopped
@@ -68,6 +79,7 @@ services:
     entrypoint: /bin/sh -c "trap exit TERM; while :; do certbot renew --webroot -w /var/www/certbot --quiet; sleep 12h; done"
 
 volumes:
+  clamdb:
   pgdata:
   s3data:
   certbot-www:

@@ -3,10 +3,12 @@ import React from 'react'
 
 import { SearchBox } from '@/components/catalog/SearchBox'
 import { PostCard, ProjectCard, SolutionCard } from '@/components/content/Cards'
+import { JsonLd } from '@/components/seo/JsonLd'
 import { ButtonLink } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Display'
 import { getCategories, getCategoryCounts } from '@/lib/catalog/queries'
 import { getHomeBrands, getPosts, getProjects, getSiteSettings, getSolutions, mediaOf } from '@/lib/content/queries'
+import { SITE } from '@/lib/site'
 
 export const dynamic = 'force-dynamic'
 
@@ -42,9 +44,31 @@ export default async function HomePage() {
   const steps = s?.processSteps ?? []
   const certs = s?.certificates ?? []
   const commitments = s?.commitments ?? []
+  const base = SITE.url.replace(/\/$/, '')
+  const orgLd = {
+    '@context': 'https://schema.org',
+    '@type': ['Organization', 'LocalBusiness'],
+    '@id': `${base}/#organization`,
+    name: 'SatiGroup',
+    legalName: site.legalName,
+    url: base,
+    taxID: site.taxCode,
+    email: site.email,
+    telephone: site.hotline,
+    address: { '@type': 'PostalAddress', streetAddress: site.address, addressLocality: 'TP. Hồ Chí Minh', addressCountry: 'VN' },
+    contactPoint: [{ '@type': 'ContactPoint', telephone: site.hotline, email: site.email, contactType: 'sales', areaServed: 'VN', availableLanguage: ['vi', 'en'] }],
+  }
+  const webLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    url: base,
+    name: 'SatiGroup',
+    potentialAction: { '@type': 'SearchAction', target: `${base}/san-pham?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+  }
 
   return (
     <>
+      <JsonLd data={[orgLd, webLd]} />
       {/* 1. Hero */}
       <section className="relative overflow-hidden bg-navy-900 text-white">
         {heroImg?.url ? (
