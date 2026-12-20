@@ -5,6 +5,19 @@ Mô hình: Docker Compose gồm `app` (Next.js + Payload), `postgres`, `s3` (Rus
 
 > **Bảo mật:** không gửi mật khẩu root qua chat/email. Đăng nhập máy chủ bằng **SSH key**, tắt đăng nhập bằng mật khẩu sau khi đã thêm key.
 
+## 0. Cách nhanh: script cài staging (khuyến nghị)
+
+Sau khi tạo bản ghi DNS `staging.satigroup.vn` → IP VPS, đăng nhập VPS và chạy:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/nghnam0505-commits/STGWWEB-SATIGROUP.VN/main/scripts/install-staging.sh -o install.sh
+sudo bash install.sh staging.satigroup.vn
+```
+
+Script làm toàn bộ các mục 1, 3, 4, 5, 7 bên dưới: tường lửa, swap, Docker, lấy mã nguồn, sinh `.env` với mật khẩu ngẫu nhiên, Basic Auth, chứng chỉ HTTPS, build/khởi động, tạo bucket, nạp 300 sản phẩm + nội dung mẫu, cron sao lưu. Chạy lại an toàn. Không tắt đăng nhập bằng mật khẩu (làm thủ công ở mục 1 sau khi đã có SSH key).
+
+Seed/migrate thủ công: `docker compose -f docker-compose.prod.yml --profile tools run --rm tools pnpm seed:content`.
+
 ## 1. Chuẩn bị máy chủ (làm một lần)
 
 ```bash

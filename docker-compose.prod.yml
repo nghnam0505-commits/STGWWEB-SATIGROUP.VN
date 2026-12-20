@@ -15,6 +15,22 @@ services:
     expose:
       - '3000'
 
+  # Công cụ chạy một lần (seed dữ liệu, migrate thủ công): có đủ mã nguồn + node_modules
+  #   docker compose -f docker-compose.prod.yml --profile tools run --rm tools pnpm seed:catalog
+  tools:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: builder
+    image: satigroup-tools:latest
+    profiles: ['tools']
+    env_file: .env
+    environment:
+      NODE_ENV: production
+    depends_on:
+      postgres:
+        condition: service_healthy
+
   postgres:
     image: postgres:17-alpine
     restart: unless-stopped
