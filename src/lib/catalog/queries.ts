@@ -462,3 +462,24 @@ export async function getPublicProductSlugs() {
   const res = await payload.find({ collection: 'products', ...PUBLIC, pagination: false, depth: 0, select: { slug: true, updatedAt: true } })
   return res.docs.map((d) => ({ slug: d.slug, updatedAt: d.updatedAt }))
 }
+
+/** Sản phẩm công khai theo danh sách slug (điền sẵn form báo giá) – giữ thứ tự slug */
+export async function getPublicProductsBySlugs(slugs: string[]) {
+  const clean = [...new Set(slugs.map((s) => s.trim()).filter((s) => /^[a-z0-9-]{1,160}$/.test(s)))].slice(0, 20)
+  if (!clean.length) return []
+  const payload = await getPayloadClient()
+  const res = await payload.find({
+    collection: 'products',
+    ...PUBLIC,
+    where: { slug: { in: clean } },
+    limit: clean.length,
+    depth: 1,
+    locale: 'vi',
+    select: { slug: true, name: true, manufacturerModel: true, brand: true },
+  })
+  const bySlug = new Map(res.docs.map((d) => [d.slug, d]))
+  return clean
+    .map((s) => bySlug.get(s))
+    .filter((d): d is NonNullable<typeof d> => Boolean(d))
+    .map((d) => ({ id: d.id, slug: d.slug, name: d.name, model: d.manufacturerModel, brand: asObj<Brand>(d.brand)?.name ?? null }))
+}

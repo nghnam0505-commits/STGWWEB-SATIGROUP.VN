@@ -21,6 +21,8 @@ import { Products } from './collections/catalog/Products'
 import { ProductVariants } from './collections/catalog/ProductVariants'
 import { SpecDefinitions } from './collections/catalog/SpecDefinitions'
 import { Pages } from './collections/content/Pages'
+import { RfqFiles } from './collections/leads/RfqFiles'
+import { RfqRequests } from './collections/leads/RfqRequests'
 import { Posts } from './collections/content/Posts'
 import { Projects } from './collections/content/Projects'
 import { Solutions } from './collections/content/Solutions'
@@ -36,6 +38,15 @@ const dirname = path.dirname(filename)
 
 const serverURL = process.env.NEXT_PUBLIC_SERVER_URL || 'http://localhost:3000'
 const s3Enabled = Boolean(process.env.S3_ENDPOINT)
+const s3Config = {
+  endpoint: process.env.S3_ENDPOINT,
+  region: process.env.S3_REGION || 'us-east-1',
+  forcePathStyle: process.env.S3_FORCE_PATH_STYLE === 'true',
+  credentials: {
+    accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
+    secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+  },
+}
 
 export default buildConfig({
   serverURL,
@@ -79,6 +90,8 @@ export default buildConfig({
     Projects,
     Posts,
     Pages,
+    RfqRequests,
+    RfqFiles,
     Media,
     ImportBatches,
     Users,
@@ -123,15 +136,14 @@ export default buildConfig({
       enabled: s3Enabled,
       collections: { media: true, documents: true },
       bucket: process.env.S3_BUCKET_PUBLIC || 'public-media',
-      config: {
-        endpoint: process.env.S3_ENDPOINT,
-        region: process.env.S3_REGION || 'us-east-1',
-        forcePathStyle: process.env.S3_FORCE_PATH_STYLE === 'true',
-        credentials: {
-          accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
-          secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
-        },
-      },
+      config: s3Config,
+    }),
+    // File khách gửi: bucket riêng tư, luôn đi qua kiểm tra quyền của Payload
+    s3Storage({
+      enabled: s3Enabled,
+      collections: { 'rfq-files': true },
+      bucket: process.env.S3_BUCKET_PRIVATE || 'private-files',
+      config: s3Config,
     }),
   ],
 })

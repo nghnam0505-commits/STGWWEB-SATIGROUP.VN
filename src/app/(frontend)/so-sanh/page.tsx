@@ -24,7 +24,14 @@ export default async function ComparePage({ searchParams }: { searchParams: Prom
   return (
     <Container className="py-8">
       <Breadcrumb items={[{ label: 'Trang chủ', href: '/' }, { label: 'Sản phẩm', href: '/san-pham' }, { label: 'So sánh' }]} />
-      <h1 className="mt-4 text-2xl font-bold text-navy-900 md:text-3xl">So sánh sản phẩm</h1>
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-2xl font-bold text-navy-900 md:text-3xl">So sánh sản phẩm</h1>
+        {items.length >= 2 ? (
+          <ButtonLink href={`/yeu-cau-bao-gia?sp=${items.map((it) => encodeURIComponent(it.card.slug)).join(',')}`} size="sm">
+            Báo giá tất cả ({items.length})
+          </ButtonLink>
+        ) : null}
+      </div>
       {items.length < 2 ? (
         <div className="mt-6">
           <EmptyState

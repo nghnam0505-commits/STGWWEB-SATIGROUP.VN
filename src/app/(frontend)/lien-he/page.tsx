@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import React from 'react'
 
 import { PageHeader } from '@/components/content/PageHeader'
+import { LeadForm } from '@/components/leads/LeadForm'
 import { ButtonLink } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Display'
 import { getSiteSettings } from '@/lib/content/queries'
@@ -51,8 +53,6 @@ export default async function ContactPage() {
             <ButtonLink href="/gui-boq" variant="outline">Gửi BOQ</ButtonLink>
             {site.zaloUrl ? <ButtonLink href={site.zaloUrl} variant="ghost">Chat Zalo</ButtonLink> : null}
           </div>
-        </div>
-        <div id="contact-form">
           {site.mapEmbedUrl ? (
             <iframe title="Bản đồ văn phòng SatiGroup" src={site.mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="h-80 w-full rounded-card border-0" />
           ) : (
@@ -65,6 +65,11 @@ export default async function ContactPage() {
               Xem đường đi trên Google Maps ↗
             </a>
           )}
+        </div>
+        <div id="contact-form" className="rounded-card border border-gray-100 bg-white p-6 shadow-card">
+          <h2 className="mb-1 text-xl font-bold text-navy-900">Gửi yêu cầu tư vấn</h2>
+          <p className="mb-5 text-sm text-gray-600">Cần báo giá theo danh sách thiết bị? Dùng form <Link href="/yeu-cau-bao-gia" className="text-brand-600 underline">yêu cầu báo giá</Link> hoặc <Link href="/gui-boq" className="text-brand-600 underline">gửi BOQ</Link>.</p>
+          <LeadForm type="contact" messageLabel="Nội dung cần tư vấn" submitLabel="Gửi liên hệ" />
         </div>
       </Container>
     </>

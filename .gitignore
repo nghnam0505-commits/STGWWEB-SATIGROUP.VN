@@ -50,3 +50,6 @@ node_modules/
 /playwright/.cache/
 docker/nginx/basic-auth.htpasswd
 .env.production
+
+# File khách gửi khi chạy không có S3
+/private-uploads/
