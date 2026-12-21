@@ -137,6 +137,8 @@ $COMPOSE --profile tools run --rm tools pnpm seed:catalog
 $COMPOSE --profile tools run --rm tools pnpm seed:content
 $COMPOSE --profile tools run --rm tools pnpm seed:visuals
 $COMPOSE --profile tools run --rm tools pnpm seed:enrich || echo "Cảnh báo: bổ sung thông số/ảnh sản phẩm chưa xong, có thể chạy lại sau"
+# Tạo cỡ ảnh thu nhỏ/WebP/ảnh chia sẻ cho ảnh tải lên lúc máy chủ chưa chạy được sharp (tự bỏ qua nếu CPU chưa hỗ trợ)
+$COMPOSE --profile tools run --rm tools pnpm media:regen || echo "Cảnh báo: tạo lại cỡ ảnh chưa xong, có thể chạy lại: $COMPOSE --profile tools run --rm tools pnpm media:regen"
 
 # Sao lưu hằng ngày 02:00
 ( { crontab -l 2>/dev/null || true; } | { grep -v 'satigroup/scripts/backup.sh' || true; }; echo "0 2 * * * cd $DIR && ./scripts/backup.sh >> /var/log/satigroup-backup.log 2>&1" ) | crontab -

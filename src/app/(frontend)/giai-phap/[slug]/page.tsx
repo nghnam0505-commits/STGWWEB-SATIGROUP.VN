@@ -12,6 +12,7 @@ import { ButtonLink } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Display'
 import { getProjects, getSolutionBySlug, mediaOf, publicProductCards } from '@/lib/content/queries'
 import type { Category } from '@/payload-types'
+import { ogImages } from '@/lib/media/og'
 
 export const dynamic = 'force-dynamic'
 
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: s.seo?.title || `Giải pháp ${s.title}`,
     description: s.seo?.description || s.summary,
     alternates: { canonical: s.seo?.canonical || `/giai-phap/${s.slug}` },
-    openGraph: img?.url ? { images: [{ url: img.url, alt: img.alt }] } : undefined,
+    openGraph: img?.url ? { images: ogImages(img) } : undefined,
   }
 }
 

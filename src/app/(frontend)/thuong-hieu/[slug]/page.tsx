@@ -7,6 +7,7 @@ import { Badge, Breadcrumb, Container } from '@/components/ui/Display'
 import { isFilteredView, readListParams, type SP } from '@/lib/catalog/params'
 import { getBrandBySlug, listPublicProducts } from '@/lib/catalog/queries'
 import type { Media } from '@/payload-types'
+import { ogImages } from '@/lib/media/og'
 
 export const dynamic = 'force-dynamic'
 
@@ -19,7 +20,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const p = readListParams(await searchParams)
   const logo = typeof brand.logo === 'object' ? (brand.logo as Media | null) : null
   return {
-    openGraph: logo?.url ? { images: [{ url: logo.url, alt: `Logo ${brand.name}` }] } : undefined,
+    openGraph: logo?.url ? { images: ogImages(logo, `Logo ${brand.name}`) } : undefined,
     title: brand.seo?.title || `Thiết bị ${brand.name}`,
     description: brand.seo?.description || brand.description || `Sản phẩm ${brand.name} – tư vấn, báo giá và tích hợp dự án bởi SatiGroup.`,
     alternates: { canonical: brand.seo?.canonical || `/thuong-hieu/${brand.slug}` },

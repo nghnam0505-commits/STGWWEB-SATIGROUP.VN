@@ -8,6 +8,7 @@ import { Rich } from '@/components/content/Rich'
 import { Container } from '@/components/ui/Display'
 import { getHomeBrands, getPageBySlug, getSiteSettings, mediaOf } from '@/lib/content/queries'
 import { lexicalToText } from '@/lib/lexical'
+import { ogImages } from '@/lib/media/og'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: page.seo?.title || page.title,
     description: page.seo?.description || page.intro || lexicalToText(page.content, 160),
     alternates: { canonical: page.seo?.canonical || `/${page.slug}` },
-    openGraph: cover?.url ? { images: [{ url: cover.url, alt: cover.alt }] } : undefined,
+    openGraph: cover?.url ? { images: ogImages(cover) } : undefined,
   }
 }
 

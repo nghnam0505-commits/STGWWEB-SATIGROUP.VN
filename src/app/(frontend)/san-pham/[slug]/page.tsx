@@ -12,6 +12,7 @@ import { Badge, Breadcrumb, Container } from '@/components/ui/Display'
 import { DOCUMENT_TYPES } from '@/lib/catalog/constants'
 import { getPublicProductBySlug } from '@/lib/catalog/queries'
 import { SITE } from '@/lib/site'
+import { ogImages } from '@/lib/media/og'
 
 export const dynamic = 'force-dynamic'
 
@@ -30,7 +31,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: product.seo?.title || `${product.name} – ${product.manufacturerModel}`,
     description,
     alternates: { canonical: product.seo?.canonical || `/san-pham/${product.slug}` },
-    openGraph: { title: product.name, description, images: data.images[0] ? [{ url: data.images[0].url, alt: data.images[0].alt }] : undefined },
+    openGraph: { title: product.name, description, images:
+        ogImages(typeof product.seo?.ogImage === 'object' ? product.seo.ogImage : null) ??
+        (data.images[0] ? [{ url: data.images[0].url, alt: data.images[0].alt }] : undefined),
+    },
   }
 }
 
