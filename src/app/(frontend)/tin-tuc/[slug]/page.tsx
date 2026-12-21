@@ -10,6 +10,7 @@ import { Container } from '@/components/ui/Display'
 import { getPostBySlug, getSiteSettings, mediaOf, publicProductCards } from '@/lib/content/queries'
 import { lexicalToText } from '@/lib/lexical'
 import { SITE } from '@/lib/site'
+import { ogImages } from '@/lib/media/og'
 
 export const dynamic = 'force-dynamic'
 
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: p.seo?.title || p.title,
     description,
     alternates: { canonical: p.seo?.canonical || `/tin-tuc/${p.slug}` },
-    openGraph: { type: 'article', title: p.title, description, publishedTime: p.publishedAt ?? undefined, images: img?.url ? [{ url: img.url, alt: img.alt }] : undefined },
+    openGraph: { type: 'article', title: p.title, description, publishedTime: p.publishedAt ?? undefined, images: ogImages(img) },
   }
 }
 

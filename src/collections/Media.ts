@@ -19,9 +19,12 @@ export const Media: CollectionConfig = {
     mimeTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/avif'], // không nhận SVG để tránh XSS
     imageSizes: [
       // Ảnh thu nhỏ chuyển sang WebP để trang tải nhanh; ảnh gốc giữ nguyên định dạng
-      { name: 'thumbnail', width: 320, formatOptions: { format: 'webp', options: { quality: 80 } } },
-      { name: 'card', width: 640, formatOptions: { format: 'webp', options: { quality: 80 } } },
-      { name: 'large', width: 1280, formatOptions: { format: 'webp', options: { quality: 82 } } },
+      { name: 'thumbnail', width: 320, withoutEnlargement: true, formatOptions: { format: 'webp', options: { quality: 80 } } },
+      { name: 'card', width: 640, withoutEnlargement: true, formatOptions: { format: 'webp', options: { quality: 80 } } },
+      { name: 'large', width: 1280, withoutEnlargement: true, formatOptions: { format: 'webp', options: { quality: 82 } } },
+      { name: 'xlarge', width: 1920, withoutEnlargement: true, formatOptions: { format: 'webp', options: { quality: 82 } } },
+      // Ảnh chia sẻ mạng xã hội 1200×630, JPEG để Facebook/Zalo/LinkedIn đều đọc được
+      { name: 'og', width: 1200, height: 630, position: 'centre', formatOptions: { format: 'jpeg', options: { quality: 82 } } },
     ],
     adminThumbnail: 'thumbnail',
     focalPoint: true,

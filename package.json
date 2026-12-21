@@ -25,6 +25,7 @@
     "seed:content": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-content.ts",
     "seed:visuals": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-visuals.ts",
     "s3:init": "node src/scripts/ensure-buckets.mjs",
+    "media:regen": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/media-regen.ts",
     "seed:enrich": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/seed-enrich.ts"
   },
   "dependencies": {
