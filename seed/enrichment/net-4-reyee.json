@@ -1,0 +1,3932 @@
+{
+ "products": [
+  {
+   "code": "SATI-NET-0036",
+   "model": "RG-RAP73HD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rap73hd",
+   "specs": {
+    "number_of_ports": "3",
+    "port_speed": "1G, 10G",
+    "uplink": "1 cổng 10G RJ45, 1 cổng Gigabit RJ45, 1 cổng 10G SFP+",
+    "wifi_standard": "Wi-Fi 7",
+    "concurrent_users": "1024",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-13/faa8e0552ce142468364c748c920fd23.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-13/334d2946d09f4ff8b52d2e5db245f2cc.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-13/bf528cc1a1754ba4b30b8ca333ec3493.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP73HD là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 18,67 Gbps, tối đa 1024 thiết bị kết nối, 1 cổng 10G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP73HD là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 18,67 Gbps, tối đa 1024 thiết bị kết nối, 1 cổng 10G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 7, tổng tốc độ lý thuyết 18668 Mbps (2,4 GHz: 1376 Mbps, 5 GHz: 5764 Mbps, 6 GHz: 11528 Mbps).",
+      "Tối đa 1024 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 10G RJ45, 1 cổng Gigabit RJ45, 1 cổng 10G SFP+.",
+      "Hỗ trợ cấp nguồn PoE+/PoE++ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 60 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0037",
+   "model": "RG-RAP72Pro",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap72pro",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 cổng 2.5G RJ45, 1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 7",
+    "concurrent_users": "511",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-05/ee811436ed1b4ba7abcc31970a65d323.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-05/5820fadd77214931ba753a71dea21ffe.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-05/b2ca23444d9e4cda9c302a875375d425.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP72Pro là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 5,01 Gbps, tối đa 511 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP72Pro là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 5,01 Gbps, tối đa 511 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 7, tổng tốc độ lý thuyết 5011 Mbps (2,4 GHz: 688 Mbps, 5 GHz: 4323 Mbps).",
+      "Tối đa 511 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45, 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 30 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0038",
+   "model": "RG-RAP72",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap72",
+   "specs": {
+    "number_of_ports": "1",
+    "port_speed": "2.5G",
+    "uplink": "1 cổng 2.5G RJ45",
+    "wifi_standard": "Wi-Fi 7",
+    "concurrent_users": "511",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-18/Frame%201-20250418-153413.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-18/Frame%202-20250418-153413.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-18/Frame%204-20250418-153413.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP72 là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 3,57 Gbps, tối đa 511 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP72 là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 3,57 Gbps, tối đa 511 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 7, tổng tốc độ lý thuyết 3570 Mbps (2,4 GHz: 688 Mbps, 5 GHz: 2882 Mbps).",
+      "Tối đa 511 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 14 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0039",
+   "model": "RG-RAP62",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap62",
+   "specs": {
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-02-26/Frame%201-20250226-104455.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-02-26/Frame%202-20250226-104456.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-02-26/Frame%203-20250226-104455.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP62 là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP62 là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1774 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 1201 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 12,95 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0040",
+   "model": "RG-RAP2266",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rap2266",
+   "specs": {
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-05-16/8d65b49286564d1494012cd0a407a380.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-06-09/a19a775b89814bdc94ffa74357dd7829.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-06-09/89a1aaae87a64921b5dfdc25ac1fb1e4.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP2266 là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP2266 là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 18 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0041",
+   "model": "RG-RAP2260(H)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap2260h",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "2.5G",
+    "uplink": "2 cổng 2.5G RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/10-12/2022101229354944.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/10-12/2022101229496804.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/10-12/2022101229631142.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP2260(H) là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 5,95 Gbps, tối đa 512 thiết bị kết nối, 2 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP2260(H) là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 5,95 Gbps, tối đa 512 thiết bị kết nối, 2 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 5950 Mbps (2,4 GHz: 1147 Mbps, 5 GHz: 4803 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng 2.5G RJ45.",
+      "Hỗ trợ cấp nguồn PoE+/PoE++ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 40 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0042",
+   "model": "RG-RAP2260(G)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap2260g",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-18/202251826473299.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-18/202251826333312.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-18/20225182683516.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP2260(G) là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP2260(G) là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1774 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 1201 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 15,5 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0043",
+   "model": "RG-RAP2260(E)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap2260e",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 cổng 2.5G RJ45, 1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-18/202251829348562.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-18/202251829411523.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-18/202251829895968.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP2260(E) là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 3,20 Gbps, tối đa 256 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP2260(E) là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 3,20 Gbps, tối đa 256 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 3201 Mbps (2,4 GHz: 800 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45, 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 25,4 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0044",
+   "model": "RG-RAP2260",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap2260",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 cổng 2.5G RJ45, 1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-03-21/1008c01040e5458eb5e77be2090ec39b.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-03-21/b4ef1676f3cf490d9945db3ab5d9c2b8.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-03-21/d2bf554d1aa542de9ea972b4565894be.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP2260 là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP2260 là bộ phát Wi-Fi 6 ốp trần, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45, 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 18 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0045",
+   "model": "RG-RAP2200(E)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-indoor-ap/rg-rap2200e",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "110",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-16/e4b7da56a06b48cd899c1a8c2ba13685.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-16/0a77844a39e5455394b8a6a828c16bca.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-16/fdb101519460445dafd285551c381d29.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP2200(E) là bộ phát Wi-Fi 5 ốp trần, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP2200(E) là bộ phát Wi-Fi 5 ốp trần, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 5, tổng tốc độ lý thuyết 1266 Mbps (2,4 GHz: 400 Mbps, 5 GHz: 866 Mbps).",
+      "Tối đa 110 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 12,95 W.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0046",
+   "model": "RG-RAP1260",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-wall-ap/rap1260",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "uplink": "5 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-03-22/093f2d749ef04808ac828a9af042c2f7.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-03-22/3e4aba76fcba44df9d824a1f69754d0b.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-03-22/91d928fa5cdf4286bc9732d20614df82.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP1260 là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,97 Gbps, tối đa 256 thiết bị kết nối, 5 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP1260 là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,97 Gbps, tối đa 256 thiết bị kết nối, 5 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 5 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 12 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp hộp âm tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng khách sạn, căn hộ dịch vụ, ký túc xá và phòng làm việc riêng, lắp gọn vào hộp âm tường.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0047",
+   "model": "RG-RAP1261",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-wall-ap/rap1261",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-05-16/27ebd871787f4efdae089e08098e4bf3.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-13/9d0a4144946f470ca05217c6d6e40bd9.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-13/6152b78f396047a5af6a2ee21e507033.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP1261 là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,97 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP1261 là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,97 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 10,2 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Lắp hộp âm tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng khách sạn, căn hộ dịch vụ, ký túc xá và phòng làm việc riêng, lắp gọn vào hộp âm tường.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0048",
+   "model": "RG-RAP1201",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-wall-ap/rap1201",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "110",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-27/d151818ff82b462e83cea8fdc4b066b4.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-27/3fe080e49ebf4437ac46868043a8c4db.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-07-27/c27e266a288d413b9867a2dee1c2bec2.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP1201 là bộ phát Wi-Fi 5 gắn tường, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP1201 là bộ phát Wi-Fi 5 gắn tường, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 5, tổng tốc độ lý thuyết 1266 Mbps (2,4 GHz: 400 Mbps, 5 GHz: 866 Mbps).",
+      "Tối đa 110 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 9 W.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp hộp âm tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng khách sạn, căn hộ dịch vụ, ký túc xá và phòng làm việc riêng, lắp gọn vào hộp âm tường.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0049",
+   "model": "RG-RAP1200(P)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-wall-ap/rg-rap1200p",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "uplink": "5 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "110",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-23/202262351371438.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-23/202262351527417.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-23/202262351668278.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP1200(P) là bộ phát Wi-Fi 5 gắn tường, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 5 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP1200(P) là bộ phát Wi-Fi 5 gắn tường, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 5 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 5, tổng tốc độ lý thuyết 1266 Mbps (2,4 GHz: 400 Mbps, 5 GHz: 866 Mbps).",
+      "Tối đa 110 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 5 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 8 W.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp hộp âm tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng khách sạn, căn hộ dịch vụ, ký túc xá và phòng làm việc riêng, lắp gọn vào hộp âm tường.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0050",
+   "model": "RG-RAP72Pro-OD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rg-rap72pro-od",
+   "specs": {
+    "number_of_ports": "1",
+    "port_speed": "2.5G",
+    "uplink": "1 cổng 2.5G RJ45",
+    "wifi_standard": "Wi-Fi 7",
+    "concurrent_users": "511",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-11-14/Frame%203-20241114-141614.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-11-14/Frame%201-20241114-141619.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-11-14/Frame%202-20241114-141619.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP72Pro-OD là bộ phát Wi-Fi 7 ngoài trời, tốc độ tổng 5,01 Gbps, tối đa 511 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP72Pro-OD là bộ phát Wi-Fi 7 ngoài trời, tốc độ tổng 5,01 Gbps, tối đa 511 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 7, tổng tốc độ lý thuyết 5011 Mbps (2,4 GHz: 688 Mbps, 5 GHz: 4323 Mbps).",
+      "Tối đa 511 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 21 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP65.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0051",
+   "model": "RG-RAP62-OD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rg-rap62-od",
+   "specs": {
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-14/2e0cbd7b0d3f4199bb095fbe75532f1b.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-14/31530c6dfbec4836a150f09a4c140294.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-14/c1ba3589216c4784a23ee6db95a3accb.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP62-OD là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP62-OD là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 16 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP65.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0052",
+   "model": "RG-RAP6262(G)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rg-rap6262g",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-17/202281731822386.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-17/202281731973724.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-17/202281731110584.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP6262(G) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP6262(G) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1774 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 1201 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 18 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP68.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0053",
+   "model": "RG-RAP6262",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rap6262",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "1 cổng Gigabit RJ45, 1 cổng 1G SFP",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-16/202211161082420.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-16/2022111610239921.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-16/2022111610388782.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP6262 là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP6262 là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 2,97 Gbps, tối đa 512 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 24 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP68.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0054",
+   "model": "RG-RAP6260(H)-D",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rap6260h-d",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 cổng 2.5G RJ45, 1 cổng 1G SFP",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-06-04/1dfa8db01b2e4925ac2fb601f70240ba.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-06-04/87fa0fe359dd4e33a5a73a9b3bc346d2.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-06-04/89d21c6f3f994eb3abf82484fbd621a9.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP6260(H)-D là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 5,95 Gbps, tối đa 512 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP6260(H)-D là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 5,95 Gbps, tối đa 512 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 5950 Mbps (2,4 GHz: 1147 Mbps, 5 GHz: 4803 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45, 1 cổng 1G SFP.",
+      "Hỗ trợ cấp nguồn PoE+/PoE++ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 40 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP68.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -40°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0055",
+   "model": "RG-RAP6260(H)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rap6260h",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 cổng 2.5G RJ45, 1 cổng 1G SFP",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "512",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-30/Frame%2010-20250430-102101.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-30/Frame%2011-20250430-102101.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-24/202211242655555.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP6260(H) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 5,95 Gbps, tối đa 512 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP6260(H) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 5,95 Gbps, tối đa 512 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 5950 Mbps (2,4 GHz: 1147 Mbps, 5 GHz: 4803 Mbps).",
+      "Tối đa 512 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45, 1 cổng 1G SFP.",
+      "Hỗ trợ cấp nguồn PoE+/PoE++ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 40 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP68.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -40°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0056",
+   "model": "RG-RAP6260(G)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rap6260g",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "1 cổng Gigabit RJ45, 1 cổng 1G SFP",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-08-28/Frame%201-20250828-162454.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-08-28/Frame%202-20250828-162455.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-08-28/Frame%203-20250828-162455.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP6260(G) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP6260(G) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 1,77 Gbps, tối đa 256 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1774 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 1201 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "Hỗ trợ cấp nguồn PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 18 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP68.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -40°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0057",
+   "model": "RG-RAP6202(G)",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rap6202g",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "110",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-18/202281833511100.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-18/202281833667601.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-18/202281833825103.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP6202(G) là bộ phát Wi-Fi 5 ngoài trời, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP6202(G) là bộ phát Wi-Fi 5 ngoài trời, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 5, tổng tốc độ lý thuyết 1266 Mbps (2,4 GHz: 400 Mbps, 5 GHz: 866 Mbps).",
+      "Tối đa 110 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 12,95 W.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP68.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0058",
+   "model": "RG-RAP52-OD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless/reyee-outdoor-ap/rap52od",
+   "specs": {
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "110",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-07/643f51278859491b83f625a8a5f2d62a.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-07/bab35c86305d44b7b751f36047d5505c.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-07/a5c33eac5b784b87a67b9b3f3343cfba.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP52-OD là bộ phát Wi-Fi 5 ngoài trời, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP52-OD là bộ phát Wi-Fi 5 ngoài trời, tốc độ tổng 1,27 Gbps, tối đa 110 thiết bị kết nối, 1 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 5, tổng tốc độ lý thuyết 1266 Mbps (2,4 GHz: 400 Mbps, 5 GHz: 866 Mbps).",
+      "Tối đa 110 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 13,5 W.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP65.",
+      "Lắp tường hoặc cột, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, khu nghỉ dưỡng, bãi xe, khuôn viên trường học và nhà xưởng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0059",
+   "model": "RG-RAP73Pro",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/sme/wireless/rg-rap73pro",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "2.5G, 10G",
+    "uplink": "1 cổng 2.5G RJ45, 1 cổng 10G SFP+",
+    "wifi_standard": "Wi-Fi 7",
+    "concurrent_users": "600",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-23/de4370ee40fb4170b98002beb425c96e.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-23/0bd671ade89e4a5e9d6ad57eb109c9b3.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-23/66f4bb2f752c48839bd99041662b5d83.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP73Pro là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 13,66 Gbps, tối đa 600 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP73Pro là bộ phát Wi-Fi 7 ốp trần, tốc độ tổng 13,66 Gbps, tối đa 600 thiết bị kết nối, 1 cổng 2.5G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 7, tổng tốc độ lý thuyết 13657 Mbps (2,4 GHz: 688 Mbps, 5 GHz: 4323 Mbps, 6 GHz: 8646 Mbps).",
+      "Tối đa 600 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 cổng 2.5G RJ45, 1 cổng 10G SFP+.",
+      "Hỗ trợ cấp nguồn PoE+/PoE++ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 30 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Vỏ đạt chuẩn IP41.",
+      "Lắp trần hoặc tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng, lớp học, khách sạn, cửa hàng và khu vực đông người dùng trong nhà.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0060",
+   "model": "RG-RAP62-Wall-Lite",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/sme/wireless/rg-rap62-wall-lite",
+   "specs": {
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "2 cổng Gigabit RJ45",
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-07-17/Frame%201-20250717-171128.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-07-17/Frame%203-20250717-171128.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-RAP62-Wall-Lite là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,97 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+   "full_description": [
+    "Ruijie RG-RAP62-Wall-Lite là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,97 Gbps, tối đa 256 thiết bị kết nối, 2 cổng Gigabit RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2974 Mbps (2,4 GHz: 573 Mbps, 5 GHz: 2401 Mbps).",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 2 cổng Gigabit RJ45.",
+      "Hỗ trợ cấp nguồn PoE/PoE+ qua cáp mạng.",
+      "Công suất tiêu thụ tối đa 11,2 W.",
+      "Roaming cùng kênh, giữ kết nối khi di chuyển giữa các điểm phát.",
+      "Quản lý tập trung qua Ruijie Cloud và ứng dụng Reyee.",
+      "Lắp hộp âm tường, nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng khách sạn, căn hộ dịch vụ, ký túc xá và phòng làm việc riêng, lắp gọn vào hộp âm tường.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0061",
+   "model": "RG-NBS5300-8MG2XS-UP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/nbs5300",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "2.5G, 10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "80",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "370",
+    "uplink": "2 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-12/1249370fdd184fc0b39b3e088ed9d7ad.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-12/77896046577d48ffaa34aeb9b2f8f50d.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-12/7358f291231f4bc7b2998f7b63360aa4.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5300-8MG2XS-UP là switch PoE 10 cổng L3 quản lý cloud, 8 cổng 2.5G RJ45, tổng công suất PoE 370 W, 2 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-NBS5300-8MG2XS-UP là switch PoE 10 cổng L3 quản lý cloud, 8 cổng 2.5G RJ45, tổng công suất PoE 370 W, 2 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng 2.5G RJ45, 2 cổng 10G SFP+.",
+      "8 cổng cấp nguồn PoE/PoE+, hỗ trợ PoE++ trên cả 8 cổng, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 80 Gbps, tốc độ chuyển tiếp 59,52 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0062",
+   "model": "RG-NBS5200-48GT4XS-UP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/nbs5200-48gt4xs-up",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "176",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "740",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-17/6418a42637014270a43a1ff7929840a7.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-17/37524dbecac8471aa0c655bd783a793d.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-17/a805e92007344f47b70982ef5e651f36.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5200-48GT4XS-UP là switch PoE 52 cổng L3 quản lý cloud, 48 cổng Gigabit RJ45, tổng công suất PoE 740 W, 4 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-NBS5200-48GT4XS-UP là switch PoE 52 cổng L3 quản lý cloud, 48 cổng Gigabit RJ45, tổng công suất PoE 740 W, 4 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "48 cổng cấp nguồn PoE/PoE+, trong đó 8 cổng hỗ trợ PoE++, tổng công suất 740 W.",
+      "Băng thông chuyển mạch 176 Gbps, tốc độ chuyển tiếp 132 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0063",
+   "model": "RG-NBS5200-48GT4XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5200-48gt4xs",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "176",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261656798698.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/20226165693936.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/20226165695538.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5200-48GT4XS là switch 52 cổng L3 quản lý cloud, 48 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 176 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS5200-48GT4XS là switch 52 cổng L3 quản lý cloud, 48 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 176 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 176 Gbps, tốc độ chuyển tiếp 132 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0064",
+   "model": "RG-NBS5200-24SFP/8GT4XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5200-24sfp-8gt4xs",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "128",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/20226164417237.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261644158575.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/20226164431477.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5200-24SFP/8GT4XS là switch 28 cổng L3 quản lý cloud, 24 cổng 1G SFP (8 cổng combo RJ45), 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS5200-24SFP/8GT4XS là switch 28 cổng L3 quản lý cloud, 24 cổng 1G SFP (8 cổng combo RJ45), 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng 1G SFP (8 cổng combo RJ45), 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 96 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0065",
+   "model": "RG-NBS5200-24GT4XS-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5200-24gt4xs-p-v2",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "128",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-28/Frame%201-20250428-114553.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-28/Frame%202-20250428-114553.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-28/Frame%204-20250428-114553.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5200-24GT4XS-P-V2 là switch PoE 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-NBS5200-24GT4XS-P-V2 là switch PoE 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "24 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 96 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0066",
+   "model": "RG-NBS5200-24GT4XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5200-24gt4xs",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "128",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261640314889.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261640454227.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261640611729.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5200-24GT4XS là switch 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS5200-24GT4XS là switch 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 96 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0067",
+   "model": "RG-NBS5100-24GT4SFP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5100-24gt4sfp",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "56",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261626204510.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261626345371.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261626501872.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5100-24GT4SFP là switch 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS5100-24GT4SFP là switch 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0068",
+   "model": "RG-NBS5100-24GT4SFP-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5100-24gt4sfp-p",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "56",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-24/f126f24f62234e9b8090fc097a8ede46.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-24/6cb9b48149c6431e845f603fdb67d00f.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-11-24/36f95f2d36774b539d4393617e83a4a6.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5100-24GT4SFP-P là switch PoE 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NBS5100-24GT4SFP-P là switch PoE 28 cổng L3 quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "24 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0069",
+   "model": "RG-NBS5100-48GT4SFP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l3-managed-switch/rg-nbs5100-48gt4sfp",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/202261635939162.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/20226163579500.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-16/2022616352362.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5100-48GT4SFP là switch 52 cổng L3 quản lý cloud, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông chuyển mạch 104 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS5100-48GT4SFP là switch 52 cổng L3 quản lý cloud, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông chuyển mạch 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,38 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0070",
+   "model": "RG-NBS5500-12XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/sme/switches/rg-nbs5500-12xs",
+   "specs": {
+    "number_of_ports": "12",
+    "port_speed": "10G",
+    "layer": "L3",
+    "management": "Cloud",
+    "switching_capacity_gbps": "240",
+    "uplink": "12 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-02/df2439ba71524806a9c296dd47126171.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-02/1672eb44c31f450f922d0abe9f581225.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-02/071fab9d67e348a0aeaea61b1d4b48b5.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS5500-12XS là switch 12 cổng L3 quản lý cloud, 12 cổng 10G SFP+, băng thông chuyển mạch 240 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS5500-12XS là switch 12 cổng L3 quản lý cloud, 12 cổng 10G SFP+, băng thông chuyển mạch 240 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 12 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 240 Gbps, tốc độ chuyển tiếp 178,56 Mpps.",
+      "Chuyển mạch lớp 3, hỗ trợ định tuyến giữa các mạng nội bộ.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0071",
+   "model": "RG-NBS3300-16MG4XS-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/sme/switches/rg-nbs3300-16mg4xs-hp",
+   "specs": {
+    "number_of_ports": "20",
+    "port_speed": "2.5G, 10G",
+    "layer": "L2+",
+    "management": "Cloud",
+    "switching_capacity_gbps": "160",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "370",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-08/0a57a93d5b4749ada01961058c27652c.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-08/315c2a7b70144a2f88178b9ffba2e503.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-08/8b00cf7d5684415791fde934beb4be96.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3300-16MG4XS-HP là switch PoE 20 cổng L2+ quản lý cloud, 16 cổng 2.5G RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-NBS3300-16MG4XS-HP là switch PoE 20 cổng L2+ quản lý cloud, 16 cổng 2.5G RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 16 cổng 2.5G RJ45, 4 cổng 10G SFP+.",
+      "16 cổng cấp nguồn PoE/PoE+, trong đó 4 cổng hỗ trợ PoE++, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 160 Gbps, tốc độ chuyển tiếp 119,04 Mpps.",
+      "Chuyển mạch lớp 2+ có quản lý.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp phân phối hoặc lõi cho văn phòng, khách sạn, trường học và chuỗi cửa hàng cần chia VLAN, định tuyến nội bộ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0072",
+   "model": "RG-NBS3200-48GT4XS-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3200-48gt4xs-p-v2",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G, 10G",
+    "layer": "L2+",
+    "management": "Cloud",
+    "switching_capacity_gbps": "176",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%201-20250425-133534.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%202-20250425-133534.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%203-20250425-133534.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3200-48GT4XS-P-V2 là switch PoE 52 cổng L2+ quản lý cloud, 48 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-NBS3200-48GT4XS-P-V2 là switch PoE 52 cổng L2+ quản lý cloud, 48 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "48 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 176 Gbps, tốc độ chuyển tiếp 132 Mpps.",
+      "Chuyển mạch lớp 2+ có quản lý.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính, camera IP và bộ phát Wi-Fi dùng nguồn PoE.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0073",
+   "model": "RG-NBS3200-24GT4XS-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3200-24gt4xs-p-v2",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L2+",
+    "management": "Cloud",
+    "switching_capacity_gbps": "128",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%201-20250425-143348.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%202-20250425-143348.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%203-20250425-143348.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3200-24GT4XS-P-V2 là switch PoE 28 cổng L2+ quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-NBS3200-24GT4XS-P-V2 là switch PoE 28 cổng L2+ quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "24 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 96 Mpps.",
+      "Chuyển mạch lớp 2+ có quản lý.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính, camera IP và bộ phát Wi-Fi dùng nguồn PoE.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0074",
+   "model": "RG-NBS3200-24GT4XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3200-24gt4xs",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L2+",
+    "management": "Cloud",
+    "switching_capacity_gbps": "128",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/20226822883652.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/2022682224791.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/20226822165453.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3200-24GT4XS là switch 28 cổng L2+ quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS3200-24GT4XS là switch 28 cổng L2+ quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 95,23 Mpps.",
+      "Chuyển mạch lớp 2+ có quản lý.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính và thiết bị mạng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0075",
+   "model": "RG-NBS3200-24SFP/8GT4XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3200-24sfp-8gt4xs",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L2+",
+    "management": "Cloud",
+    "switching_capacity_gbps": "128",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/20226810743732.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/20226810883394.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/2022681040892.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3200-24SFP/8GT4XS là switch 28 cổng L2+ quản lý cloud, 24 cổng 1G SFP (8 cổng combo RJ45), 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS3200-24SFP/8GT4XS là switch 28 cổng L2+ quản lý cloud, 24 cổng 1G SFP (8 cổng combo RJ45), 4 cổng 10G SFP+, băng thông chuyển mạch 128 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng 1G SFP (8 cổng combo RJ45), 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 95,23 Mpps.",
+      "Chuyển mạch lớp 2+ có quản lý.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính và thiết bị mạng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0076",
+   "model": "RG-NBS3200-48GT4XS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3200-48gt4xs",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G, 10G",
+    "layer": "L2+",
+    "management": "Cloud",
+    "switching_capacity_gbps": "176",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/20226840790585.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/2022684094684.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/2022684086746.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3200-48GT4XS là switch 52 cổng L2+ quản lý cloud, 48 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 176 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS3200-48GT4XS là switch 52 cổng L2+ quản lý cloud, 48 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông chuyển mạch 176 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 176 Gbps, tốc độ chuyển tiếp 131 Mpps.",
+      "Chuyển mạch lớp 2+ có quản lý.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính và thiết bị mạng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0077",
+   "model": "RG-NBS3100-8GT2SFP-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/nbs31008gt2sfppv2",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "20",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "125",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-01-04/1f1aea1ae8e74702aaad7e4836072255.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-01-04/d50251deae3446c28849882f39b25d16.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-01-04/cc795b2652524153899ba769ecb051e5.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3100-8GT2SFP-P-V2 là switch PoE 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 125 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NBS3100-8GT2SFP-P-V2 là switch PoE 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 125 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 125 W.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính, camera IP và bộ phát Wi-Fi dùng nguồn PoE.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0078",
+   "model": "RG-NBS3100-8GT2SFP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3100-8gt2sfp",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "20",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/202268991521.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/202268955160.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-8/2022689196822.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3100-8GT2SFP là switch 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông chuyển mạch 20 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS3100-8GT2SFP là switch 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông chuyển mạch 20 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính và thiết bị mạng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0079",
+   "model": "RG-NBS3100-48GT4SFP-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3100-48gt4sfp-p-v2",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "104",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%201-20250425-115720.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%202-20250425-115720.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-04-25/Frame%206-20250425-115720.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3100-48GT4SFP-P-V2 là switch PoE 52 cổng L2 quản lý cloud, 48 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NBS3100-48GT4SFP-P-V2 là switch PoE 52 cổng L2 quản lý cloud, 48 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "48 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,38 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính, camera IP và bộ phát Wi-Fi dùng nguồn PoE.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0080",
+   "model": "RG-NBS3100-24GT4SFP-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3100-24gt4sfp-v2",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "56",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-08/964a16de63ce499aa47431934811d27c.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-08/4b0ad0d7a82d4ea884c1b896d9afdb21.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-08/5afa39f180814aacbe9c9aba93bc2929.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3100-24GT4SFP-V2 là switch 28 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+   "full_description": [
+    "Ruijie RG-NBS3100-24GT4SFP-V2 là switch 28 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính và thiết bị mạng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0081",
+   "model": "RG-NBS3100-24GT4SFP-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/l2-managed-switch/rg-nbs3100-24gt4sfp-p-v2",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "56",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-08/15530df9d78f4e498d9daffe1ae9eab8.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-08/ec5ae2f669034c5198470f7cf128e196.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-08/1f87d0b1e25c497d902bc310a13b70b6.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NBS3100-24GT4SFP-P-V2 là switch PoE 28 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NBS3100-24GT4SFP-P-V2 là switch PoE 28 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "24 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm lớp truy cập cho văn phòng, khách sạn, trường học, kết nối máy tính, camera IP và bộ phát Wi-Fi dùng nguồn PoE.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0082",
+   "model": "RG-NIS3100-8GT4SFP-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/industrial-switch/nis31008gt4fphp",
+   "specs": {
+    "number_of_ports": "12",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "24",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "240",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/f3c0219fb5554b6586faac2572ad940a.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/b77d7767bb80476ab726e45b323c686c.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/d0847be2fa1a437598a807adda36d7b4.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NIS3100-8GT4SFP-HP là switch công nghiệp PoE 12 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 240 W, 4 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NIS3100-8GT4SFP-HP là switch công nghiệp PoE 12 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 240 W, 4 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 240 W.",
+      "Băng thông chuyển mạch 24 Gbps, tốc độ chuyển tiếp 17,86 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động -40°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhà máy, tủ kỹ thuật ngoài trời, hệ thống giao thông và camera tại nơi có nhiệt độ khắc nghiệt.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0083",
+   "model": "RG-NIS3100-8GT2SFP-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/industrial-switch/nis31008gt2sfphp",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "20",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "240",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/0602ccc8929d47c6a8a5d301c3bd3f94.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/fa158e9c5f454bc6b04e28b91e7971f7.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/5509b24fe40b428194e8a5e7a3abde2f.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NIS3100-8GT2SFP-HP là switch công nghiệp PoE 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 240 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NIS3100-8GT2SFP-HP là switch công nghiệp PoE 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 240 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 240 W.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động -40°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhà máy, tủ kỹ thuật ngoài trời, hệ thống giao thông và camera tại nơi có nhiệt độ khắc nghiệt.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0084",
+   "model": "RG-NIS3100-4GT2SFP-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/industrial-switch/nis31004gt2sfphp",
+   "specs": {
+    "number_of_ports": "6",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "12",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "120",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/bd32bf52a1a141baa7a9b0fa61df2fc6.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/58f971ba37df45f080540242bda5bdb6.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-09-06/733986fceeb445679877e7d633dbcaf7.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NIS3100-4GT2SFP-HP là switch công nghiệp PoE 6 cổng L2 quản lý cloud, 4 cổng Gigabit RJ45, tổng công suất PoE 120 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NIS3100-4GT2SFP-HP là switch công nghiệp PoE 6 cổng L2 quản lý cloud, 4 cổng Gigabit RJ45, tổng công suất PoE 120 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 4 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 120 W.",
+      "Băng thông chuyển mạch 12 Gbps, tốc độ chuyển tiếp 8,93 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Cách ly cổng và kiểm soát bão broadcast.",
+      "Nhiệt độ hoạt động -40°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhà máy, tủ kỹ thuật ngoài trời, hệ thống giao thông và camera tại nơi có nhiệt độ khắc nghiệt.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0085",
+   "model": "RG-NIS2100-8GT2SFP-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/industrial-switch/rg-nis2100-8gt2sfp-hp",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "20",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "228",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-07-29/511699de34a542e9803c82225b9133c4.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-07-29/ec633cf83658451b91a0be42756d0ee3.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-07-29/c280aaaa2ab0442ba4165d8a11815f45.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NIS2100-8GT2SFP-HP là switch công nghiệp PoE 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 228 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NIS2100-8GT2SFP-HP là switch công nghiệp PoE 10 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, tổng công suất PoE 228 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, trong đó 1 cổng hỗ trợ PoE++, tổng công suất 228 W (mức mặc định).",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,8 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động -40°C đến 75°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhà máy, tủ kỹ thuật ngoài trời, hệ thống giao thông và camera tại nơi có nhiệt độ khắc nghiệt.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0086",
+   "model": "RG-NIS2100-4GT2SFP-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/industrial-switch/rg-nis2100-4gt2sfp-hp",
+   "specs": {
+    "number_of_ports": "6",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "12",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "108",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-07-29/84b4b232e6b84f99afee15e6384a72ca.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-07-29/e35cb2f3ddb34558a17d361b45ad2bbc.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-07-29/971fdf35860441fc8ef20bf7f77e71d4.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-NIS2100-4GT2SFP-HP là switch công nghiệp PoE 6 cổng L2 quản lý cloud, 4 cổng Gigabit RJ45, tổng công suất PoE 108 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-NIS2100-4GT2SFP-HP là switch công nghiệp PoE 6 cổng L2 quản lý cloud, 4 cổng Gigabit RJ45, tổng công suất PoE 108 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 4 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, trong đó 1 cổng hỗ trợ PoE++, tổng công suất 108 W (mức mặc định).",
+      "Băng thông chuyển mạch 12 Gbps, tốc độ chuyển tiếp 8,9 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động -40°C đến 75°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhà máy, tủ kỹ thuật ngoài trời, hệ thống giao thông và camera tại nơi có nhiệt độ khắc nghiệt.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0087",
+   "model": "RG-ES209MG-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es209mg-p",
+   "specs": {
+    "number_of_ports": "9",
+    "port_speed": "2.5G, 10G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "60",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "130",
+    "uplink": "1 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-06-17/Frame%201-20250617-164754.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-06-17/Frame%202-20250617-164754.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-06-17/Frame%203-20250617-164754.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES209MG-P là switch PoE 9 cổng L2 quản lý cloud, 8 cổng 2.5G RJ45, tổng công suất PoE 130 W, 1 cổng 10G SFP+, băng thông chuyển mạch 60 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES209MG-P là switch PoE 9 cổng L2 quản lý cloud, 8 cổng 2.5G RJ45, tổng công suất PoE 130 W, 1 cổng 10G SFP+, băng thông chuyển mạch 60 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng 2.5G RJ45, 1 cổng 10G SFP+.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 130 W.",
+      "Băng thông chuyển mạch 60 Gbps, tốc độ chuyển tiếp 45 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0088",
+   "model": "RG-ES206MG-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es206mg-p",
+   "specs": {
+    "number_of_ports": "6",
+    "port_speed": "2.5G, 10G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "45",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "70",
+    "uplink": "1 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-06-17/Frame%203-20250617-163627.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-06-17/Frame%201-20250617-163654.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-06-17/Frame%204-20250617-163638.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES206MG-P là switch PoE 6 cổng L2 quản lý cloud, 5 cổng 2.5G RJ45, tổng công suất PoE 70 W, 1 cổng 10G SFP+, băng thông chuyển mạch 45 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES206MG-P là switch PoE 6 cổng L2 quản lý cloud, 5 cổng 2.5G RJ45, tổng công suất PoE 70 W, 1 cổng 10G SFP+, băng thông chuyển mạch 45 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng 2.5G RJ45, 1 cổng 10G SFP+.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 70 W.",
+      "Băng thông chuyển mạch 45 Gbps, tốc độ chuyển tiếp 33,75 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0089",
+   "model": "RG-ES228GS-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es228gs-p-v2",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "56",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(7)RRR-20260409-113659-20260409-113705.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-113825-20260508-113833.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2RRR-20260508-113825-20260508-113838.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES228GS-P-V2 là switch PoE 28 cổng L2 quản lý cloud, 26 cổng Gigabit RJ45, tổng công suất PoE 370 W, 2 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES228GS-P-V2 là switch PoE 28 cổng L2 quản lý cloud, 26 cổng Gigabit RJ45, tổng công suất PoE 370 W, 2 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 26 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "24 cổng cấp nguồn PoE/PoE+, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0090",
+   "model": "RG-ES228GS-LP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es228gs-lp",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "56",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "250",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-15/Frame%201-20250515-092641.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-15/Frame%204-20250515-092641.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-15/Frame%202-20250515-092641.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES228GS-LP là switch PoE 28 cổng L2 quản lý cloud, 26 cổng Gigabit RJ45, tổng công suất PoE 250 W, 2 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES228GS-LP là switch PoE 28 cổng L2 quản lý cloud, 26 cổng Gigabit RJ45, tổng công suất PoE 250 W, 2 cổng 1G SFP, băng thông chuyển mạch 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 26 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "24 cổng cấp nguồn PoE/PoE+, tổng công suất 250 W.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,664 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0091",
+   "model": "RG-ES220GS-P-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es220gs-p-v2",
+   "specs": {
+    "number_of_ports": "20",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "40",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "250",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(6)RRR-20260409-113456-20260409-113505.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-112824-20260508-112830.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/3RRR-20260508-112824-20260508-112830.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES220GS-P-V2 là switch PoE 20 cổng L2 quản lý cloud, 18 cổng Gigabit RJ45, tổng công suất PoE 250 W, 2 cổng 1G SFP, băng thông chuyển mạch 40 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES220GS-P-V2 là switch PoE 20 cổng L2 quản lý cloud, 18 cổng Gigabit RJ45, tổng công suất PoE 250 W, 2 cổng 1G SFP, băng thông chuyển mạch 40 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 18 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "16 cổng cấp nguồn PoE/PoE+, tổng công suất 250 W.",
+      "Băng thông chuyển mạch 40 Gbps, tốc độ chuyển tiếp 29,76 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0092",
+   "model": "RG-ES220GS-LP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es220gs-lp",
+   "specs": {
+    "number_of_ports": "20",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "40",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "130",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-14/Frame%201-20250514-175929.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-14/Frame%202-20250514-175929.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-14/Frame%203-20250514-175929.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES220GS-LP là switch PoE 20 cổng L2 quản lý cloud, 18 cổng Gigabit RJ45, tổng công suất PoE 130 W, 2 cổng 1G SFP, băng thông chuyển mạch 40 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES220GS-LP là switch PoE 20 cổng L2 quản lý cloud, 18 cổng Gigabit RJ45, tổng công suất PoE 130 W, 2 cổng 1G SFP, băng thông chuyển mạch 40 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 18 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "16 cổng cấp nguồn PoE/PoE+, tổng công suất 130 W.",
+      "Băng thông chuyển mạch 40 Gbps, tốc độ chuyển tiếp 29,76 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0093",
+   "model": "RG-ES211GS-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es211gs-p",
+   "specs": {
+    "number_of_ports": "11",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "22",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "120",
+    "uplink": "1 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(5)RRR-20260409-112116-20260409-112124.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-111506-20260508-111516.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/3RRR-20260508-111506-20260508-111514.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES211GS-P là switch PoE 11 cổng L2 quản lý cloud, 10 cổng Gigabit RJ45, tổng công suất PoE 120 W, 1 cổng 1G SFP, băng thông chuyển mạch 22 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES211GS-P là switch PoE 11 cổng L2 quản lý cloud, 10 cổng Gigabit RJ45, tổng công suất PoE 120 W, 1 cổng 1G SFP, băng thông chuyển mạch 22 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 10 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 120 W.",
+      "Băng thông chuyển mạch 22 Gbps, tốc độ chuyển tiếp 16,37 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0094",
+   "model": "RG-ES211GS-LP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es211gs-lp",
+   "specs": {
+    "number_of_ports": "11",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "22",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "70",
+    "uplink": "1 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(5)RRR-20260409-111843-20260409-111851.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-142339-20260508-142348.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/3RRR-20260508-142339-20260508-142344.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES211GS-LP là switch PoE 11 cổng L2 quản lý cloud, 10 cổng Gigabit RJ45, tổng công suất PoE 70 W, 1 cổng 1G SFP, băng thông chuyển mạch 22 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES211GS-LP là switch PoE 11 cổng L2 quản lý cloud, 10 cổng Gigabit RJ45, tổng công suất PoE 70 W, 1 cổng 1G SFP, băng thông chuyển mạch 22 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 10 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 70 W.",
+      "Băng thông chuyển mạch 22 Gbps, tốc độ chuyển tiếp 16,37 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0095",
+   "model": "RG-ES209GC-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/es209gc-p",
+   "specs": {
+    "number_of_ports": "9",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "18",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "120"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-10/202251027525239.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-10/202251027744195.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-10/202251027603351.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES209GC-P là switch PoE 9 cổng L2 quản lý cloud, 9 cổng Gigabit RJ45, tổng công suất PoE 120 W, băng thông chuyển mạch 18 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES209GC-P là switch PoE 9 cổng L2 quản lý cloud, 9 cổng Gigabit RJ45, tổng công suất PoE 120 W, băng thông chuyển mạch 18 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 9 cổng Gigabit RJ45.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 120 W.",
+      "Băng thông chuyển mạch 18 Gbps, tốc độ chuyển tiếp 13,4 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0096",
+   "model": "RG-ES207GS-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es207gs-p",
+   "specs": {
+    "number_of_ports": "7",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "14",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "54",
+    "uplink": "1 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-110123-20260508-110128.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2RRR-20260508-110123-20260508-110128.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/3RRR-20260508-110123-20260508-110128.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES207GS-P là switch PoE 7 cổng L2 quản lý cloud, 6 cổng Gigabit RJ45, tổng công suất PoE 54 W, 1 cổng 1G SFP, băng thông chuyển mạch 14 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES207GS-P là switch PoE 7 cổng L2 quản lý cloud, 6 cổng Gigabit RJ45, tổng công suất PoE 54 W, 1 cổng 1G SFP, băng thông chuyển mạch 14 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 6 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 54 W.",
+      "Băng thông chuyển mạch 14 Gbps, tốc độ chuyển tiếp 10,42 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0097",
+   "model": "RG-ES207GS-HP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es207gs-hp",
+   "specs": {
+    "number_of_ports": "7",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "14",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "120",
+    "uplink": "1 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(1)RRR-20260409-102220-20260409-102227.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-142736-20260508-142742.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2RRR-20260508-142736-20260508-142742.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES207GS-HP là switch PoE 7 cổng L2 quản lý cloud, 6 cổng Gigabit RJ45, tổng công suất PoE 120 W, 1 cổng 1G SFP, băng thông chuyển mạch 14 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES207GS-HP là switch PoE 7 cổng L2 quản lý cloud, 6 cổng Gigabit RJ45, tổng công suất PoE 120 W, 1 cổng 1G SFP, băng thông chuyển mạch 14 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 6 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, trong đó 2 cổng hỗ trợ PoE++, tổng công suất 120 W.",
+      "Băng thông chuyển mạch 14 Gbps, tốc độ chuyển tiếp 10,42 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0098",
+   "model": "RG-ES207GS-LP",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es207gs-lp",
+   "specs": {
+    "number_of_ports": "7",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "14",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "40",
+    "uplink": "1 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(2)RRR-20260409-102911-20260409-102917.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-114827-20260508-114833.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2RRR-20260508-114827-20260508-114833.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES207GS-LP là switch PoE 7 cổng L2 quản lý cloud, 6 cổng Gigabit RJ45, tổng công suất PoE 40 W, 1 cổng 1G SFP, băng thông chuyển mạch 14 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES207GS-LP là switch PoE 7 cổng L2 quản lý cloud, 6 cổng Gigabit RJ45, tổng công suất PoE 40 W, 1 cổng 1G SFP, băng thông chuyển mạch 14 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 6 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 40 W.",
+      "Băng thông chuyển mạch 14 Gbps, tốc độ chuyển tiếp 10,42 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0099",
+   "model": "RG-ES205GC-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/es205gc-p",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "10",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "54"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-30/20225304963997.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-30/202253049779237.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES205GC-P là switch PoE 5 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, tổng công suất PoE 54 W, băng thông chuyển mạch 10 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES205GC-P là switch PoE 5 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, tổng công suất PoE 54 W, băng thông chuyển mạch 10 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit RJ45.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 54 W.",
+      "Băng thông chuyển mạch 10 Gbps, tốc độ chuyển tiếp 7,4 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera IP, bộ phát Wi-Fi và điện thoại IP quy mô nhỏ và vừa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0100",
+   "model": "RG-ES207GS-AC-OD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es207gs-ac-od",
+   "specs": {
+    "number_of_ports": "7",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "14",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "60",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/2-26bip1392RRR-20260409-101321-20260409-101328.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2-26bip1395RRR-20260508-180841-20260508-180847.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2-26bip1396RRR-20260508-180841-20260508-180848.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES207GS-AC-OD là switch ngoài trời PoE 7 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, tổng công suất PoE 60 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-ES207GS-AC-OD là switch ngoài trời PoE 7 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, tổng công suất PoE 60 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 60 W.",
+      "Băng thông chuyển mạch 14 Gbps, tốc độ chuyển tiếp 10,42 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera và bộ phát Wi-Fi ngoài trời tại cột đèn, bãi xe, khu nghỉ dưỡng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0101",
+   "model": "RG-ES207GS-PI-OD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es207gs-pi-od",
+   "specs": {
+    "number_of_ports": "7",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "14",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "60",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/2-26bip1382RRR-20260409-103325-20260409-103331.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2-26bip1385RRR-20260508-181425-20260508-181432.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2-26bip1384RRR-20260508-181425-20260508-181432.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES207GS-PI-OD là switch ngoài trời PoE 7 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, tổng công suất PoE 60 W, 2 cổng 1G SFP.",
+   "full_description": [
+    "Ruijie RG-ES207GS-PI-OD là switch ngoài trời PoE 7 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, tổng công suất PoE 60 W, 2 cổng 1G SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "4 cổng cấp nguồn PoE/PoE+, tổng công suất 60 W khi được cấp nguồn PoE++ 90 W.",
+      "Băng thông chuyển mạch 14 Gbps, tốc độ chuyển tiếp 10,42 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera và bộ phát Wi-Fi ngoài trời tại cột đèn, bãi xe, khu nghỉ dưỡng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0102",
+   "model": "RG-ES224GC-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es224gc-v2",
+   "specs": {
+    "number_of_ports": "24",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "48"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-13/9bc7b1f93378431c83d11c973488ff0f.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-13/c668690d424b4e8a80379aa33b0b49d0.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-13/94f55065dd4d4afd9a89ee74af45fc1a.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES224GC-V2 là switch 24 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, băng thông chuyển mạch 48 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES224GC-V2 là switch 24 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, băng thông chuyển mạch 48 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 48 Gbps, tốc độ chuyển tiếp 35,7 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, cửa hàng cần quản lý mạng từ xa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0103",
+   "model": "RG-ES216GC-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es216gc-v2",
+   "specs": {
+    "number_of_ports": "16",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "32"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-23/5f405279d054444381c5e565e37e6a3c.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-23/5fcd4108ef05436fbd0020495882f27f.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-23/a84c6326b2064005bf054c1d2c120a32.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES216GC-V2 là switch 16 cổng L2 quản lý cloud, 16 cổng Gigabit RJ45, băng thông chuyển mạch 32 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES216GC-V2 là switch 16 cổng L2 quản lý cloud, 16 cổng Gigabit RJ45, băng thông chuyển mạch 32 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 16 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 32 Gbps, tốc độ chuyển tiếp 23,8 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Nhiệt độ hoạt động 0°C đến 50°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, cửa hàng cần quản lý mạng từ xa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0104",
+   "model": "RG-ES205GC",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es205gc",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "10"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-30/202253045920362.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/5-30/202253045342826.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES205GC là switch 5 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, băng thông chuyển mạch 10 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES205GC là switch 5 cổng L2 quản lý cloud, 5 cổng Gigabit RJ45, băng thông chuyển mạch 10 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 10 Gbps, tốc độ chuyển tiếp 7,4 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, cửa hàng cần quản lý mạng từ xa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0105",
+   "model": "RG-ES224GC2MS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es224gc2ms",
+   "specs": {
+    "number_of_ports": "26",
+    "port_speed": "1G, 2.5G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "58",
+    "uplink": "2 x 2.5G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-08/正俯视1RRR-20260408-174033-20260408-174040.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2RRR-20260508-102731-20260508-102737.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/3RRR-20260508-102731-20260508-102739.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES224GC2MS là switch 26 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, 2 cổng 2.5G SFP, băng thông chuyển mạch 58 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES224GC2MS là switch 26 cổng L2 quản lý cloud, 24 cổng Gigabit RJ45, 2 cổng 2.5G SFP, băng thông chuyển mạch 58 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 2 cổng 2.5G SFP.",
+      "Băng thông chuyển mạch 58 Gbps, tốc độ chuyển tiếp 43,15 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, cửa hàng cần quản lý mạng từ xa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0106",
+   "model": "RG-ES208GC-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/smart-cctv-switch/rg-es208gc-v2",
+   "specs": {
+    "number_of_ports": "8",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Cloud",
+    "switching_capacity_gbps": "16"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-04-09/正(3)RRR-20260409-105353-20260409-105401.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/1RRR-20260508-105321-20260508-105330.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-05-08/2RRR-20260508-105321-20260508-105328.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES208GC-V2 là switch 8 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, băng thông chuyển mạch 16 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES208GC-V2 là switch 8 cổng L2 quản lý cloud, 8 cổng Gigabit RJ45, băng thông chuyển mạch 16 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 16 Gbps, tốc độ chuyển tiếp 11,90 Mpps.",
+      "Chuyển mạch lớp 2.",
+      "Quản lý, giám sát từ xa qua Ruijie Cloud.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, cửa hàng cần quản lý mạng từ xa.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0107",
+   "model": "RG-ES124G-L",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/rg-es124g-l",
+   "specs": {
+    "number_of_ports": "24",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "48"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/e2ac76d2f7ec4f70b60cf851ae7faa06.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/d6dba1107505441abb7baa4ddd3b0dc8.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/c5733af444f8460ca358cd4e60aafd70.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES124G-L là switch 24 cổng không quản lý, 24 cổng Gigabit RJ45, băng thông chuyển mạch 48 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES124G-L là switch 24 cổng không quản lý, 24 cổng Gigabit RJ45, băng thông chuyển mạch 48 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 48 Gbps, tốc độ chuyển tiếp 35,7 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Nhiệt độ hoạt động 0°C đến 45°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình, cửa hàng và văn phòng nhỏ cần mở rộng cổng mạng, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0108",
+   "model": "RG-ES116G-L",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/rg-es116g-l",
+   "specs": {
+    "number_of_ports": "16",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "32"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/2d500772c9c04624840e0baebebb57da.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/40eeef615924404190e4210a76edb776.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/1074a07c0f034a1db4554f20d188d1e8.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES116G-L là switch 16 cổng không quản lý, 16 cổng Gigabit RJ45, băng thông chuyển mạch 32 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES116G-L là switch 16 cổng không quản lý, 16 cổng Gigabit RJ45, băng thông chuyển mạch 32 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 16 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 32 Gbps, tốc độ chuyển tiếp 23,8 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Nhiệt độ hoạt động 0°C đến 45°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình, cửa hàng và văn phòng nhỏ cần mở rộng cổng mạng, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0109",
+   "model": "RG-ES110GS-P-L",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/rg-es110gs-p-l",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "20",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "120",
+    "uplink": "1 x 1G SFP"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/d6d29b6b20c541c8990568b1610c0ddb.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/ebd34aa414014d8ab1dc531ce76ee900.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/d7256f192acf4b9b8696c39c965be5ba.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES110GS-P-L là switch PoE 10 cổng không quản lý, 9 cổng Gigabit RJ45, tổng công suất PoE 120 W, 1 cổng 1G SFP, băng thông chuyển mạch 20 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES110GS-P-L là switch PoE 10 cổng không quản lý, 9 cổng Gigabit RJ45, tổng công suất PoE 120 W, 1 cổng 1G SFP, băng thông chuyển mạch 20 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 9 cổng Gigabit RJ45, 1 cổng 1G SFP.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 120 W.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,8 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 45°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera nhỏ, cửa hàng và gia đình, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0110",
+   "model": "RG-ES110FG-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/rg-es110fg-p",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "100M, 1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "5.6",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "110"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/b734e80755c14c1ea4fb3e6625069cc1.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/ee016a62c25d45e99a71cf68a0ffd790.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/3fd8588616814de1bf7a16f9d7f3bfbc.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES110FG-P là switch PoE 10 cổng không quản lý, 8 cổng 100M RJ45, tổng công suất PoE 110 W, 2 cổng Gigabit RJ45, băng thông chuyển mạch 5,6 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES110FG-P là switch PoE 10 cổng không quản lý, 8 cổng 100M RJ45, tổng công suất PoE 110 W, 2 cổng Gigabit RJ45, băng thông chuyển mạch 5,6 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng 100M RJ45, 2 cổng Gigabit RJ45.",
+      "8 cổng cấp nguồn PoE/PoE+, tổng công suất 110 W.",
+      "Băng thông chuyển mạch 5,6 Gbps, tốc độ chuyển tiếp 4,1 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Tự khởi động lại thiết bị PoE bị treo (PoE watchdog).",
+      "Nhiệt độ hoạt động 0°C đến 45°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hệ thống camera nhỏ, cửa hàng và gia đình, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0111",
+   "model": "RG-ES108GD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/es108gd",
+   "specs": {
+    "number_of_ports": "8",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "16"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-14/2022111433160279.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-14/2022111433301617.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-14/2022111433465760.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES108GD là switch 8 cổng không quản lý, 8 cổng Gigabit RJ45, băng thông chuyển mạch 16 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES108GD là switch 8 cổng không quản lý, 8 cổng Gigabit RJ45, băng thông chuyển mạch 16 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 16 Gbps, tốc độ chuyển tiếp 11,90 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình, cửa hàng và văn phòng nhỏ cần mở rộng cổng mạng, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0112",
+   "model": "RG-ES105GD",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/es105gd",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "10"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-14/2022111456381866.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-14/2022111456523204.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-14/202211145666464.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES105GD là switch 5 cổng không quản lý, 5 cổng Gigabit RJ45, băng thông chuyển mạch 10 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES105GD là switch 5 cổng không quản lý, 5 cổng Gigabit RJ45, băng thông chuyển mạch 10 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 10 Gbps, tốc độ chuyển tiếp 7,44 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình, cửa hàng và văn phòng nhỏ cần mở rộng cổng mạng, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0113",
+   "model": "RG-ES08G-L",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/rg-es08g-l",
+   "specs": {
+    "number_of_ports": "8",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "16"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/9eb8ee67631043e68a5506a1430df63d.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/64ed5581504746a3a13b7f3f5b9bed12.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/84a0bf787ea045848abc8e70d2b05409.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES08G-L là switch 8 cổng không quản lý, 8 cổng Gigabit RJ45, băng thông chuyển mạch 16 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES08G-L là switch 8 cổng không quản lý, 8 cổng Gigabit RJ45, băng thông chuyển mạch 16 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 16 Gbps, tốc độ chuyển tiếp 11,90 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Nhiệt độ hoạt động 0°C đến 45°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình, cửa hàng và văn phòng nhỏ cần mở rộng cổng mạng, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0114",
+   "model": "RG-ES05G-L",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-switch/unmanaged-switch/rg-es05g-l",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "10"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/fc29fc9e69414329afea9ebb1bb549e8.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/4b8f53eea9544f7496ea39163bfd7e2a.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-02-08/6a73c6224ba147f7a515fe4aefde1688.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-ES05G-L là switch 5 cổng không quản lý, 5 cổng Gigabit RJ45, băng thông chuyển mạch 10 Gbps.",
+   "full_description": [
+    "Ruijie RG-ES05G-L là switch 5 cổng không quản lý, 5 cổng Gigabit RJ45, băng thông chuyển mạch 10 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 10 Gbps, tốc độ chuyển tiếp 7,44 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Nhiệt độ hoạt động 0°C đến 45°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình, cửa hàng và văn phòng nhỏ cần mở rộng cổng mạng, cắm là chạy.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0115",
+   "model": "RG-EST350G",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless-bridge/est-series/rg-est350g",
+   "specs": {
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-20/Frame%204-20250520-150123.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-03-27/Frame%201-20250327-153257.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-03-27/Frame%202-20250327-153257.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EST350G là cầu nối không dây 5 km, băng tần 5 GHz 2x2 MIMO, anten 16 dBi, vỏ IP55.",
+   "full_description": [
+    "Ruijie RG-EST350G là cầu nối không dây 5 km, băng tần 5 GHz 2x2 MIMO, anten 16 dBi, vỏ IP55.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Anten 16 dBi, góc phủ ngang 31 độ, dọc 14 độ.",
+      "Sóng 5 GHz 2x2 MIMO, độ rộng kênh đến 80 MHz, kèm sóng 2,4 GHz.",
+      "Hỗ trợ đo tốc độ tuyến truyền ngay trên thiết bị.",
+      "Nhận nguồn PoE qua cáp mạng.",
+      "Khởi động lại từ xa qua ứng dụng Reyee.",
+      "Vỏ IP55, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp truyền dữ liệu camera, thang máy, công trường và liên kết giữa các tòa nhà khi khó kéo cáp.",
+    "SatiGroup tư vấn khoảng cách, góc lắp và nguồn cấp cho từng điểm truyền dẫn. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0116",
+   "model": "RG-EST350 V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless-bridge/est-series/rg-est350v2",
+   "specs": {
+    "wifi_standard": "Wi-Fi 5",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-20/Frame%203-20250520-150048.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-4/20227436723909.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-4/2022743689552.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EST350 V2 là cầu nối không dây 5 km, băng tần 5 GHz 2x2 MIMO, bộ 2 thiết bị, vỏ IP54.",
+   "full_description": [
+    "Ruijie RG-EST350 V2 là cầu nối không dây 5 km, băng tần 5 GHz 2x2 MIMO, bộ 2 thiết bị, vỏ IP54.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Bộ sản phẩm gồm 2 thiết bị kèm giá treo và nguồn.",
+      "Sóng 5 GHz 2x2 MIMO, độ rộng kênh đến 80 MHz.",
+      "Hỗ trợ đo tốc độ tuyến truyền ngay trên thiết bị.",
+      "Nhận nguồn PoE qua cáp mạng.",
+      "Khởi động lại từ xa qua ứng dụng Reyee.",
+      "Vỏ IP54, nhiệt độ hoạt động -30°C đến 65°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp truyền dữ liệu camera, thang máy, công trường và liên kết giữa các tòa nhà khi khó kéo cáp.",
+    "SatiGroup tư vấn khoảng cách, góc lắp và nguồn cấp cho từng điểm truyền dẫn. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0117",
+   "model": "RG-EST330F-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless-bridge/est-series/rg-est330f-p",
+   "specs": {
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-03-13/Frame%201-20250313-102347.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-03-13/Frame%202-20250313-102347.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-03-13/Frame%203-20250313-102347.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EST330F-P là cầu nối không dây 3 km, băng tần 5 GHz 2x2 MIMO, anten 13 dBi, vỏ IP55.",
+   "full_description": [
+    "Ruijie RG-EST330F-P là cầu nối không dây 3 km, băng tần 5 GHz 2x2 MIMO, anten 13 dBi, vỏ IP55.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Anten 13 dBi, góc phủ 30 độ.",
+      "2 cổng PoE cấp nguồn cho thiết bị phía sau.",
+      "Sóng 5 GHz 2x2 MIMO, độ rộng kênh đến 80 MHz, kèm sóng 2,4 GHz.",
+      "Hỗ trợ đo tốc độ tuyến truyền ngay trên thiết bị.",
+      "Nhận nguồn PoE qua cáp mạng.",
+      "Khởi động lại từ xa qua ứng dụng Reyee.",
+      "Vỏ IP55, nhiệt độ hoạt động -30°C đến 55°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp truyền dữ liệu camera, thang máy, công trường và liên kết giữa các tòa nhà khi khó kéo cáp.",
+    "SatiGroup tư vấn khoảng cách, góc lắp và nguồn cấp cho từng điểm truyền dẫn. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0118",
+   "model": "RG-AirMetro550G-B",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless-bridge/airmetro-series/airmetro550g-b",
+   "specs": {
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-12/38c4aadce5df41a0a749f79cc5344aba.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-12/79a942ea44fc4cf88a471dd40c638b69.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-12/d52e511dd3434ccfb9a886fd2a8313f5.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AirMetro550G-B là trạm gốc cầu nối không dây, cự ly đến 10 km, kết nối điểm đa điểm, vỏ IP55.",
+   "full_description": [
+    "Ruijie RG-AirMetro550G-B là trạm gốc cầu nối không dây, cự ly đến 10 km, kết nối điểm đa điểm, vỏ IP55.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Khoảng cách truyền dẫn tối đa 10 km theo công bố của hãng, tùy anten và địa hình.",
+      "Sóng 5 GHz 2x2 MIMO, độ rộng kênh đến 80 MHz, kèm sóng 2,4 GHz.",
+      "Hỗ trợ đo tốc độ tuyến truyền ngay trên thiết bị.",
+      "Nhận nguồn PoE qua cáp mạng.",
+      "Khởi động lại từ xa qua ứng dụng Reyee.",
+      "Vỏ IP55, nhiệt độ hoạt động -40°C đến 80°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp truyền dữ liệu camera, thang máy, công trường và liên kết giữa các tòa nhà khi khó kéo cáp.",
+    "SatiGroup tư vấn khoảng cách, góc lắp và nguồn cấp cho từng điểm truyền dẫn. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0119",
+   "model": "RG-AirMetro460G",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-wireless-bridge/airmetro-series/rg-airmetro460g",
+   "specs": {
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-12/2738538d264a445fa867d1727676d754.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-12/92086a48b58c496187bb845c77769af3.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-12/d82501480fa34f989980a0ade1f12953.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AirMetro460G là CPE cầu nối không dây, cự ly điểm nối điểm đến 15 km, anten chảo góc hẹp 9 độ, vỏ IP65.",
+   "full_description": [
+    "Ruijie RG-AirMetro460G là CPE cầu nối không dây, cự ly điểm nối điểm đến 15 km, anten chảo góc hẹp 9 độ, vỏ IP65.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cự ly điểm nối điểm tối đa 15 km theo công bố của hãng.",
+      "Anten chảo góc hẹp 9 độ, tập trung sóng cho tuyến xa.",
+      "Sóng 5 GHz 2x2 MIMO, độ rộng kênh đến 80 MHz, kèm sóng 2,4 GHz.",
+      "Hỗ trợ đo tốc độ tuyến truyền ngay trên thiết bị.",
+      "Nhận nguồn PoE qua cáp mạng.",
+      "Khởi động lại từ xa qua ứng dụng Reyee.",
+      "Vỏ IP65, nhiệt độ hoạt động -40°C đến 70°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp truyền dữ liệu camera, thang máy, công trường và liên kết giữa các tòa nhà khi khó kéo cáp.",
+    "SatiGroup tư vấn khoảng cách, góc lắp và nguồn cấp cho từng điểm truyền dẫn. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0120",
+   "model": "RG-EG406XS-P",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-router/eg-series/rg-eg406xs-p",
+   "specs": {
+    "number_of_ports": "6",
+    "port_speed": "2.5G, 10G",
+    "management": "Cloud",
+    "concurrent_users": "400",
+    "poe_standard": "802.3af, 802.3at",
+    "uplink": "1 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-09-09/Frame%201-20250909-104328.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-09-09/Frame%202-20250909-104328.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-09-09/Frame%203-20250909-104328.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EG406XS-P là router PoE 6 cổng quản lý cloud, 5 cổng 2.5G RJ45, 1 cổng 10G, khuyến nghị 400 người dùng, thông lượng đến 3500 Mbps.",
+   "full_description": [
+    "Ruijie RG-EG406XS-P là router PoE 6 cổng quản lý cloud, 5 cổng 2.5G RJ45, 1 cổng 10G, khuyến nghị 400 người dùng, thông lượng đến 3500 Mbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng 2.5G RJ45, 1 cổng 10G.",
+      "4 trong 5 cổng 2.5G cấp nguồn PoE/PoE+.",
+      "Khuyến nghị tối đa 400 thiết bị truy cập đồng thời.",
+      "Thông lượng tối đa 3500 Mbps ở chế độ Turbo, 2500 Mbps ở chế độ thường.",
+      "Quản lý từ xa qua Ruijie Cloud và ứng dụng Reyee."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm cổng ra Internet cho văn phòng, cửa hàng, khách sạn nhỏ và chi nhánh.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0121",
+   "model": "RG-EG310GH-P-E",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-router/eg-series/rg-eg310gh-p-e",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "management": "Cloud",
+    "concurrent_users": "350",
+    "poe_budget_w": "110"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-13/202271348856430.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-13/202271348997570.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-13/202271348138232.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EG310GH-P-E là router PoE 10 cổng quản lý cloud, 10 cổng Gigabit, khuyến nghị 350 người dùng, thông lượng đến 1500 Mbps.",
+   "full_description": [
+    "Ruijie RG-EG310GH-P-E là router PoE 10 cổng quản lý cloud, 10 cổng Gigabit, khuyến nghị 350 người dùng, thông lượng đến 1500 Mbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 10 cổng Gigabit.",
+      "Cấp nguồn PoE, tổng công suất 110 W.",
+      "Khuyến nghị tối đa 350 thiết bị truy cập đồng thời.",
+      "Thông lượng tối đa 1500 Mbps.",
+      "Quản lý từ xa qua Ruijie Cloud và ứng dụng Reyee.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm cổng ra Internet cho văn phòng, cửa hàng, khách sạn nhỏ và chi nhánh.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0122",
+   "model": "RG-EG209GS",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-router/eg-series/rg-eg209gs",
+   "specs": {
+    "number_of_ports": "9",
+    "port_speed": "1G",
+    "management": "Cloud",
+    "concurrent_users": "200"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-1/202281278087.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-1/20228127933310.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/8-1/2022812758613.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EG209GS là router 9 cổng quản lý cloud, 8 cổng Gigabit RJ45, 1 cổng SFP, khuyến nghị 200 người dùng, thông lượng đến 1000 Mbps.",
+   "full_description": [
+    "Ruijie RG-EG209GS là router 9 cổng quản lý cloud, 8 cổng Gigabit RJ45, 1 cổng SFP, khuyến nghị 200 người dùng, thông lượng đến 1000 Mbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 1 cổng SFP.",
+      "Khuyến nghị tối đa 200 thiết bị truy cập đồng thời.",
+      "Thông lượng tối đa 1000 Mbps ở chế độ Turbo, 600 Mbps ở chế độ thường.",
+      "Quản lý từ xa qua Ruijie Cloud và ứng dụng Reyee.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm cổng ra Internet cho văn phòng, cửa hàng, khách sạn nhỏ và chi nhánh.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0123",
+   "model": "RG-EG105G-V3",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-router/eg-series/eg105gv3",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "management": "Cloud",
+    "concurrent_users": "100"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-01/4b6744e37af847ae96a67cb1d80a78d5.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-01/f8ebcfe6bb8f4858887acb645f1a9f5e.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-04-08/520e2284a2c74b028c861b66579c935a.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EG105G-V3 là router 5 cổng quản lý cloud, 5 cổng Gigabit, khuyến nghị 100 người dùng, thông lượng đến 1000 Mbps.",
+   "full_description": [
+    "Ruijie RG-EG105G-V3 là router 5 cổng quản lý cloud, 5 cổng Gigabit, khuyến nghị 100 người dùng, thông lượng đến 1000 Mbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit.",
+      "Khuyến nghị tối đa 100 thiết bị truy cập đồng thời.",
+      "Thông lượng tối đa 1000 Mbps ở chế độ Turbo, 600 Mbps ở chế độ thường.",
+      "Quản lý từ xa qua Ruijie Cloud và ứng dụng Reyee.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm cổng ra Internet cho văn phòng, cửa hàng, khách sạn nhỏ và chi nhánh.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0124",
+   "model": "RG-EG105G-P-V3",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-router/eg-series/eg105g-p-v3",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "management": "Cloud",
+    "concurrent_users": "100",
+    "poe_budget_w": "54",
+    "poe_standard": "802.3af, 802.3at"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-04-08/232132353c25439d86dd2a3bb9c8ac34.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-04-08/27b4167e7d88471f84c4f37cd0e8a606.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-04-08/b35afd458a0a4e3e8d59f4ea09f4e4be.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EG105G-P-V3 là router PoE 5 cổng quản lý cloud, 5 cổng Gigabit, khuyến nghị 100 người dùng, thông lượng đến 1000 Mbps.",
+   "full_description": [
+    "Ruijie RG-EG105G-P-V3 là router PoE 5 cổng quản lý cloud, 5 cổng Gigabit, khuyến nghị 100 người dùng, thông lượng đến 1000 Mbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit.",
+      "Cấp nguồn PoE, tổng công suất 54 W.",
+      "Khuyến nghị tối đa 100 thiết bị truy cập đồng thời.",
+      "Thông lượng tối đa 1000 Mbps ở chế độ Turbo, 600 Mbps ở chế độ thường.",
+      "Quản lý từ xa qua Ruijie Cloud và ứng dụng Reyee.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm cổng ra Internet cho văn phòng, cửa hàng, khách sạn nhỏ và chi nhánh.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0125",
+   "model": "RG-EG105GW-X",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/reyee-router/wireless-router/eg105gwx",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "management": "Cloud",
+    "concurrent_users": "160",
+    "wifi_standard": "Wi-Fi 6"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-4/202211418250187.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-4/202211418401326.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/11-4/202211418543988.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EG105GW-X là router Wi-Fi 6 loại 5 cổng quản lý cloud, 5 cổng Gigabit, khuyến nghị 160 người dùng, thông lượng đến 1200 Mbps.",
+   "full_description": [
+    "Ruijie RG-EG105GW-X là router Wi-Fi 6 loại 5 cổng quản lý cloud, 5 cổng Gigabit, khuyến nghị 160 người dùng, thông lượng đến 1200 Mbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 5 cổng Gigabit.",
+      "Khuyến nghị tối đa 160 thiết bị truy cập đồng thời.",
+      "Thông lượng tối đa 1200 Mbps.",
+      "Phát Wi-Fi 6 băng tần kép, tổng tốc độ 2974 Mbps.",
+      "Quản lý từ xa qua Ruijie Cloud và ứng dụng Reyee.",
+      "Nhiệt độ hoạt động 0°C đến 40°C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm cổng ra Internet cho văn phòng, cửa hàng, khách sạn nhỏ và chi nhánh.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0126",
+   "model": "RG-EW7200BE PRO",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/home-wifi/wifi-router/wifi7-router/rg-ew7200be-pro",
+   "specs": {
+    "wifi_standard": "Wi-Fi 7",
+    "concurrent_users": "80",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-12/1c5f1d834dd8407daff8cf4b1ed8181f.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-12/6e7d54d1eae54b3797438684d8d51c74.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-12/6b6867087dd54b03aba7282842d6926a.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EW7200BE PRO là router Wi-Fi 7 băng tần kép, tốc độ 5 GHz đến 5765 Mbps, 9 anten ngoài, hỗ trợ Reyee Mesh.",
+   "full_description": [
+    "Ruijie RG-EW7200BE PRO là router Wi-Fi 7 băng tần kép, tốc độ 5 GHz đến 5765 Mbps, 9 anten ngoài, hỗ trợ Reyee Mesh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ tối đa 1377 Mbps ở 2,4 GHz và 5765 Mbps ở 5 GHz.",
+      "9 anten ngoài đẳng hướng.",
+      "Khuyến nghị 16 thiết bị ở băng tần 2,4 GHz và 64 thiết bị ở 5 GHz.",
+      "Ghép mạng Reyee Mesh để mở rộng vùng phủ sóng.",
+      "Hỗ trợ IPv6.",
+      "Quản lý qua Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình nhiều tầng, căn hộ, văn phòng nhỏ và cửa hàng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0127",
+   "model": "RG-EW3200GX PRO",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/home-wifi/wifi-router/wifi6-router/rg-ew3200gx-pro",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "60",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-10-30/b2b529094b4d432fa998eba11a445b19.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-15/202261539583467.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EW3200GX PRO là router Wi-Fi 6 băng tần kép, tốc độ 5 GHz đến 2402 Mbps, 8 anten ngoài, hỗ trợ Reyee Mesh.",
+   "full_description": [
+    "Ruijie RG-EW3200GX PRO là router Wi-Fi 6 băng tần kép, tốc độ 5 GHz đến 2402 Mbps, 8 anten ngoài, hỗ trợ Reyee Mesh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ tối đa 800 Mbps ở 2,4 GHz và 2402 Mbps ở 5 GHz.",
+      "8 anten ngoài đẳng hướng.",
+      "Khuyến nghị 12 thiết bị ở băng tần 2,4 GHz và 48 thiết bị ở 5 GHz.",
+      "Ghép mạng Reyee Mesh để mở rộng vùng phủ sóng.",
+      "Hỗ trợ IPv6.",
+      "Quản lý qua Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình nhiều tầng, căn hộ, văn phòng nhỏ và cửa hàng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0128",
+   "model": "RG-EW3000GX",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/home-wifi/wifi-router/wifi6-router/rg-ew3000gx",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "80",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-26/c262d144e55649bfa6c0f146b6da1873.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-26/a6ae26b52de74b558890052213ba6267.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-06-26/7c2366bf88574549bee71f67425b331a.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EW3000GX là router Wi-Fi 6 băng tần kép, tốc độ 5 GHz đến 2402 Mbps, 5 anten ngoài, hỗ trợ Reyee Mesh.",
+   "full_description": [
+    "Ruijie RG-EW3000GX là router Wi-Fi 6 băng tần kép, tốc độ 5 GHz đến 2402 Mbps, 5 anten ngoài, hỗ trợ Reyee Mesh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ tối đa 573 Mbps ở 2,4 GHz và 2402 Mbps ở 5 GHz.",
+      "5 anten ngoài đẳng hướng.",
+      "Khuyến nghị 16 thiết bị ở băng tần 2,4 GHz và 64 thiết bị ở 5 GHz.",
+      "Ghép mạng Reyee Mesh để mở rộng vùng phủ sóng.",
+      "Hỗ trợ IPv6.",
+      "Quản lý qua Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình nhiều tầng, căn hộ, văn phòng nhỏ và cửa hàng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0129",
+   "model": "RG-EW1800GX PRO",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/home-wifi/wifi-router/wifi6-router/rg-ew1800gxpro",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "48",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-22/202262258621745.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-22/202262258793888.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-22/20226225896431.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EW1800GX PRO là router Wi-Fi 6 băng tần kép, tốc độ 5 GHz đến 1200 Mbps, 4 anten ngoài, hỗ trợ Reyee Mesh.",
+   "full_description": [
+    "Ruijie RG-EW1800GX PRO là router Wi-Fi 6 băng tần kép, tốc độ 5 GHz đến 1200 Mbps, 4 anten ngoài, hỗ trợ Reyee Mesh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ tối đa 573 Mbps ở 2,4 GHz và 1200 Mbps ở 5 GHz.",
+      "4 anten ngoài đẳng hướng.",
+      "Khuyến nghị 12 thiết bị ở băng tần 2,4 GHz và 36 thiết bị ở 5 GHz.",
+      "Ghép mạng Reyee Mesh để mở rộng vùng phủ sóng.",
+      "Hỗ trợ IPv6.",
+      "Quản lý qua Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình nhiều tầng, căn hộ, văn phòng nhỏ và cửa hàng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0130",
+   "model": "RG-EW1200G PRO-V2",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/home-wifi/wifi-router/wifi5-router/rg-ew1200gpro-v2",
+   "specs": {
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "32",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-08-04/20260729-142819RRR-20260804-190059-20260804-190105196.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-08-04/金色3RRR-20260804-190059-20260804-190105104.jpg?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2026-08-04/后透视RRR-20260804-190059-20260804-190109229.jpg?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EW1200G PRO-V2 là router Wi-Fi 5 băng tần kép, tốc độ 5 GHz đến 867 Mbps, 6 anten ngoài, hỗ trợ Reyee Mesh.",
+   "full_description": [
+    "Ruijie RG-EW1200G PRO-V2 là router Wi-Fi 5 băng tần kép, tốc độ 5 GHz đến 867 Mbps, 6 anten ngoài, hỗ trợ Reyee Mesh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ tối đa 300 Mbps ở 2,4 GHz và 867 Mbps ở 5 GHz.",
+      "6 anten ngoài đẳng hướng.",
+      "Khuyến nghị 8 thiết bị ở băng tần 2,4 GHz và 24 thiết bị ở 5 GHz.",
+      "Ghép mạng Reyee Mesh để mở rộng vùng phủ sóng.",
+      "Quản lý qua Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình nhiều tầng, căn hộ, văn phòng nhỏ và cửa hàng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0131",
+   "model": "RG-EW1200R",
+   "official_url": "https://reyee.ruijie.com/vi-vn/products/home-wifi/wifi-extender/wifi5-extender/rg-ew1200r",
+   "specs": {
+    "wifi_standard": "Wi-Fi 5",
+    "concurrent_users": "24",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-5/20227557191533.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-5/2022755734834.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/7-5/20227557520177.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-EW1200R là bộ mở rộng sóng Wi-Fi 5 băng tần kép, tốc độ 5 GHz đến 867 Mbps, 2 anten ngoài, hỗ trợ Reyee Mesh.",
+   "full_description": [
+    "Ruijie RG-EW1200R là bộ mở rộng sóng Wi-Fi 5 băng tần kép, tốc độ 5 GHz đến 867 Mbps, 2 anten ngoài, hỗ trợ Reyee Mesh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ tối đa 300 Mbps ở 2,4 GHz và 867 Mbps ở 5 GHz.",
+      "2 anten ngoài đẳng hướng.",
+      "Khuyến nghị 8 thiết bị ở băng tần 2,4 GHz và 16 thiết bị ở 5 GHz.",
+      "Ghép mạng Reyee Mesh để mở rộng vùng phủ sóng.",
+      "Quản lý qua Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gia đình nhiều tầng, căn hộ, văn phòng nhỏ và cửa hàng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  }
+ ]
+}

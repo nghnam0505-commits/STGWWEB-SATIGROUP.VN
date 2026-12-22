@@ -1,0 +1,782 @@
+{
+ "products": [
+  {
+   "code": "SATI-NET-0166",
+   "model": "R8R44A",
+   "official_url": "https://cnttshop.vn/r8r44a-switch-hpe-aruba-ion-1430-5g-sw",
+   "specs": {
+    "number_of_ports": "5",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "10"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/8d/0e/8d0e14cd-0f46-4903-957c-a2328e10a993.jpg",
+    "https://cdn.cs.1worldsync.com/c8/a2/c8a2ccb7-30ac-49bf-8df6-2da3fe6139ae.jpg",
+    "https://cdn.cs.1worldsync.com/09/47/09474095-7823-4047-a7c2-266c9c798e13.jpg"
+   ],
+   "short_description": "Aruba R8R44A là switch 5 cổng L2 không quản lý, 5 cổng Gigabit RJ45, băng thông 10 Gbps.",
+   "full_description": [
+    "Aruba R8R44A là switch 5 cổng L2 không quản lý, 5 cổng Gigabit RJ45, băng thông 10 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1430.",
+      "Cổng kết nối: 5 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 10 Gbps, tốc độ chuyển tiếp 7,44 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Vận hành không quạt, yên tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0167",
+   "model": "R8R48A",
+   "official_url": "https://cnttshop.vn/switch-r8r48a-hpe-aruba-ion-1430-16g-124w-sw",
+   "specs": {
+    "number_of_ports": "16",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "32",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "124"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/64/d3/64d36d9d-9452-4f75-924b-7a8bf103789f.jpg",
+    "https://cdn.cs.1worldsync.com/a2/26/a2267e7f-66b3-4eba-ac9e-16c6262ea699.jpg",
+    "https://cdn.cs.1worldsync.com/b6/f0/b6f02837-55d6-4700-9f46-62a12a9a71a4.jpg"
+   ],
+   "short_description": "Aruba R8R48A là switch PoE 16 cổng L2 không quản lý, 16 cổng Gigabit RJ45, tổng công suất PoE 124 W, băng thông 32 Gbps.",
+   "full_description": [
+    "Aruba R8R48A là switch PoE 16 cổng L2 không quản lý, 16 cổng Gigabit RJ45, tổng công suất PoE 124 W, băng thông 32 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1430.",
+      "Cổng kết nối: 16 cổng Gigabit RJ45.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 124 W.",
+      "Băng thông chuyển mạch 32 Gbps, tốc độ chuyển tiếp 23,80 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Vận hành không quạt, yên tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0168",
+   "model": "R8R49A",
+   "official_url": "https://cnttshop.vn/switch-r8r49a-hpe-auba-ion-1430-24g-sw",
+   "specs": {
+    "number_of_ports": "24",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "48"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/cd/ab/cdab167b-bcac-443f-813e-a8cbba491637.jpg",
+    "https://cdn.cs.1worldsync.com/b1/dd/b1dd25c3-66fb-46d1-965a-7aa3f0458e62.jpg",
+    "https://cdn.cs.1worldsync.com/c1/c9/c1c9abbf-3d49-41bd-872d-939d4544d274.jpg"
+   ],
+   "short_description": "Aruba R8R49A là switch 24 cổng L2 không quản lý, 24 cổng Gigabit RJ45, băng thông 48 Gbps.",
+   "full_description": [
+    "Aruba R8R49A là switch 24 cổng L2 không quản lý, 24 cổng Gigabit RJ45, băng thông 48 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1430.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 48 Gbps, tốc độ chuyển tiếp 35,71 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Vận hành không quạt, yên tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0169",
+   "model": "R8R50A",
+   "official_url": "https://cnttshop.vn/switch-r8r50a-hpe-aruba-ion-1430-26g-2sfp-sw",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "56",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/32/79/32791a30-18b6-42c2-a87d-d9fef39c58aa.jpg",
+    "https://cdn.cs.1worldsync.com/8b/64/8b64369f-ff5c-4c1f-8d62-813a5c8277f9.jpg",
+    "https://cdn.cs.1worldsync.com/76/44/7644ece2-785a-450a-8527-8bbd074e071b.jpg"
+   ],
+   "short_description": "Aruba R8R50A là switch 28 cổng L2 không quản lý, 26 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 56 Gbps.",
+   "full_description": [
+    "Aruba R8R50A là switch 28 cổng L2 không quản lý, 26 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1430.",
+      "Cổng kết nối: 26 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,68 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Vận hành không quạt, yên tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0170",
+   "model": "JL810A",
+   "official_url": "https://cnttshop.vn/jl810a-aruba-instant-on-1830-8g-switch",
+   "specs": {
+    "number_of_ports": "8",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Smart",
+    "switching_capacity_gbps": "16"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/22/da/22da2cbb-97d5-49e6-ae1f-14a5abbf3644.jpg",
+    "https://cdn.cs.1worldsync.com/b8/c2/b8c205cb-947b-43bc-9d3c-475c46ee008a.jpg",
+    "https://cdn.cs.1worldsync.com/92/81/9281585e-9280-4fe7-a9af-122ccb20851b.jpg"
+   ],
+   "short_description": "Aruba JL810A là switch 8 cổng L2 quản lý thông minh, 8 cổng Gigabit RJ45, băng thông 16 Gbps.",
+   "full_description": [
+    "Aruba JL810A là switch 8 cổng L2 quản lý thông minh, 8 cổng Gigabit RJ45, băng thông 16 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1830.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 16 Gbps, tốc độ chuyển tiếp 11,90 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web.",
+      "Không quạt, cổng 1 có thể nhận nguồn PoE để chạy switch."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0171",
+   "model": "JL811A",
+   "official_url": "https://cnttshop.vn/jl811a-aruba-instant-on-1830-8g-4p-class4-poe-65w-switch",
+   "specs": {
+    "number_of_ports": "8",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Smart",
+    "switching_capacity_gbps": "16",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "65"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/33/61/336125dc-5b34-4506-9718-aa98375c930e.jpg",
+    "https://cdn.cs.1worldsync.com/40/95/4095a075-9f28-458f-b314-5a471403e749.jpg",
+    "https://cdn.cs.1worldsync.com/8f/08/8f08b09e-d6de-467b-9455-fd413ff68073.jpg"
+   ],
+   "short_description": "Aruba JL811A là switch PoE 8 cổng L2 quản lý thông minh, 8 cổng Gigabit RJ45, tổng công suất PoE 65 W, băng thông 16 Gbps.",
+   "full_description": [
+    "Aruba JL811A là switch PoE 8 cổng L2 quản lý thông minh, 8 cổng Gigabit RJ45, tổng công suất PoE 65 W, băng thông 16 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1830.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45.",
+      "Cổng 1 đến 4 cấp nguồn PoE+ 802.3at, tổng công suất 65 W.",
+      "Băng thông chuyển mạch 16 Gbps, tốc độ chuyển tiếp 11,90 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web.",
+      "Vận hành không quạt."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0172",
+   "model": "JL812A",
+   "official_url": "https://cnttshop.vn/jl812a-aruba-instant-on-1830-24g-2sfp-switch",
+   "specs": {
+    "number_of_ports": "26",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Smart",
+    "switching_capacity_gbps": "52",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/ee/e3/eee399a9-03c4-4a97-b9bd-1d28df470634.jpg",
+    "https://cdn.cs.1worldsync.com/1a/11/1a11e14d-210f-4b8f-bb08-8b7f77cda801.jpg",
+    "https://cdn.cs.1worldsync.com/22/2c/222c55fa-7a06-4737-887f-dcac7076cd99.jpg"
+   ],
+   "short_description": "Aruba JL812A là switch 26 cổng L2 quản lý thông minh, 24 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 52 Gbps.",
+   "full_description": [
+    "Aruba JL812A là switch 26 cổng L2 quản lý thông minh, 24 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 52 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1830.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Băng thông chuyển mạch 52 Gbps, tốc độ chuyển tiếp 38,68 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web.",
+      "Vận hành không quạt."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0173",
+   "model": "JL813A",
+   "official_url": "https://cnttshop.vn/jl813a-aruba-instant-on-1830-24g-12p-class4-poe-2sfp-195w-switch",
+   "specs": {
+    "number_of_ports": "26",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Smart",
+    "switching_capacity_gbps": "52",
+    "uplink": "2 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "195"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/84/16/84161489-7169-40f4-aeff-636a776f107a.jpg",
+    "https://cdn.cs.1worldsync.com/7d/b1/7db17934-bc86-427f-9117-2022a6358283.jpg",
+    "https://cdn.cs.1worldsync.com/af/da/afdacd1f-22ab-48da-a567-88aacfa5b4ee.jpg"
+   ],
+   "short_description": "Aruba JL813A là switch PoE 26 cổng L2 quản lý thông minh, 24 cổng Gigabit RJ45, tổng công suất PoE 195 W, 2 cổng 1G SFP, băng thông 52 Gbps.",
+   "full_description": [
+    "Aruba JL813A là switch PoE 26 cổng L2 quản lý thông minh, 24 cổng Gigabit RJ45, tổng công suất PoE 195 W, 2 cổng 1G SFP, băng thông 52 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1830.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Cổng 1 đến 12 cấp nguồn PoE+ 802.3at, tổng công suất 195 W.",
+      "Băng thông chuyển mạch 52 Gbps, tốc độ chuyển tiếp 38,68 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0174",
+   "model": "JL814A",
+   "official_url": "https://cnttshop.vn/jl814a-aruba-instant-on-1830-48g-4sfp-switch",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Smart",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/b3/ef/b3ef5cae-cf06-4b74-ae01-2132b4aa93c8.jpg",
+    "https://cdn.cs.1worldsync.com/ec/69/ec696004-d3f5-4155-9a3b-a47301a62e75.jpg",
+    "https://cdn.cs.1worldsync.com/d0/6a/d06aa5b4-5057-43f3-b782-69349dd20918.jpg"
+   ],
+   "short_description": "Aruba JL814A là switch 52 cổng L2 quản lý thông minh, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 104 Gbps.",
+   "full_description": [
+    "Aruba JL814A là switch 52 cổng L2 quản lý thông minh, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1830.",
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,37 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0175",
+   "model": "JL680A",
+   "official_url": "https://cnttshop.vn/switch-aruba-jl680a",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "20",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/d1/c8/d1c8cbce-6ca9-4d57-a10e-c165e62dade8.jpg",
+    "https://cdn.cs.1worldsync.com/75/4c/754c180a-2bc6-4993-b133-226fef5db8c6.jpg"
+   ],
+   "short_description": "Aruba JL680A là switch 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 20 Gbps.",
+   "full_description": [
+    "Aruba JL680A là switch 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 20 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1930.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web.",
+      "Hỗ trợ đến 32 tuyến định tuyến tĩnh.",
+      "Vận hành không quạt."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0176",
+   "model": "JL681A",
+   "official_url": "https://cnttshop.vn/switch-aruba-jl681a",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "20",
+    "uplink": "2 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "124"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/d5/ac/d5ac8d09-860b-4243-82b5-78281d11467c.jpg",
+    "https://cdn.cs.1worldsync.com/aa/ab/aaabb681-c181-4610-9df4-185999bbc60f.jpg",
+    "https://cdn.cs.1worldsync.com/f4/e6/f4e6c1da-c747-4b21-892f-a7ccbde1862f.jpg"
+   ],
+   "short_description": "Aruba JL681A là switch PoE 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, tổng công suất PoE 124 W, 2 cổng 1G SFP, băng thông 20 Gbps.",
+   "full_description": [
+    "Aruba JL681A là switch PoE 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, tổng công suất PoE 124 W, 2 cổng 1G SFP, băng thông 20 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1930.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 124 W.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web.",
+      "Hỗ trợ đến 32 tuyến định tuyến tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0177",
+   "model": "JL807A",
+   "official_url": "https://cnttshop.vn/switch-aruba-jl807a",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "128",
+    "uplink": "2 x 10G SFP+, 2 x 10G RJ45",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "370"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/8f/3d/8f3d170d-4492-46e4-9548-ee43e784b396.jpg",
+    "https://cdn.cs.1worldsync.com/ca/24/ca24ab90-28d9-4ca4-a5e5-28061662e92b.jpg",
+    "https://cdn.cs.1worldsync.com/66/53/6653e576-5bd9-44b1-8f0a-1a6b7fcf9cd0.jpg"
+   ],
+   "short_description": "Aruba JL807A là switch PoE 28 cổng L2+ quản lý thông minh, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 2 cổng 10G SFP+, 2 cổng 10G RJ45.",
+   "full_description": [
+    "Aruba JL807A là switch PoE 28 cổng L2+ quản lý thông minh, 24 cổng Gigabit RJ45, tổng công suất PoE 370 W, 2 cổng 10G SFP+, 2 cổng 10G RJ45.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng HPE Aruba Instant On 1960.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 2 cổng 10G SFP+, 2 cổng 10G RJ45.",
+      "20 cổng PoE+ Class 4 và 4 cổng PoE Class 6, tổng công suất 370 W.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 95 Mpps.",
+      "Quản lý miễn phí qua ứng dụng Instant On hoặc giao diện web.",
+      "Hỗ trợ đến 32 tuyến định tuyến tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0178",
+   "model": "AP17 (R2X11A)",
+   "official_url": "https://cnttshop.vn/aruba-instant-on-ap17",
+   "specs": {
+    "wifi_standard": "Wi-Fi 5",
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 x Gigabit RJ45",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/21/31/2131c372-12a0-479e-b55f-d4a1f257797f.jpg"
+   ],
+   "short_description": "Aruba AP17 (R2X11A) là bộ phát Wi-Fi 5 ngoài trời, tốc độ tổng 1,167 Gbps, vỏ IP55, nguồn PoE 802.3af.",
+   "full_description": [
+    "Aruba AP17 (R2X11A) là bộ phát Wi-Fi 5 ngoài trời, tốc độ tổng 1,167 Gbps, vỏ IP55, nguồn PoE 802.3af.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 5, tổng tốc độ lý thuyết 1,167 Gbps.",
+      "Cổng mạng: 1 x Gigabit RJ45.",
+      "Hai băng tần 2x2 MIMO: 867 Mbps ở 5 GHz, 300 Mbps ở 2,4 GHz.",
+      "Cấp nguồn PoE 802.3af.",
+      "Vỏ IP55, nhiệt độ hoạt động -40°C đến 50°C.",
+      "Quản lý miễn phí qua ứng dụng Instant On và cổng thông tin cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, quán cà phê ngoài trời, bãi xe và khu nghỉ dưỡng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0179",
+   "model": "AP21 (S1T09A)",
+   "official_url": "https://cnttshop.vn/bo-phat-wifi-6-aruba-instant-on-ap21-rw-s1t09a-access-points",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "management": "Cloud",
+    "concurrent_users": "50"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/ee/55/ee55be82-8b18-4d0f-ac73-892f884a1c81.jpg",
+    "https://cdn.cs.1worldsync.com/78/ce/78cea417-22aa-4d36-b14f-64d728566798.jpg",
+    "https://cdn.cs.1worldsync.com/3b/67/3b670d8b-d678-4c36-b23b-b8b2b9625007.jpg"
+   ],
+   "short_description": "Aruba AP21 (S1T09A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,5 Gbps, khuyến nghị 50 thiết bị.",
+   "full_description": [
+    "Aruba AP21 (S1T09A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,5 Gbps, khuyến nghị 50 thiết bị.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1,5 Gbps.",
+      "Cổng mạng uplink RJ45.",
+      "Khuyến nghị tối đa 50 thiết bị hoạt động mỗi điểm phát.",
+      "Hai băng tần 2x2 MIMO, 5 GHz đến 1,2 Gbps.",
+      "Phạm vi phủ sóng tham khảo 140 m2.",
+      "Cấp nguồn PoE 802.3af.",
+      "Quản lý miễn phí qua ứng dụng Instant On và cổng thông tin cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cửa hàng, văn phòng nhỏ, phòng họp và quán cà phê.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0180",
+   "model": "AP22 (R4W02A)",
+   "official_url": "https://cnttshop.vn/aruba-instant-on-ap22",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 x Gigabit RJ45",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/97/35/97359e98-f328-4e91-a866-749814be5f86.jpg",
+    "https://cdn.cs.1worldsync.com/1a/03/1a037fc8-2b2d-4298-827a-63bee025e8be.jpg",
+    "https://cdn.cs.1worldsync.com/ec/f1/ecf11457-fb77-46ad-82b0-a220dd6fbc26.jpg"
+   ],
+   "short_description": "Aruba AP22 (R4W02A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,77 Gbps, 2x2 MU-MIMO, nguồn PoE 802.3af.",
+   "full_description": [
+    "Aruba AP22 (R4W02A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,77 Gbps, 2x2 MU-MIMO, nguồn PoE 802.3af.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1,77 Gbps.",
+      "Cổng mạng: 1 x Gigabit RJ45.",
+      "Hai băng tần 2x2 MIMO: 1,2 Gbps ở 5 GHz, 574 Mbps ở 2,4 GHz.",
+      "Cấp nguồn PoE 802.3af, công suất tối đa 10,1 W.",
+      "Nhiệt độ hoạt động 0°C đến 40°C.",
+      "Quản lý miễn phí qua ứng dụng Instant On và cổng thông tin cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cửa hàng, văn phòng nhỏ, phòng họp và quán cà phê.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0181",
+   "model": "AP25 (R9B28A)",
+   "official_url": "https://cnttshop.vn/aruba-instant-on-ap25-rw",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "management": "Cloud",
+    "concurrent_users": "100"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/7b/09/7b09cb08-4ebb-4ea7-b920-424a25b915a1.jpg",
+    "https://cdn.cs.1worldsync.com/7a/b6/7ab62784-9c35-49be-90c8-e9ab04d9e635.jpg",
+    "https://cdn.cs.1worldsync.com/dc/66/dc6663b4-5202-4e26-bb6d-02fd049da1d8.jpg"
+   ],
+   "short_description": "Aruba AP25 (R9B28A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 5,374 Gbps, khuyến nghị 100 thiết bị, 4x4 MIMO.",
+   "full_description": [
+    "Aruba AP25 (R9B28A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 5,374 Gbps, khuyến nghị 100 thiết bị, 4x4 MIMO.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tốc độ dữ liệu tối đa 5374 Mbps.",
+      "Khuyến nghị tối đa 100 thiết bị hoạt động mỗi điểm phát.",
+      "Anten 4x4 MIMO ở băng tần 5 GHz.",
+      "Cấp nguồn PoE+ 802.3at, công suất tối đa 20,1 W.",
+      "Kích thước 200 x 200 x 45 mm.",
+      "Quản lý miễn phí qua ứng dụng Instant On và cổng thông tin cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng đông người, khách sạn boutique và không gian làm việc chung.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0182",
+   "model": "AP27 (S1T37A)",
+   "official_url": "https://cnttshop.vn/wifi-aruba-ap27-rw-s1t37a",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "management": "Cloud",
+    "concurrent_users": "75"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/9a/29/9a292e8a-7b29-43ff-bbed-64ff0d426f21.jpg",
+    "https://cdn.cs.1worldsync.com/cb/1a/cb1a5ee5-8244-4135-a164-bb651314caa6.jpg",
+    "https://cdn.cs.1worldsync.com/eb/93/eb93f0fd-14fa-418e-ae9d-62406dfa484a.jpg"
+   ],
+   "short_description": "Aruba AP27 (S1T37A) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 1,774 Gbps, khuyến nghị 75 thiết bị, 2x2 MIMO.",
+   "full_description": [
+    "Aruba AP27 (S1T37A) là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 1,774 Gbps, khuyến nghị 75 thiết bị, 2x2 MIMO.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1,774 Gbps.",
+      "Khuyến nghị tối đa 75 thiết bị hoạt động mỗi điểm phát.",
+      "Hai băng tần 2x2 MIMO.",
+      "Cấp nguồn PoE+ 802.3at, công suất tối đa 14,6 W.",
+      "Kích thước 180 x 232 x 120 mm.",
+      "Quản lý miễn phí qua ứng dụng Instant On và cổng thông tin cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp sân vườn, bãi xe, khu bán hàng ngoài trời.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0183",
+   "model": "AP32 (S1T23A)",
+   "official_url": "https://cnttshop.vn/bo-phat-wifi-6e-hpe-aruba-instant-on-ap32-rw-s1t23a-access-points",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6E",
+    "number_of_ports": "1",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 2.5G RJ45",
+    "management": "Cloud",
+    "concurrent_users": "75"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/d2/f5/d2f5073d-a134-42dc-8928-863a5b5dee2b.jpg",
+    "https://cdn.cs.1worldsync.com/c7/ee/c7ee65c9-38ca-41dd-9d22-1d74f3d123d5.jpg",
+    "https://cdn.cs.1worldsync.com/de/db/dedbf43e-e2e8-40c8-8f15-fce38d037aa3.jpg"
+   ],
+   "short_description": "Aruba AP32 (S1T23A) là bộ phát Wi-Fi 6E trong nhà, khuyến nghị 75 thiết bị, ba băng tần 2x2, cổng 2.5G.",
+   "full_description": [
+    "Aruba AP32 (S1T23A) là bộ phát Wi-Fi 6E trong nhà, khuyến nghị 75 thiết bị, ba băng tần 2x2, cổng 2.5G.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng mạng: 1 x 2.5G RJ45.",
+      "Khuyến nghị tối đa 75 thiết bị hoạt động mỗi điểm phát.",
+      "Ba băng tần 2x2 MIMO: 2,4 Gbps ở 6 GHz, 1,2 Gbps ở 5 GHz, 574 Mbps ở 2,4 GHz.",
+      "Công suất tối đa 12,9 W khi dùng PoE.",
+      "Kích thước 160 x 160 x 39 mm.",
+      "Quản lý miễn phí qua ứng dụng Instant On và cổng thông tin cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cửa hàng, văn phòng nhỏ, phòng họp và quán cà phê.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0184",
+   "model": "AP-505 (R2H28A)",
+   "official_url": "https://cnttshop.vn/aruba-ap-505",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 x Gigabit RJ45",
+    "management": "Managed"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/83/3e/833e938d-7d06-4982-a3b8-309e125bb211.jpg",
+    "https://cdn.cs.1worldsync.com/c0/00/c0003f0b-a5b1-40c3-8898-fd58d3115279.jpg"
+   ],
+   "short_description": "Aruba AP-505 (R2H28A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,49 Gbps, tối đa 256 thiết bị mỗi băng tần.",
+   "full_description": [
+    "Aruba AP-505 (R2H28A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,49 Gbps, tối đa 256 thiết bị mỗi băng tần.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1,49 Gbps.",
+      "Cổng mạng: 1 x Gigabit RJ45.",
+      "Hai băng tần 2x2 MIMO: 1,2 Gbps ở 5 GHz, 574 Mbps ở 2,4 GHz.",
+      "Tối đa 256 thiết bị kết nối trên mỗi băng tần.",
+      "Tích hợp Bluetooth 5 và Zigbee cho thiết bị IoT.",
+      "Bảo mật WPA3, cấp nguồn PoE 802.3af/at."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng doanh nghiệp, trường học, bệnh viện và khách sạn cần mạng không dây ổn định.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0185",
+   "model": "AP-515 (Q9H62A)",
+   "official_url": "https://cnttshop.vn/aruba-ap-515",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "number_of_ports": "1",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 2.5G RJ45",
+    "management": "Managed"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/28/88/28887564-9e3b-4406-983c-8c21ec3f95c6.jpg",
+    "https://cdn.cs.1worldsync.com/90/a7/90a7bdb1-f507-41de-a7b3-14f855cd0b28.jpg"
+   ],
+   "short_description": "Aruba AP-515 (Q9H62A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 5,37 Gbps, 4x4 MIMO ở 5 GHz.",
+   "full_description": [
+    "Aruba AP-515 (Q9H62A) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 5,37 Gbps, 4x4 MIMO ở 5 GHz.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 5,37 Gbps.",
+      "Cổng mạng: 1 x 2.5G RJ45.",
+      "4x4 MIMO đến 4,8 Gbps ở 5 GHz, 2x2 MIMO đến 574 Mbps ở 2,4 GHz.",
+      "Tối đa 512 thiết bị kết nối trên mỗi băng tần."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng lớn, trường học, bệnh viện và khu vực mật độ người dùng cao.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  }
+ ]
+}

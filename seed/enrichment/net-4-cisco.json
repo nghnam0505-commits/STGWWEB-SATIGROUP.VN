@@ -1,0 +1,787 @@
+{
+ "products": [
+  {
+   "code": "SATI-NET-0146",
+   "model": "C1200-8T-E-2G",
+   "official_url": "https://cnttshop.vn/switch-cisco-catalyst-c1200-8t-e-2g-eu",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "20",
+    "uplink": "2 x combo Gigabit RJ45/SFP"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/A6FB532A-10FF-47BF-8654-61CC27DF15FE.jpg",
+    "https://service.pcconnection.com/images/inhouse/74A00A44-70D3-4743-8D12-DEDD312BED37.jpg"
+   ],
+   "short_description": "Cisco C1200-8T-E-2G là switch 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, 2 cổng combo Gigabit RJ45/SFP, băng thông 20 Gbps.",
+   "full_description": [
+    "Cisco C1200-8T-E-2G là switch 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, 2 cổng combo Gigabit RJ45/SFP, băng thông 20 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng combo Gigabit RJ45/SFP.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0147",
+   "model": "C1200-8P-E-2G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1200-8p-e-2g-eu-poe",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "20",
+    "uplink": "2 x combo Gigabit RJ45/SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "67"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/88A1B728-E270-43BD-83F1-0467BB27E487.jpg",
+    "https://service.pcconnection.com/images/inhouse/10096448-1BEB-4A6B-96D7-3BBD4A03CEAF.jpg"
+   ],
+   "short_description": "Cisco C1200-8P-E-2G là switch PoE 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, tổng công suất PoE 67 W, 2 cổng combo Gigabit RJ45/SFP.",
+   "full_description": [
+    "Cisco C1200-8P-E-2G là switch PoE 10 cổng L2+ quản lý thông minh, 8 cổng Gigabit RJ45, tổng công suất PoE 67 W, 2 cổng combo Gigabit RJ45/SFP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng combo Gigabit RJ45/SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 67 W.",
+      "Băng thông chuyển mạch 20 Gbps, tốc độ chuyển tiếp 14,88 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0148",
+   "model": "C1200-16T-2G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1200-16t-2g-eu",
+   "specs": {
+    "number_of_ports": "18",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "36",
+    "uplink": "2 x 1G SFP"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/6EEF6B2A-52EB-4C86-99BC-19F1E9C1E8FE.jpg",
+    "https://service.pcconnection.com/images/inhouse/FF2FE01E-AA3E-4971-9D5D-E6250C255A74.jpg",
+    "https://service.pcconnection.com/images/inhouse/7D0A03D8-3F6B-4B04-96F9-A9DEFB0A3E44.jpg"
+   ],
+   "short_description": "Cisco C1200-16T-2G là switch 18 cổng L2+ quản lý thông minh, 16 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 36 Gbps.",
+   "full_description": [
+    "Cisco C1200-16T-2G là switch 18 cổng L2+ quản lý thông minh, 16 cổng Gigabit RJ45, 2 cổng 1G SFP, băng thông 36 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 16 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Băng thông chuyển mạch 36 Gbps, tốc độ chuyển tiếp 26,78 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0149",
+   "model": "C1200-16P-2G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1200-16p-2g-eu-poe",
+   "specs": {
+    "number_of_ports": "18",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "36",
+    "uplink": "2 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "120"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/D5BC7F8A-1144-45AA-A1D5-949F3511093E.jpg"
+   ],
+   "short_description": "Cisco C1200-16P-2G là switch PoE 18 cổng L2+ quản lý thông minh, 16 cổng Gigabit RJ45, tổng công suất PoE 120 W, 2 cổng 1G SFP, băng thông 36 Gbps.",
+   "full_description": [
+    "Cisco C1200-16P-2G là switch PoE 18 cổng L2+ quản lý thông minh, 16 cổng Gigabit RJ45, tổng công suất PoE 120 W, 2 cổng 1G SFP, băng thông 36 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 16 cổng Gigabit RJ45, 2 cổng 1G SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 120 W.",
+      "Băng thông chuyển mạch 36 Gbps, tốc độ chuyển tiếp 26,78 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0150",
+   "model": "C1200-24T-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-catalyst-c1200-24t-4g-eu",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "56",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/7BA97703-0293-4DD2-A51B-31CB665710B9.jpg",
+    "https://service.pcconnection.com/images/inhouse/7CDA23F9-1511-47C3-BB38-E9C68676139C.jpg"
+   ],
+   "short_description": "Cisco C1200-24T-4G là switch 28 cổng L2+ quản lý thông minh, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 56 Gbps.",
+   "full_description": [
+    "Cisco C1200-24T-4G là switch 28 cổng L2+ quản lý thông minh, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0151",
+   "model": "C1200-24P-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1200-24p-4g-eu-poe",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "56",
+    "uplink": "4 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "195"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/77416F40-4855-4D34-A530-166CC0211334.jpg",
+    "https://service.pcconnection.com/images/inhouse/DEBC6020-72BE-4B26-9EA0-8542C74DEB64.jpg"
+   ],
+   "short_description": "Cisco C1200-24P-4G là switch PoE 28 cổng L2+ quản lý thông minh, 24 cổng Gigabit RJ45, tổng công suất PoE 195 W, 4 cổng 1G SFP, băng thông 56 Gbps.",
+   "full_description": [
+    "Cisco C1200-24P-4G là switch PoE 28 cổng L2+ quản lý thông minh, 24 cổng Gigabit RJ45, tổng công suất PoE 195 W, 4 cổng 1G SFP, băng thông 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 195 W.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0152",
+   "model": "C1200-48T-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-catalyst-c1200-48t-4g-eu",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/DBE810D1-4AFA-4C7A-B6EA-10E5D1CD7AE4.jpg",
+    "https://service.pcconnection.com/images/inhouse/AC9753EF-6181-40F8-BF54-7E63245C37DD.jpg",
+    "https://service.pcconnection.com/images/inhouse/906A45E5-3DBC-4410-BF58-801FD1C60517.jpg"
+   ],
+   "short_description": "Cisco C1200-48T-4G là switch 52 cổng L2+ quản lý thông minh, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 104 Gbps.",
+   "full_description": [
+    "Cisco C1200-48T-4G là switch 52 cổng L2+ quản lý thông minh, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,38 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0153",
+   "model": "C1200-48P-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1200-48p-4g-eu-poe",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L2+",
+    "management": "Smart",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "375"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/EA43D28E-1C55-4AD0-A4C7-883D8E6A3632.jpg",
+    "https://service.pcconnection.com/images/inhouse/C6225FC5-0F0E-4BC7-9646-D01AD69669DB.jpg"
+   ],
+   "short_description": "Cisco C1200-48P-4G là switch PoE 52 cổng L2+ quản lý thông minh, 48 cổng Gigabit RJ45, tổng công suất PoE 375 W, 4 cổng 1G SFP, băng thông 104 Gbps.",
+   "full_description": [
+    "Cisco C1200-48P-4G là switch PoE 52 cổng L2+ quản lý thông minh, 48 cổng Gigabit RJ45, tổng công suất PoE 375 W, 4 cổng 1G SFP, băng thông 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1200.",
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 375 W.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,38 Mpps.",
+      "Định tuyến tĩnh IPv4 đến 32 tuyến, hỗ trợ đến 255 VLAN.",
+      "Quản lý qua giao diện web hoặc ứng dụng di động."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0154",
+   "model": "C1300-24T-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-catalyst-c1300-24t-4g-eu",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "56",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/53BCD3B0-709F-4FDA-A933-012DD0621D2E.jpg",
+    "https://service.pcconnection.com/images/inhouse/2D5B4A3A-BAF7-4A05-917B-25549F4CA89D.jpg"
+   ],
+   "short_description": "Cisco C1300-24T-4G là switch 28 cổng L3 quản lý, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 56 Gbps.",
+   "full_description": [
+    "Cisco C1300-24T-4G là switch 28 cổng L3 quản lý, 24 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1300.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Hỗ trợ đến 4093 VLAN, định tuyến lớp 3 giữa các VLAN.",
+      "CPU ARM lõi kép 1,4 GHz, RAM 1 GB, bộ nhớ flash 512 MB.",
+      "Cổng console RJ45 và USB Type-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0155",
+   "model": "C1300-24P-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1300-24p-4g-eu-poe-195w",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "56",
+    "uplink": "4 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "195"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/761A3698-D2B7-4A1F-B1E8-3215FB01FF64.jpg",
+    "https://service.pcconnection.com/images/inhouse/EAAE4A42-EEDE-4A44-A9CF-57B842D3A8AB.jpg"
+   ],
+   "short_description": "Cisco C1300-24P-4G là switch PoE 28 cổng L3 quản lý, 24 cổng Gigabit RJ45, tổng công suất PoE 195 W, 4 cổng 1G SFP, băng thông 56 Gbps.",
+   "full_description": [
+    "Cisco C1300-24P-4G là switch PoE 28 cổng L3 quản lý, 24 cổng Gigabit RJ45, tổng công suất PoE 195 W, 4 cổng 1G SFP, băng thông 56 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1300.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 195 W.",
+      "Băng thông chuyển mạch 56 Gbps, tốc độ chuyển tiếp 41,66 Mpps.",
+      "Hỗ trợ đến 4093 VLAN, định tuyến lớp 3 giữa các VLAN.",
+      "CPU ARM lõi kép 1,4 GHz, RAM 1 GB, bộ nhớ flash 512 MB.",
+      "Cổng console RJ45 và USB Type-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0156",
+   "model": "C1300-24T-4X",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1300-24t-4x-eu-4-sfp",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "128",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/DED928A0-A931-4D01-9B60-7D7B0A0225FB.jpg",
+    "https://service.pcconnection.com/images/inhouse/034A46D1-60E1-4D69-97FF-4D08B02AFA27.jpg"
+   ],
+   "short_description": "Cisco C1300-24T-4X là switch 28 cổng L3 quản lý, 24 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông 128 Gbps.",
+   "full_description": [
+    "Cisco C1300-24T-4X là switch 28 cổng L3 quản lý, 24 cổng Gigabit RJ45, 4 cổng 10G SFP+, băng thông 128 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1300.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "Băng thông chuyển mạch 128 Gbps, tốc độ chuyển tiếp 95,23 Mpps.",
+      "Hỗ trợ đến 4093 VLAN, định tuyến lớp 3 giữa các VLAN.",
+      "CPU ARM lõi kép 1,4 GHz, RAM 1 GB, bộ nhớ flash 512 MB.",
+      "Cổng console RJ45 và USB Type-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0157",
+   "model": "C1300-48T-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-catalyst-c1300-48t-4g-eu",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 1G SFP"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/E370A138-D2F7-4A35-BB6C-FFFB8F27FED6.jpg",
+    "https://service.pcconnection.com/images/inhouse/3DFA6196-7D1F-40FC-8B0C-8BEA99F140E6.jpg"
+   ],
+   "short_description": "Cisco C1300-48T-4G là switch 52 cổng L3 quản lý, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 104 Gbps.",
+   "full_description": [
+    "Cisco C1300-48T-4G là switch 52 cổng L3 quản lý, 48 cổng Gigabit RJ45, 4 cổng 1G SFP, băng thông 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1300.",
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,38 Mpps.",
+      "Hỗ trợ đến 4093 VLAN, định tuyến lớp 3 giữa các VLAN.",
+      "CPU ARM lõi kép 1,4 GHz, RAM 1 GB, bộ nhớ flash 512 MB.",
+      "Cổng console RJ45 và USB Type-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0158",
+   "model": "C1300-48P-4G",
+   "official_url": "https://cnttshop.vn/switch-cisco-c1300-48p-4g-eu-poe-370w",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 1G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "375"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/3FAD0A72-4EA9-4E0E-87DA-5DCF5E0BDAB5.jpg",
+    "https://service.pcconnection.com/images/inhouse/48C3F074-03D1-4765-8F75-F6C0D7D6250F.jpg"
+   ],
+   "short_description": "Cisco C1300-48P-4G là switch PoE 52 cổng L3 quản lý, 48 cổng Gigabit RJ45, tổng công suất PoE 375 W, 4 cổng 1G SFP, băng thông 104 Gbps.",
+   "full_description": [
+    "Cisco C1300-48P-4G là switch PoE 52 cổng L3 quản lý, 48 cổng Gigabit RJ45, tổng công suất PoE 375 W, 4 cổng 1G SFP, băng thông 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1300.",
+      "Cổng kết nối: 48 cổng Gigabit RJ45, 4 cổng 1G SFP.",
+      "Cấp nguồn PoE+ cho thiết bị đầu cuối, tổng công suất 375 W.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 77,38 Mpps.",
+      "Hỗ trợ đến 4093 VLAN, định tuyến lớp 3 giữa các VLAN.",
+      "CPU ARM lõi kép 1,4 GHz, RAM 1 GB, bộ nhớ flash 512 MB.",
+      "Cổng console RJ45 và USB Type-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp cấp nguồn và kết nối camera IP, bộ phát Wi-Fi, điện thoại IP trong văn phòng, cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0159",
+   "model": "C1300-12XS",
+   "official_url": "https://cnttshop.vn/switch-cisco-catalyst-c1300-12xs-eu",
+   "specs": {
+    "number_of_ports": "12",
+    "port_speed": "10G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "240",
+    "uplink": "2 x combo 10G RJ45/SFP+"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/7362E2C0-DEA7-4701-BD6E-8475C4B985A0.jpg",
+    "https://service.pcconnection.com/images/inhouse/3A260E4F-94ED-404A-A7F1-EBF642FC6962.jpg"
+   ],
+   "short_description": "Cisco C1300-12XS là switch 12 cổng L3 quản lý, 10 cổng 10G SFP+, 2 cổng combo 10G RJ45/SFP+, băng thông 240 Gbps.",
+   "full_description": [
+    "Cisco C1300-12XS là switch 12 cổng L3 quản lý, 10 cổng 10G SFP+, 2 cổng combo 10G RJ45/SFP+, băng thông 240 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Catalyst 1300.",
+      "Cổng kết nối: 10 cổng 10G SFP+, 2 cổng combo 10G RJ45/SFP+.",
+      "Băng thông chuyển mạch 240 Gbps, tốc độ chuyển tiếp 178,56 Mpps.",
+      "Hỗ trợ đến 4093 VLAN, định tuyến lớp 3 giữa các VLAN.",
+      "CPU ARM lõi kép 1,4 GHz, RAM 1 GB, bộ nhớ flash 512 MB.",
+      "Cổng console RJ45 và USB Type-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gom tuyến 10G từ các switch tầng, kết nối máy chủ và thiết bị lưu trữ.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0160",
+   "model": "CBS110-16T",
+   "official_url": "https://cnttshop.vn/cisco-cbs110-16t-eu",
+   "specs": {
+    "number_of_ports": "16",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "32"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/0E8720D2-E810-4B5E-A8DC-92CA23035FC7.jpg",
+    "https://service.pcconnection.com/images/inhouse/46E6EC3A-D9A4-476C-9D92-143FF492CF92.jpg"
+   ],
+   "short_description": "Cisco CBS110-16T là switch 16 cổng L2 không quản lý, 16 cổng Gigabit RJ45, băng thông 32 Gbps.",
+   "full_description": [
+    "Cisco CBS110-16T là switch 16 cổng L2 không quản lý, 16 cổng Gigabit RJ45, băng thông 32 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Business 110.",
+      "Cổng kết nối: 16 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 32 Gbps, tốc độ chuyển tiếp 23,8 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "Vận hành không quạt, yên tĩnh.",
+      "Phát hiện vòng lặp mạng, tránh bão broadcast."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0161",
+   "model": "CBS110-24T",
+   "official_url": "https://cnttshop.vn/switch-cisco-cbs110-24t-eu",
+   "specs": {
+    "number_of_ports": "24",
+    "port_speed": "1G",
+    "layer": "L2",
+    "management": "Unmanaged",
+    "switching_capacity_gbps": "48"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/253F75EC-9D75-482C-9CC7-00E7C3B211C5.jpg",
+    "https://service.pcconnection.com/images/inhouse/1E88E3D3-1530-4A43-B71C-6663235980BB.jpg",
+    "https://service.pcconnection.com/images/inhouse/D9B43324-FF10-4209-90BC-1A9218DDA378.jpg"
+   ],
+   "short_description": "Cisco CBS110-24T là switch 24 cổng L2 không quản lý, 24 cổng Gigabit RJ45, băng thông 48 Gbps.",
+   "full_description": [
+    "Cisco CBS110-24T là switch 24 cổng L2 không quản lý, 24 cổng Gigabit RJ45, băng thông 48 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thuộc dòng Cisco Business 110.",
+      "Cổng kết nối: 24 cổng Gigabit RJ45.",
+      "Băng thông chuyển mạch 48 Gbps, tốc độ chuyển tiếp 35,7 Mpps.",
+      "Không cần cấu hình, cắm là dùng.",
+      "2 cổng SFP Gigabit dùng chung với 2 cổng RJ45.",
+      "Không quạt, yên tĩnh."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp kết nối máy tính, máy in, máy chủ trong văn phòng, trường học và cửa hàng.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0162",
+   "model": "C9105AXI-S",
+   "official_url": "https://cnttshop.vn/cisco-c9105axi-s",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 x Gigabit RJ45",
+    "management": "Managed"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/53251200-3814-4699-8466-6653CF70979D.jpg"
+   ],
+   "short_description": "Cisco C9105AXI-S là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,488 Gbps, 2x2 MU-MIMO, bảo mật WPA3.",
+   "full_description": [
+    "Cisco C9105AXI-S là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,488 Gbps, 2x2 MU-MIMO, bảo mật WPA3.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1,488 Gbps.",
+      "Cổng mạng: 1 x Gigabit RJ45.",
+      "Hai băng tần, 2x2 MU-MIMO, hỗ trợ OFDMA.",
+      "Bảo mật WPA3.",
+      "Cấp nguồn PoE 802.3af hoặc PoE+ 802.3at.",
+      "Kích thước 150 x 150 x 30 mm.",
+      "Quản lý bằng bộ điều khiển không dây Cisco Catalyst 9800."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng doanh nghiệp, trường học, bệnh viện và khách sạn cần mạng không dây ổn định.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0163",
+   "model": "C9120AXI-S",
+   "official_url": "https://cnttshop.vn/cisco-c9120axi-s",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "number_of_ports": "1",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 2.5G RJ45",
+    "management": "Managed"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/b4/60/b4600240-9e51-4430-89aa-4210c771c455.jpg",
+    "https://cdn.cs.1worldsync.com/5a/c9/5ac9bc2a-92b2-4f2c-a785-9b057c9ed5b2.jpg"
+   ],
+   "short_description": "Cisco C9120AXI-S là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 5,38 Gbps, 4x4 MU-MIMO, cổng 2.5G.",
+   "full_description": [
+    "Cisco C9120AXI-S là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 5,38 Gbps, 4x4 MU-MIMO, cổng 2.5G.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 5,38 Gbps.",
+      "Cổng mạng: 1 x 2.5G RJ45.",
+      "Hai băng tần, 4x4 MU-MIMO, hỗ trợ OFDMA.",
+      "Cấp nguồn PoE+ 802.3at.",
+      "Quản lý bằng bộ điều khiển không dây Cisco Catalyst 9800."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng lớn, giảng đường, bệnh viện và khu vực mật độ người dùng cao.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0164",
+   "model": "CW9162I-ROW",
+   "official_url": "https://cnttshop.vn/cw9162i-row",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6E",
+    "number_of_ports": "1",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 2.5G RJ45",
+    "management": "Managed"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/3F872921-39A4-4C88-97D2-32B7770A3241.jpg"
+   ],
+   "short_description": "Cisco CW9162I-ROW là bộ phát Wi-Fi 6E trong nhà, tốc độ tổng 3,9 Gbps, ba băng tần 2x2, cổng 2.5G.",
+   "full_description": [
+    "Cisco CW9162I-ROW là bộ phát Wi-Fi 6E trong nhà, tốc độ tổng 3,9 Gbps, ba băng tần 2x2, cổng 2.5G.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6E, tổng tốc độ lý thuyết 3,9 Gbps.",
+      "Cổng mạng: 1 x 2.5G RJ45.",
+      "Ba băng tần 2,4 GHz, 5 GHz và 6 GHz, mỗi băng tần 2x2 MU-MIMO.",
+      "Bảo mật WPA3.",
+      "Cấp nguồn PoE+ hoặc nguồn DC 12 V.",
+      "Quản lý bằng bộ điều khiển không dây Cisco Catalyst 9800."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng doanh nghiệp, trường học, bệnh viện và khách sạn cần mạng không dây ổn định.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0165",
+   "model": "CW9164I-ROW",
+   "official_url": "https://cnttshop.vn/cw9164i-row",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6E",
+    "number_of_ports": "1",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 2.5G RJ45",
+    "management": "Managed"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/9120BA84-06A7-42CE-B35F-D51610895A08.jpg"
+   ],
+   "short_description": "Cisco CW9164I-ROW là bộ phát Wi-Fi 6E trong nhà, tốc độ tổng 7,49 Gbps, 4x4 ở 5 GHz và 6 GHz, cổng 2.5G.",
+   "full_description": [
+    "Cisco CW9164I-ROW là bộ phát Wi-Fi 6E trong nhà, tốc độ tổng 7,49 Gbps, 4x4 ở 5 GHz và 6 GHz, cổng 2.5G.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6E, tổng tốc độ lý thuyết 7,49 Gbps.",
+      "Cổng mạng: 1 x 2.5G RJ45.",
+      "Ba băng tần: 5 GHz và 6 GHz 4x4, 2,4 GHz 2x2 MU-MIMO.",
+      "Bảo mật WPA3.",
+      "Cấp nguồn PoE+ 802.3at trở lên.",
+      "Quản lý bằng bộ điều khiển không dây Cisco Catalyst 9800."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng lớn, hội trường và khu vực mật độ người dùng cao.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  }
+ ]
+}
