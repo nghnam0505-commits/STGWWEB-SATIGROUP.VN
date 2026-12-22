@@ -1,5 +1,6 @@
 /**
- * Seed catalog: định nghĩa thông số, 12 danh mục, thương hiệu và 300 sản phẩm từ seed/catalog-300-khoi-tao.csv.
+ * Seed catalog: định nghĩa thông số, danh mục, thương hiệu và sản phẩm từ mọi file seed/catalog-*.csv
+ * (300 mã khởi tạo + mỗi đợt mở rộng một file). Cột product_name (không bắt buộc) là tên hiển thị; bỏ trống thì dùng "hãng + model".
  * Tất cả sản phẩm ở trạng thái pending_verification / draft / liên hệ báo giá. Không tạo giá, P/N, thông số.
  * Chạy: pnpm seed:catalog  (idempotent)
  */
@@ -52,8 +53,8 @@ for (const [i, cat] of CATEGORIES.entries()) {
 }
 payload.logger.info(`Danh mục: ${categoryIds.size}`)
 
-const csvPath = path.resolve(process.cwd(), 'seed/catalog-300-khoi-tao.csv')
-const rows = parseCsv(fs.readFileSync(csvPath, 'utf8'))
+const seedDir = path.resolve(process.cwd(), 'seed')
+const rows = fs.readdirSync(seedDir).filter((f) => /^catalog-.*\.csv$/.test(f)).sort().flatMap((f) => parseCsv(fs.readFileSync(path.join(seedDir, f), 'utf8')))
 
 const brandIds = new Map<string, string>()
 for (const name of [...new Set(rows.map((r) => r.brand))].sort()) {
@@ -87,7 +88,7 @@ for (const r of rows) {
       productCode: r.product_code,
       brand,
       manufacturerModel: r.manufacturer_model,
-      name: `${r.brand} ${r.manufacturer_model}`,
+      name: r.product_name || `${r.brand} ${r.manufacturer_model}`,
       slug: slugify(`${r.brand} ${r.manufacturer_model}`),
       primaryCategory: categoryIds.get(r.category_slug)!,
       modelKind: r.model_kind_goi_y === 'family_or_series' ? 'family_or_series' : 'model',

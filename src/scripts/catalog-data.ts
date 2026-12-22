@@ -100,6 +100,29 @@ export const SPEC_DEFINITIONS: SpecSeed[] = [
   { key: 'display', label: 'Màn hình', dataType: 'text', group: 'Hiển thị' },
   { key: 'print_technology', label: 'Công nghệ in', dataType: 'enum', options: ['Laser', 'Phun mực (ink tank)', 'In nhiệt'], group: 'In', filterable: true, showInCard: true },
   { key: 'print_speed_ppm', label: 'Tốc độ in', dataType: 'number', unit: 'trang/phút', group: 'In' },
+  // Ổ cứng / RAM
+  { key: 'storage_type', label: 'Loại thiết bị', dataType: 'enum', options: ['HDD', 'SSD', 'RAM'], group: 'Tổng quan', filterable: true, showInCard: true },
+  { key: 'drive_series', label: 'Dòng sản phẩm', dataType: 'text', group: 'Tổng quan' },
+  { key: 'drive_capacity_tb', label: 'Dung lượng ổ', dataType: 'number', unit: 'TB', group: 'Dung lượng', filterable: true, showInCard: true },
+  { key: 'ram_capacity_gb', label: 'Dung lượng RAM', dataType: 'number', unit: 'GB', group: 'Dung lượng', filterable: true, showInCard: true },
+  { key: 'storage_usage', label: 'Dùng cho', dataType: 'multi_enum', options: ['Server', 'Đầu ghi hình', 'NAS'], group: 'Tổng quan', filterable: true },
+  { key: 'drive_interface', label: 'Chuẩn kết nối ổ', dataType: 'enum', options: ['SATA 6Gb/s', 'SAS 12Gb/s', 'NVMe PCIe 3.0', 'NVMe PCIe 4.0'], group: 'Kết nối', filterable: true },
+  { key: 'drive_form', label: 'Kích thước ổ', dataType: 'enum', options: ['3.5 inch', '2.5 inch', 'M.2 2280'], group: 'Kết nối', filterable: true },
+  { key: 'rotation_rpm', label: 'Tốc độ quay', dataType: 'number', unit: 'vòng/phút', group: 'Hiệu năng' },
+  { key: 'cache_mb', label: 'Bộ nhớ đệm', dataType: 'number', unit: 'MB', group: 'Hiệu năng' },
+  { key: 'read_speed_mbps', label: 'Tốc độ đọc tối đa', dataType: 'number', unit: 'MB/s', group: 'Hiệu năng' },
+  { key: 'write_speed_mbps', label: 'Tốc độ ghi tối đa', dataType: 'number', unit: 'MB/s', group: 'Hiệu năng' },
+  { key: 'workload_tb_year', label: 'Tải làm việc', dataType: 'number', unit: 'TB/năm', group: 'Độ bền' },
+  { key: 'mtbf_hours', label: 'MTBF', dataType: 'number', unit: 'giờ', group: 'Độ bền' },
+  { key: 'endurance_tbw', label: 'Độ bền ghi (TBW)', dataType: 'number', unit: 'TB', group: 'Độ bền' },
+  { key: 'recording_technology', label: 'Công nghệ ghi', dataType: 'enum', options: ['CMR', 'SMR'], group: 'Hiệu năng', filterable: true },
+  { key: 'camera_support', label: 'Số camera hỗ trợ', dataType: 'number', group: 'Tính năng' },
+  { key: 'nand_type', label: 'Loại NAND', dataType: 'text', group: 'Tính năng' },
+  { key: 'memory_type', label: 'Loại RAM', dataType: 'enum', options: ['DDR4 ECC RDIMM', 'DDR5 ECC RDIMM', 'DDR4 ECC UDIMM', 'DDR5 ECC UDIMM', 'DDR4 ECC SODIMM', 'DDR4 non-ECC SODIMM'], group: 'Bộ nhớ', filterable: true },
+  { key: 'memory_speed_mts', label: 'Tốc độ RAM', dataType: 'number', unit: 'MT/s', group: 'Bộ nhớ', filterable: true },
+  { key: 'memory_rank', label: 'Cấu hình rank', dataType: 'text', group: 'Bộ nhớ' },
+  { key: 'compatible_models', label: 'Model tương thích', dataType: 'text', group: 'Tương thích' },
+  { key: 'manufacturer_warranty', label: 'Bảo hành theo hãng', dataType: 'text', group: 'Bảo hành' },
 ]
 
 export type CategorySeed = { code: string; slug: string; name: string; description: string; specs: string[] }
@@ -114,6 +137,11 @@ export const CATEGORIES: CategorySeed[] = [
     code: 'SRV', slug: 'server-storage', name: 'Server & Storage',
     description: 'Máy chủ rack, tower và thiết bị lưu trữ NAS cho doanh nghiệp.',
     specs: ['cpu', 'cpu_sockets', 'memory', 'max_memory_gb', 'storage_bays', 'drive_bays', 'raid_controller', 'network_interface', 'power_supply', 'form_factor'],
+  },
+  {
+    code: 'STO', slug: 'thiet-bi-luu-tru-hdd-ssd-ram', name: 'Thiết bị lưu trữ: HDD, SSD & RAM',
+    description: 'Ổ cứng HDD, SSD và RAM cho máy chủ, đầu ghi hình camera và NAS Synology, dung lượng ổ từ 1TB đến 16TB.',
+    specs: ['storage_type', 'drive_capacity_tb', 'ram_capacity_gb', 'storage_usage', 'drive_series', 'drive_interface', 'drive_form', 'rotation_rpm', 'cache_mb', 'read_speed_mbps', 'write_speed_mbps', 'workload_tb_year', 'mtbf_hours', 'endurance_tbw', 'recording_technology', 'camera_support', 'nand_type', 'memory_type', 'memory_speed_mts', 'memory_rank', 'voltage', 'compatible_models', 'manufacturer_warranty'],
   },
   {
     code: 'DCR', slug: 'data-center-rack-pdu', name: 'Data Center, Rack & PDU',
