@@ -35,16 +35,19 @@ describe('Dữ liệu seed/catalog-*.csv', () => {
   })
 })
 
-describe('Thiết bị lưu trữ (sto-*.json)', () => {
+describe.each([
+  { batch: 'Thiết bị lưu trữ', csv: 'catalog-luu-tru.csv', files: ['sto-hdd', 'sto-ssd', 'sto-ram'], categoryCode: 'STO' },
+  { batch: 'Camera giám sát', csv: 'catalog-camera-200.csv', files: ['cam-3-hikvision', 'cam-3-dahua', 'cam-3-hanwha'], categoryCode: 'CAM' },
+])('Nội dung đợt $batch', ({ csv, files, categoryCode }) => {
   type Item = { code: string; official_url: string; specs: Record<string, string>; images: string[]; short_description: string; full_description: unknown[] }
-  const items = ['sto-hdd', 'sto-ssd', 'sto-ram'].flatMap(
+  const items = files.flatMap(
     (f) => (JSON.parse(fs.readFileSync(path.join(seedDir, 'enrichment', `${f}.json`), 'utf8')) as { products: Item[] }).products,
   )
-  const category = CATEGORIES.find((c) => c.code === 'STO')!
+  const category = CATEGORIES.find((c) => c.code === categoryCode)!
   const defs = new Map(SPEC_DEFINITIONS.map((s) => [s.key, { ...s, options: (s.options ?? []).map((value) => ({ value })) }]))
 
   it('mỗi mã trong CSV có đúng một bản ghi nội dung', () => {
-    const codes = rows.filter((r) => r.category_slug === category.slug).map((r) => r.product_code)
+    const codes = parseCsv(fs.readFileSync(path.join(seedDir, csv), 'utf8')).map((r) => r.product_code)
     expect(items.map((i) => i.code).sort()).toEqual(codes.sort())
   })
 

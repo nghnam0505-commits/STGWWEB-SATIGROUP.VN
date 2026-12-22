@@ -16,7 +16,7 @@ Chi tiết: [`docs/development.md`](docs/development.md) · Triển khai VPS: [`
 
 - Phase 1 – Audit & Architecture: [`docs/phase-1/00-TONG-QUAN-PHASE-1.md`](docs/phase-1/00-TONG-QUAN-PHASE-1.md)
 - Lỗi đã biết: [`docs/known-issues.md`](docs/known-issues.md)
-- Dữ liệu seed 300 model: [`seed/catalog-300-khoi-tao.csv`](seed/catalog-300-khoi-tao.csv)
+- Dữ liệu seed 300 model: [`seed/catalog-300-khoi-tao.csv`](seed/catalog-300-khoi-tao.csv); các đợt mở rộng: mỗi đợt một file `seed/catalog-*.csv` (ví dụ [`catalog-camera-200.csv`](seed/catalog-camera-200.csv)), thông số/ảnh/nội dung ở `seed/enrichment/*.json`
 
 ## Trạng thái
 
