@@ -1,0 +1,1341 @@
+{
+ "products": [
+  {
+   "code": "SATI-STO-0120",
+   "model": "Kingston KSM32RS8/16HD",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr4-3200mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "16",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "1Rx8"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR4_ECC_Registered_DIMM_1R_X8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM32RS8/16HD 16GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 1Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM32RS8/16HD 16GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 1Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 1Rx8"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0121",
+   "model": "Kingston KSM32RD8/32HD",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr4-3200mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "32",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "2Rx8"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR4_ECC_Registered_DIMM_1R_X8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM32RD8/32HD 32GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM32RD8/32HD 32GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 2Rx8"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0122",
+   "model": "Kingston KSM32RS4/32HCR",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr4-3200mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "32",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "1Rx4"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR4_ECC_Registered_DIMM_1R_X8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM32RS4/32HCR 32GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 1Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM32RS4/32HCR 32GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 1Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 1Rx4"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0123",
+   "model": "Kingston KSM32RD4/64HCR",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr4-3200mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "64",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "2Rx4"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR4_ECC_Registered_DIMM_1R_X8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM32RD4/64HCR 64GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM32RD4/64HCR 64GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 64 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 2Rx4"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0124",
+   "model": "Kingston KSM56R46BS8-16HA",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr5-5600mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "16",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC RDIMM",
+    "memory_speed_mts": "5600",
+    "memory_rank": "1Rx8"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR5_ECC_Registered_DIMM_x80_1R_x8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM56R46BS8-16HA 16GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 1Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM56R46BS8-16HA 16GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 1Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR5 ECC RDIMM",
+      "Tốc độ: 5.600 MT/s",
+      "Cấu hình rank: 1Rx8"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0125",
+   "model": "Kingston KSM56R46BD8-32HA",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr5-5600mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "32",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC RDIMM",
+    "memory_speed_mts": "5600",
+    "memory_rank": "2Rx8"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR5_ECC_Registered_DIMM_x80_1R_x8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM56R46BD8-32HA 32GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM56R46BD8-32HA 32GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2Rx8, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR5 ECC RDIMM",
+      "Tốc độ: 5.600 MT/s",
+      "Cấu hình rank: 2Rx8"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0126",
+   "model": "Kingston KSM56R46BD4-64HA",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr5-5600mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "64",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC RDIMM",
+    "memory_speed_mts": "5600",
+    "memory_rank": "2Rx4"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR5_ECC_Registered_DIMM_x80_1R_x8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM56R46BD4-64HA 64GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM56R46BD4-64HA 64GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 64 GB",
+      "Loại RAM: DDR5 ECC RDIMM",
+      "Tốc độ: 5.600 MT/s",
+      "Cấu hình rank: 2Rx4"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0127",
+   "model": "Kingston KSM56R46BD4PMI-96HMI",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr5-5600mts-ecc-registered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "96",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC RDIMM",
+    "memory_speed_mts": "5600",
+    "memory_rank": "2Rx4"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR5_ECC_Registered_DIMM_x80_1R_x8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM56R46BD4PMI-96HMI 96GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM56R46BD4PMI-96HMI 96GB DDR5 ECC RDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 96 GB",
+      "Loại RAM: DDR5 ECC RDIMM",
+      "Tốc độ: 5.600 MT/s",
+      "Cấu hình rank: 2Rx4"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0128",
+   "model": "Kingston KSM56E46BS8KM-16HA",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr5-5600mts-ecc-unbuffered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "16",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC UDIMM",
+    "memory_speed_mts": "5600",
+    "memory_rank": "1R"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR5_ECC_Unbuffered_DIMM_1R_X8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM56E46BS8KM-16HA 16GB DDR5 ECC UDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 1R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM56E46BS8KM-16HA 16GB DDR5 ECC UDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 1R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR5 ECC UDIMM",
+      "Tốc độ: 5.600 MT/s",
+      "Cấu hình rank: 1R"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0129",
+   "model": "Kingston KSM56E46BD8KM-32HA",
+   "official_url": "https://www.kingston.com/en/memory/server-premier/ddr5-5600mts-ecc-unbuffered-dimm",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server Premier",
+    "ram_capacity_gb": "32",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC UDIMM",
+    "memory_speed_mts": "5600",
+    "memory_rank": "2R"
+   },
+   "images": [
+    "https://media.kingston.com/kingston/product/DDR5_ECC_Unbuffered_DIMM_1R_X8_1-lg.jpg"
+   ],
+   "short_description": "RAM Kingston KSM56E46BD8KM-32HA 32GB DDR5 ECC UDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Kingston KSM56E46BD8KM-32HA 32GB DDR5 ECC UDIMM cho máy chủ, tốc độ 5600 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server Premier",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR5 ECC UDIMM",
+      "Tốc độ: 5.600 MT/s",
+      "Cấu hình rank: 2R"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0130",
+   "model": "Samsung M393A2K43EB3-CWE",
+   "official_url": "https://www.exxactcorp.com/Samsung-M393A2K43EB3-CWE-E5079999",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server RDIMM",
+    "ram_capacity_gb": "16",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "2R",
+    "voltage": "1.2 V"
+   },
+   "images": [
+    "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/products/pf-layout/pf_module/ddr4/spec-module-ddr4-rdimm-pc.png"
+   ],
+   "short_description": "RAM Samsung M393A2K43EB3-CWE 16GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Samsung M393A2K43EB3-CWE 16GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server RDIMM",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 2R",
+      "Điện áp: 1.2 V"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0131",
+   "model": "Samsung M393A4K40EB3-CWE",
+   "official_url": "https://www.exxactcorp.com/Samsung-M393A4K40EB3-CWE-E4610892",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server RDIMM",
+    "ram_capacity_gb": "32",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "2R",
+    "voltage": "1.2 V"
+   },
+   "images": [
+    "https://images.exxactcorp.com/productimages/large/EXX-IMG-8524924.jpg"
+   ],
+   "short_description": "RAM Samsung M393A4K40EB3-CWE 32GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Samsung M393A4K40EB3-CWE 32GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server RDIMM",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 2R",
+      "Điện áp: 1.2 V"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0132",
+   "model": "Samsung M393A8G40BB4-CWE",
+   "official_url": "https://serverorbit.com/samsung-m393a8g40bb4-cwe-64gb-3200mhz-ddr4-sdram-288-pin-reg-ram-deal",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server RDIMM",
+    "ram_capacity_gb": "64",
+    "storage_usage": "Server",
+    "memory_type": "DDR4 ECC RDIMM",
+    "memory_speed_mts": "3200",
+    "memory_rank": "2Rx4",
+    "voltage": "1.2 V"
+   },
+   "images": [
+    "https://serverorbit.com/images/detailed/342/Samsung-M393A8G40BB4-CWE-64GB-3200MHz-RAM_kbz6-vp.jpeg"
+   ],
+   "short_description": "RAM Samsung M393A8G40BB4-CWE 64GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Samsung M393A8G40BB4-CWE 64GB DDR4 ECC RDIMM cho máy chủ, tốc độ 3200 MT/s, cấu hình 2Rx4, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server RDIMM",
+      "Dung lượng: 64 GB",
+      "Loại RAM: DDR4 ECC RDIMM",
+      "Tốc độ: 3.200 MT/s",
+      "Cấu hình rank: 2Rx4",
+      "Điện áp: 1.2 V"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0133",
+   "model": "Samsung M321R4GA3BB6-CQK",
+   "official_url": "https://www.exxactcorp.com/Samsung-M321R4GA3BB6-CQK-E5418167",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server RDIMM",
+    "ram_capacity_gb": "32",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC RDIMM",
+    "memory_speed_mts": "4800",
+    "memory_rank": "2R",
+    "voltage": "1.1 V"
+   },
+   "images": [
+    "https://images.exxactcorp.com/productimages/large/EXX-IMG-7618561.jpg"
+   ],
+   "short_description": "RAM Samsung M321R4GA3BB6-CQK 32GB DDR5 ECC RDIMM cho máy chủ, tốc độ 4800 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Samsung M321R4GA3BB6-CQK 32GB DDR5 ECC RDIMM cho máy chủ, tốc độ 4800 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server RDIMM",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR5 ECC RDIMM",
+      "Tốc độ: 4.800 MT/s",
+      "Cấu hình rank: 2R",
+      "Điện áp: 1.1 V"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0134",
+   "model": "Samsung M321R8GA0BB0-CQK",
+   "official_url": "https://www.exxactcorp.com/Samsung-M321R8GA0BB0-CQK-E5240109",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "Server RDIMM",
+    "ram_capacity_gb": "64",
+    "storage_usage": "Server",
+    "memory_type": "DDR5 ECC RDIMM",
+    "memory_speed_mts": "4800",
+    "memory_rank": "2R"
+   },
+   "images": [
+    "https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/products/pf-layout/pf_module/ddr5/spec-module-ddr5-rdimm-pc_v2.png"
+   ],
+   "short_description": "RAM Samsung M321R8GA0BB0-CQK 64GB DDR5 ECC RDIMM cho máy chủ, tốc độ 4800 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+   "full_description": [
+    "RAM Samsung M321R8GA0BB0-CQK 64GB DDR5 ECC RDIMM cho máy chủ, tốc độ 4800 MT/s, cấu hình 2R, dùng nâng cấp bộ nhớ máy chủ doanh nghiệp.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Server RDIMM",
+      "Dung lượng: 64 GB",
+      "Loại RAM: DDR5 ECC RDIMM",
+      "Tốc độ: 4.800 MT/s",
+      "Cấu hình rank: 2R"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của máy chủ đang dùng; không cắm lẫn RDIMM và UDIMM trên cùng một máy.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0135",
+   "model": "Synology D4NS01-4G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "4",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 non-ECC SODIMM",
+    "compatible_models": "DS224+, DS423+, DS425+, DS225+, DS925neo+, DS725neo+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4NS01-4G 4GB DDR4 non-ECC SODIMM chính hãng cho NAS Synology, tương thích DS224+, DS423+, DS425+, DS225+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4NS01-4G 4GB DDR4 non-ECC SODIMM chính hãng cho NAS Synology, tương thích DS224+, DS423+, DS425+, DS225+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 4 GB",
+      "Loại RAM: DDR4 non-ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS224+, DS423+, DS425+, DS225+, DS925neo+, DS725neo+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0136",
+   "model": "Synology D4ES02-4G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "4",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "DS923+, DS723+, RS822+, RS822RP+, DS2422+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES02-4G 4GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS923+, DS723+, RS822+, RS822RP+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES02-4G 4GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS923+, DS723+, RS822+, RS822RP+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 4 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS923+, DS723+, RS822+, RS822RP+, DS2422+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0137",
+   "model": "Synology D4ES04-4G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "4",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "DS925+, DS725+, RS1221+, RS1221RP+, DS1821+, DS1621+, RS826+, RS1226+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES04-4G 4GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS925+, DS725+, RS1221+, RS1221RP+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES04-4G 4GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS925+, DS725+, RS1221+, RS1221RP+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 4 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS925+, DS725+, RS1221+, RS1221RP+, DS1821+, DS1621+, RS826+, RS1226+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0138",
+   "model": "Synology D4ES01-8G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "8",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "RS1221+, RS1221RP+, DS1821+, DS1621xs+, DS1621+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES01-8G 8GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích RS1221+, RS1221RP+, DS1821+, DS1621xs+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES01-8G 8GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích RS1221+, RS1221RP+, DS1821+, DS1621xs+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 8 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "RS1221+, RS1221RP+, DS1821+, DS1621xs+, DS1621+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0139",
+   "model": "Synology D4ES02-8G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "8",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "DS923+, DS1522+, RS822+, DS723+, RS822RP+, DS1823xs+, DS3622xs+, DS2422+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES02-8G 8GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS923+, DS1522+, RS822+, DS723+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES02-8G 8GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS923+, DS1522+, RS822+, DS723+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 8 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS923+, DS1522+, RS822+, DS723+, RS822RP+, DS1823xs+, DS3622xs+, DS2422+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0140",
+   "model": "Synology D4ES03-8G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "8",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "DS925+, DS1525+, DS1825+, DS923+, DS1522+, DS725+, RS822+, RS826+, RS1226+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES03-8G 8GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS925+, DS1525+, DS1825+, DS923+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES03-8G 8GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS925+, DS1525+, DS1825+, DS923+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 8 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS925+, DS1525+, DS1825+, DS923+, DS1522+, DS725+, RS822+, RS826+, RS1226+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0141",
+   "model": "Synology D4ES01-16G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "16",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "DS923+, DS1522+, RS822+, DS723+, RS822RP+, DS1823xs+, DS3622xs+, DS2422+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES01-16G 16GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS923+, DS1522+, RS822+, DS723+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES01-16G 16GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS923+, DS1522+, RS822+, DS723+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS923+, DS1522+, RS822+, DS723+, RS822RP+, DS1823xs+, DS3622xs+, DS2422+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0142",
+   "model": "Synology D4ES03-16G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "16",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC SODIMM",
+    "compatible_models": "DS925+, DS1525+, DS1825+, RS1221+, DS923+, DS1522+, RS822+, DS1821+, RS1226+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ES02-4G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ES03-16G 16GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS925+, DS1525+, DS1825+, RS1221+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ES03-16G 16GB DDR4 ECC SODIMM chính hãng cho NAS Synology, tương thích DS925+, DS1525+, DS1825+, RS1221+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR4 ECC SODIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "DS925+, DS1525+, DS1825+, RS1221+, DS923+, DS1522+, RS822+, DS1821+, RS1226+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0143",
+   "model": "Synology D4EU02-8G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "8",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC UDIMM",
+    "compatible_models": "RS2423+, RS2423RP+, RS2825RP+, RS3626xs, FS2500"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4EC-2666-8G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4EU02-8G 8GB DDR4 ECC UDIMM chính hãng cho NAS Synology, tương thích RS2423+, RS2423RP+, RS2825RP+, RS3626xs và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4EU02-8G 8GB DDR4 ECC UDIMM chính hãng cho NAS Synology, tương thích RS2423+, RS2423RP+, RS2825RP+, RS3626xs và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 8 GB",
+      "Loại RAM: DDR4 ECC UDIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "RS2423+, RS2423RP+, RS2825RP+, RS3626xs, FS2500. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0144",
+   "model": "Synology D4EU02-16G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "16",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC UDIMM",
+    "compatible_models": "RS2423+, RS2423RP+, RS2825RP+, DVA7400, FS2500"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4EC-2666-8G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4EU02-16G 16GB DDR4 ECC UDIMM chính hãng cho NAS Synology, tương thích RS2423+, RS2423RP+, RS2825RP+, DVA7400 và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4EU02-16G 16GB DDR4 ECC UDIMM chính hãng cho NAS Synology, tương thích RS2423+, RS2423RP+, RS2825RP+, DVA7400 và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR4 ECC UDIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "RS2423+, RS2423RP+, RS2825RP+, DVA7400, FS2500. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0145",
+   "model": "Synology D4ER01-16G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "16",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC RDIMM",
+    "compatible_models": "SA3410, SA3610, SA3400, SA3600, FS3410, FS3400, FS3600, FS6400"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ER02-16G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ER01-16G 16GB DDR4 ECC RDIMM chính hãng cho NAS Synology, tương thích SA3410, SA3610, SA3400, SA3600 và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ER01-16G 16GB DDR4 ECC RDIMM chính hãng cho NAS Synology, tương thích SA3410, SA3610, SA3400, SA3600 và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 16 GB",
+      "Loại RAM: DDR4 ECC RDIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "SA3410, SA3610, SA3400, SA3600, FS3410, FS3400, FS3600, FS6400. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0146",
+   "model": "Synology D4ER02-32G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "32",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC RDIMM",
+    "compatible_models": "SA3410, SA3610, HD6500, SA6400, FS3410, FS3600"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ER02-16G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ER02-32G 32GB DDR4 ECC RDIMM chính hãng cho NAS Synology, tương thích SA3410, SA3610, HD6500, SA6400 và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ER02-32G 32GB DDR4 ECC RDIMM chính hãng cho NAS Synology, tương thích SA3410, SA3610, HD6500, SA6400 và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 32 GB",
+      "Loại RAM: DDR4 ECC RDIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "SA3410, SA3610, HD6500, SA6400, FS3410, FS3600. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0147",
+   "model": "Synology D4ER02-64G",
+   "official_url": "https://www.synology.com/en-global/products/DDR4",
+   "specs": {
+    "storage_type": "RAM",
+    "drive_series": "DDR4 Synology",
+    "ram_capacity_gb": "64",
+    "storage_usage": "NAS",
+    "memory_type": "DDR4 ECC RDIMM",
+    "compatible_models": "SA6400, FS6420, PAS7700, RS11626xs+"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=D4ER02-16G&type=img_s&sort=9"
+   ],
+   "short_description": "RAM Synology D4ER02-64G 64GB DDR4 ECC RDIMM chính hãng cho NAS Synology, tương thích SA6400, FS6420, PAS7700, RS11626xs+ và các model trong danh sách của hãng.",
+   "full_description": [
+    "RAM Synology D4ER02-64G 64GB DDR4 ECC RDIMM chính hãng cho NAS Synology, tương thích SA6400, FS6420, PAS7700, RS11626xs+ và các model trong danh sách của hãng.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: DDR4 Synology",
+      "Dung lượng: 64 GB",
+      "Loại RAM: DDR4 ECC RDIMM"
+     ]
+    },
+    {
+     "h3": "Model NAS tương thích"
+    },
+    "SA6400, FS6420, PAS7700, RS11626xs+. Danh sách trích từ trang của Synology, cần tra lại theo model cụ thể.",
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần đối chiếu loại RAM, dung lượng tối đa và số khe cắm trong tài liệu của model NAS đang dùng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  }
+ ]
+}

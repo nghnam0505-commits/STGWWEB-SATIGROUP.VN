@@ -5,6 +5,7 @@ import {
   Cable,
   Cctv,
   Fingerprint,
+  HardDrive,
   Lightbulb,
   type LucideIcon,
   Megaphone,
@@ -27,6 +28,7 @@ import { cn } from '@/lib/cn'
 const BY_CODE: Record<string, LucideIcon> = {
   NET: Wifi,
   SRV: Server,
+  STO: HardDrive,
   DCR: ServerCog,
   UPS: BatteryCharging,
   CAM: Cctv,

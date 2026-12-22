@@ -131,7 +131,7 @@ for _ in $(seq 1 60); do
   echo -n "."; sleep 5
 done
 
-step "8/8 Nạp dữ liệu khởi tạo (300 sản phẩm ở trạng thái chờ xác minh, giải pháp, trang nội dung)"
+step "8/8 Nạp dữ liệu khởi tạo (toàn bộ sản phẩm trong seed/catalog-*.csv ở trạng thái chờ xác minh, giải pháp, trang nội dung)"
 $COMPOSE --profile tools build tools
 $COMPOSE --profile tools run --rm tools pnpm seed:catalog
 $COMPOSE --profile tools run --rm tools pnpm seed:content

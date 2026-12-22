@@ -1,0 +1,1015 @@
+{
+ "products": [
+  {
+   "code": "SATI-STO-0102",
+   "model": "Seagate ZA1000NM10002",
+   "official_url": "https://www.seagate.com/www-content/datasheets/pdfs/ironwolf-125-ssd-DS2052-2-2011GB-en_GB.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "IronWolf 125",
+    "drive_capacity_tb": "1",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "560",
+    "write_speed_mbps": "540",
+    "endurance_tbw": "1400",
+    "mtbf_hours": "1800000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/88/f9/88f9c722-308f-48c9-b712-bd5ac6707d88.jpg"
+   ],
+   "short_description": "Seagate IronWolf 125 1TB (ZA1000NM10002) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/540 MB/s, độ bền 1.400 TBW.",
+   "full_description": [
+    "Seagate IronWolf 125 1TB (ZA1000NM10002) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/540 MB/s, độ bền 1.400 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: IronWolf 125",
+      "Dung lượng: 1 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 560 MB/s",
+      "Tốc độ ghi tối đa: 540 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 1.400 TBW",
+      "MTBF: 1.800.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0103",
+   "model": "Seagate ZA2000NM10002",
+   "official_url": "https://www.seagate.com/www-content/datasheets/pdfs/ironwolf-125-ssd-DS2052-2-2011GB-en_GB.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "IronWolf 125",
+    "drive_capacity_tb": "2",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "560",
+    "write_speed_mbps": "540",
+    "endurance_tbw": "2800",
+    "mtbf_hours": "1800000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/88/f9/88f9c722-308f-48c9-b712-bd5ac6707d88.jpg"
+   ],
+   "short_description": "Seagate IronWolf 125 2TB (ZA2000NM10002) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/540 MB/s, độ bền 2.800 TBW.",
+   "full_description": [
+    "Seagate IronWolf 125 2TB (ZA2000NM10002) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/540 MB/s, độ bền 2.800 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: IronWolf 125",
+      "Dung lượng: 2 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 560 MB/s",
+      "Tốc độ ghi tối đa: 540 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 2.800 TBW",
+      "MTBF: 1.800.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0104",
+   "model": "Seagate ZA4000NM10002",
+   "official_url": "https://www.seagate.com/www-content/datasheets/pdfs/ironwolf-125-ssd-DS2052-2-2011GB-en_GB.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "IronWolf 125",
+    "drive_capacity_tb": "4",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "560",
+    "write_speed_mbps": "540",
+    "endurance_tbw": "5600",
+    "mtbf_hours": "1800000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/88/f9/88f9c722-308f-48c9-b712-bd5ac6707d88.jpg"
+   ],
+   "short_description": "Seagate IronWolf 125 4TB (ZA4000NM10002) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/540 MB/s, độ bền 5.600 TBW.",
+   "full_description": [
+    "Seagate IronWolf 125 4TB (ZA4000NM10002) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/540 MB/s, độ bền 5.600 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: IronWolf 125",
+      "Dung lượng: 4 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 560 MB/s",
+      "Tốc độ ghi tối đa: 540 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 5.600 TBW",
+      "MTBF: 1.800.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0105",
+   "model": "Seagate XA960LE10007",
+   "official_url": "https://www.seagate.com/content/dam/seagate/en_au/content-fragments/products/datasheets/nytro-1370-sata-ssd/nytro-1370-sata-ssd-DS23-1-2508-en_AU.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "Nytro 1370",
+    "drive_capacity_tb": "0.96",
+    "storage_usage": "Server",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "1752",
+    "mtbf_hours": "2000000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/05/6a/056a621f-8703-4af2-b863-bf48da34cb43.jpg"
+   ],
+   "short_description": "Seagate Nytro 1370 960GB (XA960LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 1.752 TBW.",
+   "full_description": [
+    "Seagate Nytro 1370 960GB (XA960LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 1.752 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Nytro 1370",
+      "Dung lượng: 0,96 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 1.752 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra khay ổ, backplane và card RAID của máy chủ có hỗ trợ đúng kích thước và chuẩn kết nối này hay không.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0106",
+   "model": "Seagate XA1920LE10007",
+   "official_url": "https://www.seagate.com/content/dam/seagate/en_au/content-fragments/products/datasheets/nytro-1370-sata-ssd/nytro-1370-sata-ssd-DS23-1-2508-en_AU.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "Nytro 1370",
+    "drive_capacity_tb": "1.92",
+    "storage_usage": "Server",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "3504",
+    "mtbf_hours": "2000000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/05/6a/056a621f-8703-4af2-b863-bf48da34cb43.jpg"
+   ],
+   "short_description": "Seagate Nytro 1370 1,92TB (XA1920LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 3.504 TBW.",
+   "full_description": [
+    "Seagate Nytro 1370 1,92TB (XA1920LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 3.504 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Nytro 1370",
+      "Dung lượng: 1,92 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 3.504 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra khay ổ, backplane và card RAID của máy chủ có hỗ trợ đúng kích thước và chuẩn kết nối này hay không.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0107",
+   "model": "Seagate XA3840LE10007",
+   "official_url": "https://www.seagate.com/content/dam/seagate/en_au/content-fragments/products/datasheets/nytro-1370-sata-ssd/nytro-1370-sata-ssd-DS23-1-2508-en_AU.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "Nytro 1370",
+    "drive_capacity_tb": "3.84",
+    "storage_usage": "Server",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "7008",
+    "mtbf_hours": "2000000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/05/6a/056a621f-8703-4af2-b863-bf48da34cb43.jpg"
+   ],
+   "short_description": "Seagate Nytro 1370 3,84TB (XA3840LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 7.008 TBW.",
+   "full_description": [
+    "Seagate Nytro 1370 3,84TB (XA3840LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 7.008 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Nytro 1370",
+      "Dung lượng: 3,84 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 7.008 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra khay ổ, backplane và card RAID của máy chủ có hỗ trợ đúng kích thước và chuẩn kết nối này hay không.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0108",
+   "model": "Seagate XA7680LE10007",
+   "official_url": "https://www.seagate.com/content/dam/seagate/en_au/content-fragments/products/datasheets/nytro-1370-sata-ssd/nytro-1370-sata-ssd-DS23-1-2508-en_AU.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "Nytro 1370",
+    "drive_capacity_tb": "7.68",
+    "storage_usage": "Server",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "14016",
+    "mtbf_hours": "2000000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/05/6a/056a621f-8703-4af2-b863-bf48da34cb43.jpg"
+   ],
+   "short_description": "Seagate Nytro 1370 7,68TB (XA7680LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 14.016 TBW.",
+   "full_description": [
+    "Seagate Nytro 1370 7,68TB (XA7680LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 14.016 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Nytro 1370",
+      "Dung lượng: 7,68 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 14.016 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra khay ổ, backplane và card RAID của máy chủ có hỗ trợ đúng kích thước và chuẩn kết nối này hay không.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0109",
+   "model": "Seagate XA15360LE10007",
+   "official_url": "https://www.seagate.com/content/dam/seagate/en_au/content-fragments/products/datasheets/nytro-1370-sata-ssd/nytro-1370-sata-ssd-DS23-1-2508-en_AU.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "Nytro 1370",
+    "drive_capacity_tb": "15.36",
+    "storage_usage": "Server",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "28032",
+    "mtbf_hours": "2000000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "3 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/05/6a/056a621f-8703-4af2-b863-bf48da34cb43.jpg"
+   ],
+   "short_description": "Seagate Nytro 1370 15,36TB (XA15360LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 28.032 TBW.",
+   "full_description": [
+    "Seagate Nytro 1370 15,36TB (XA15360LE10007) là SSD 2.5 inch doanh nghiệp cho máy chủ, giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 28.032 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: Nytro 1370",
+      "Dung lượng: 15,36 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 28.032 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 3 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Máy chủ ứng dụng, cơ sở dữ liệu, máy ảo và lưu trữ tập trung",
+      "Nâng cấp hoặc thay thế linh kiện cho máy chủ doanh nghiệp"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra khay ổ, backplane và card RAID của máy chủ có hỗ trợ đúng kích thước và chuẩn kết nối này hay không.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0110",
+   "model": "Western Digital WDS100T1R0A",
+   "official_url": "https://www.farnell.com/datasheets/4416988.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "WD Red SA500",
+    "drive_capacity_tb": "1",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "560",
+    "write_speed_mbps": "530",
+    "endurance_tbw": "600",
+    "mtbf_hours": "2000000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://www.sandisk.com/content/dam/store/en-us/assets/products/internal-storage/wd-red-sata-ssd/gallery/wd-red-sata-ssd-500gb.png"
+   ],
+   "short_description": "WD Red SA500 1TB (WDS100T1R0A) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/530 MB/s, độ bền 600 TBW.",
+   "full_description": [
+    "WD Red SA500 1TB (WDS100T1R0A) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/530 MB/s, độ bền 600 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: WD Red SA500",
+      "Dung lượng: 1 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 560 MB/s",
+      "Tốc độ ghi tối đa: 530 MB/s",
+      "Độ bền ghi: 600 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0111",
+   "model": "Western Digital WDS200T2R0A",
+   "official_url": "https://www.farnell.com/datasheets/4416988.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "WD Red SA500",
+    "drive_capacity_tb": "2",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "560",
+    "write_speed_mbps": "520",
+    "endurance_tbw": "1300",
+    "mtbf_hours": "2000000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://www.sandisk.com/content/dam/store/en-us/assets/products/internal-storage/wd-red-sata-ssd/gallery/wd-red-sata-ssd-500gb.png"
+   ],
+   "short_description": "WD Red SA500 2TB (WDS200T2R0A) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/520 MB/s, độ bền 1.300 TBW.",
+   "full_description": [
+    "WD Red SA500 2TB (WDS200T2R0A) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/520 MB/s, độ bền 1.300 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: WD Red SA500",
+      "Dung lượng: 2 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 560 MB/s",
+      "Tốc độ ghi tối đa: 520 MB/s",
+      "Độ bền ghi: 1.300 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0112",
+   "model": "Western Digital WDS400T2R0A",
+   "official_url": "https://www.farnell.com/datasheets/4416988.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "WD Red SA500",
+    "drive_capacity_tb": "4",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "560",
+    "write_speed_mbps": "520",
+    "endurance_tbw": "2500",
+    "mtbf_hours": "2000000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://www.sandisk.com/content/dam/store/en-us/assets/products/internal-storage/wd-red-sata-ssd/gallery/wd-red-sata-ssd-500gb.png"
+   ],
+   "short_description": "WD Red SA500 4TB (WDS400T2R0A) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/520 MB/s, độ bền 2.500 TBW.",
+   "full_description": [
+    "WD Red SA500 4TB (WDS400T2R0A) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 560/520 MB/s, độ bền 2.500 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: WD Red SA500",
+      "Dung lượng: 4 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 560 MB/s",
+      "Tốc độ ghi tối đa: 520 MB/s",
+      "Độ bền ghi: 2.500 TBW",
+      "MTBF: 2.000.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0113",
+   "model": "Hikvision HS-SSD-V300x-1024G",
+   "official_url": "https://www.visiotechsecurity.com/en/products/accessories/hard-drives-and-storage-73/internal-ssds-772/hs-ssd-v300x-1024g-detail",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "V300x",
+    "drive_capacity_tb": "1.024",
+    "storage_usage": "Đầu ghi hình",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "565",
+    "write_speed_mbps": "515",
+    "endurance_tbw": "536",
+    "mtbf_hours": "1500000"
+   },
+   "images": [
+    "https://d1x12lhh8s9nlj.cloudfront.net/images/productos/products/HS-SSD-V300x-1024G/HS-SSD-V300x-1024G.png",
+    "https://d1x12lhh8s9nlj.cloudfront.net/images/productos/products/HS-SSD-V300x-1024G/detalle1.png"
+   ],
+   "short_description": "Hikvision V300x 1,024TB (HS-SSD-V300x-1024G) là SSD 2.5 inch cho đầu ghi hình camera, giao tiếp SATA, đọc/ghi tới 565/515 MB/s, độ bền 536 TBW.",
+   "full_description": [
+    "Hikvision V300x 1,024TB (HS-SSD-V300x-1024G) là SSD 2.5 inch cho đầu ghi hình camera, giao tiếp SATA, đọc/ghi tới 565/515 MB/s, độ bền 536 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: V300x",
+      "Dung lượng: 1,024 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 565 MB/s",
+      "Tốc độ ghi tối đa: 515 MB/s",
+      "Độ bền ghi: 536 TBW",
+      "MTBF: 1.500.000 giờ"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Hệ thống camera ghi hình liên tục cho văn phòng, nhà xưởng, chuỗi cửa hàng",
+      "Lắp vào đầu ghi NVR/DVR còn khay trống hoặc thay ổ cũ khi cần tăng số ngày lưu trữ"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra số khay ổ và dung lượng tối đa mỗi khay mà đầu ghi hỗ trợ. Số ngày lưu trữ phụ thuộc số camera, độ phân giải, chuẩn nén và tốc độ khung hình.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0114",
+   "model": "Hikvision HS-SSD-V310-1024G",
+   "official_url": "https://bsai.com.mx/cdn/shop/files/Spec_of_V310_series_20230517.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "V310",
+    "drive_capacity_tb": "1.024",
+    "storage_usage": "Đầu ghi hình",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "470",
+    "write_speed_mbps": "520",
+    "endurance_tbw": "1364",
+    "mtbf_hours": "1500000",
+    "nand_type": "3D TLC",
+    "manufacturer_warranty": "3 năm"
+   },
+   "images": [
+    "https://d1x12lhh8s9nlj.cloudfront.net/images/productos/products/HS-SSD-V310-1024G/HS-SSD-V310-1024G.png",
+    "https://d1x12lhh8s9nlj.cloudfront.net/images/productos/products/HS-SSD-V310-1024G/detalle1.png",
+    "https://d1x12lhh8s9nlj.cloudfront.net/images/productos/products/HS-SSD-V310-1024G/detalle2.png"
+   ],
+   "short_description": "Hikvision V310 1,024TB (HS-SSD-V310-1024G) là SSD 2.5 inch cho đầu ghi hình camera, giao tiếp SATA, đọc/ghi tới 470/520 MB/s, độ bền 1.364 TBW.",
+   "full_description": [
+    "Hikvision V310 1,024TB (HS-SSD-V310-1024G) là SSD 2.5 inch cho đầu ghi hình camera, giao tiếp SATA, đọc/ghi tới 470/520 MB/s, độ bền 1.364 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: V310",
+      "Dung lượng: 1,024 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 470 MB/s",
+      "Tốc độ ghi tối đa: 520 MB/s",
+      "Loại NAND: 3D TLC",
+      "Độ bền ghi: 1.364 TBW",
+      "MTBF: 1.500.000 giờ",
+      "Bảo hành theo hãng: 3 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Hệ thống camera ghi hình liên tục cho văn phòng, nhà xưởng, chuỗi cửa hàng",
+      "Lắp vào đầu ghi NVR/DVR còn khay trống hoặc thay ổ cũ khi cần tăng số ngày lưu trữ"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, cần kiểm tra số khay ổ và dung lượng tối đa mỗi khay mà đầu ghi hỗ trợ. Số ngày lưu trữ phụ thuộc số camera, độ phân giải, chuẩn nén và tốc độ khung hình.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0115",
+   "model": "Synology SAT5210-960G",
+   "official_url": "https://global.download.synology.com/download/Document/Hardware/DataSheet/Solid-state%20Drives/22-year/SAT5210/enu/Synology_SAT5210_Data_Sheet_enu.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "SAT5210",
+    "drive_capacity_tb": "0.96",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "2194",
+    "mtbf_hours": "1500000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/fd/d9/fdd97e4a-df58-4d01-a906-ecd351da2463.jpg",
+    "https://www.synology.com/img/products/detail/enterprise_sat/img_og_image.jpg"
+   ],
+   "short_description": "Synology SAT5210 960GB (SAT5210-960G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 2.194 TBW.",
+   "full_description": [
+    "Synology SAT5210 960GB (SAT5210-960G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 2.194 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: SAT5210",
+      "Dung lượng: 0,96 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Độ bền ghi: 2.194 TBW",
+      "MTBF: 1.500.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0116",
+   "model": "Synology SAT5210-1920G",
+   "official_url": "https://global.download.synology.com/download/Document/Hardware/DataSheet/Solid-state%20Drives/22-year/SAT5210/enu/Synology_SAT5210_Data_Sheet_enu.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "SAT5210",
+    "drive_capacity_tb": "1.92",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "4800",
+    "mtbf_hours": "1500000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/fd/d9/fdd97e4a-df58-4d01-a906-ecd351da2463.jpg",
+    "https://www.synology.com/img/products/detail/enterprise_sat/img_og_image.jpg"
+   ],
+   "short_description": "Synology SAT5210 1,92TB (SAT5210-1920G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 4.800 TBW.",
+   "full_description": [
+    "Synology SAT5210 1,92TB (SAT5210-1920G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 4.800 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: SAT5210",
+      "Dung lượng: 1,92 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Độ bền ghi: 4.800 TBW",
+      "MTBF: 1.500.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0117",
+   "model": "Synology SAT5210-3840G",
+   "official_url": "https://global.download.synology.com/download/Document/Hardware/DataSheet/Solid-state%20Drives/22-year/SAT5210/enu/Synology_SAT5210_Data_Sheet_enu.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "SAT5210",
+    "drive_capacity_tb": "3.84",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "8533",
+    "mtbf_hours": "1500000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/fd/d9/fdd97e4a-df58-4d01-a906-ecd351da2463.jpg",
+    "https://www.synology.com/img/products/detail/enterprise_sat/img_og_image.jpg"
+   ],
+   "short_description": "Synology SAT5210 3,84TB (SAT5210-3840G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 8.533 TBW.",
+   "full_description": [
+    "Synology SAT5210 3,84TB (SAT5210-3840G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 8.533 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: SAT5210",
+      "Dung lượng: 3,84 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Độ bền ghi: 8.533 TBW",
+      "MTBF: 1.500.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0118",
+   "model": "Synology SAT5210-7000G",
+   "official_url": "https://global.download.synology.com/download/Document/Hardware/DataSheet/Solid-state%20Drives/22-year/SAT5210/enu/Synology_SAT5210_Data_Sheet_enu.pdf",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "SAT5210",
+    "drive_capacity_tb": "7",
+    "storage_usage": "NAS",
+    "drive_interface": "SATA 6Gb/s",
+    "drive_form": "2.5 inch",
+    "read_speed_mbps": "530",
+    "write_speed_mbps": "500",
+    "endurance_tbw": "11460",
+    "mtbf_hours": "1500000",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/fd/d9/fdd97e4a-df58-4d01-a906-ecd351da2463.jpg",
+    "https://www.synology.com/img/products/detail/enterprise_sat/img_og_image.jpg"
+   ],
+   "short_description": "Synology SAT5210 7TB (SAT5210-7000G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 11.460 TBW.",
+   "full_description": [
+    "Synology SAT5210 7TB (SAT5210-7000G) là SSD 2.5 inch cho NAS và bộ nhớ đệm (cache), giao tiếp SATA, đọc/ghi tới 530/500 MB/s, độ bền 11.460 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: SAT5210",
+      "Dung lượng: 7 TB",
+      "Chuẩn kết nối: SATA 6Gb/s",
+      "Kích thước: 2.5 inch",
+      "Tốc độ đọc tối đa: 530 MB/s",
+      "Tốc độ ghi tối đa: 500 MB/s",
+      "Độ bền ghi: 11.460 TBW",
+      "MTBF: 1.500.000 giờ",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-STO-0119",
+   "model": "Synology SNV5420-1600G",
+   "official_url": "https://www.synology.com/en-global/products/drives/ssd/enterprise-snv",
+   "specs": {
+    "storage_type": "SSD",
+    "drive_series": "SNV5420",
+    "drive_capacity_tb": "1.6",
+    "storage_usage": "NAS",
+    "drive_interface": "NVMe PCIe 3.0",
+    "drive_form": "M.2 2280",
+    "read_speed_mbps": "3000",
+    "write_speed_mbps": "1000",
+    "endurance_tbw": "2900",
+    "manufacturer_warranty": "5 năm"
+   },
+   "images": [
+    "https://www.synology.com/img/products/detail/enterprise_snv/img_og_image.jpg"
+   ],
+   "short_description": "Synology SNV5420 1,6TB (SNV5420-1600G) là SSD M.2 2280 cho NAS và bộ nhớ đệm (cache), giao tiếp NVMe, đọc/ghi tới 3.000/1.000 MB/s, độ bền 2.900 TBW.",
+   "full_description": [
+    "Synology SNV5420 1,6TB (SNV5420-1600G) là SSD M.2 2280 cho NAS và bộ nhớ đệm (cache), giao tiếp NVMe, đọc/ghi tới 3.000/1.000 MB/s, độ bền 2.900 TBW.",
+    {
+     "h3": "Thông số chính"
+    },
+    {
+     "ul": [
+      "Dòng sản phẩm: SNV5420",
+      "Dung lượng: 1,6 TB",
+      "Chuẩn kết nối: NVMe PCIe 3.0",
+      "Kích thước: M.2 2280",
+      "Tốc độ đọc tối đa: 3.000 MB/s",
+      "Tốc độ ghi tối đa: 1.000 MB/s",
+      "Độ bền ghi: 2.900 TBW",
+      "Bảo hành theo hãng: 5 năm"
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    {
+     "ul": [
+      "Lưu trữ dùng chung, sao lưu dữ liệu cho văn phòng và doanh nghiệp trên thiết bị NAS",
+      "Mở rộng dung lượng hoặc thay ổ trong nhóm RAID hiện có"
+     ]
+    },
+    {
+     "h3": "Lưu ý khi chọn mua"
+    },
+    "Trước khi đặt hàng, nên tra danh sách tương thích của hãng NAS theo đúng model thiết bị. Các ổ trong cùng nhóm RAID nên có cùng dung lượng.",
+    "SatiGroup hỗ trợ kiểm tra tương thích và báo giá theo số lượng."
+   ]
+  }
+ ]
+}

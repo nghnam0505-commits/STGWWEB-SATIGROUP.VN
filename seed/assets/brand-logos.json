@@ -34,5 +34,25 @@
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yealink_logo.png?width=500",
    "source": "Wikimedia Commons – File:Yealink logo.png"
   }
+ ],
+ "seagate": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seagate-Logo.svg?width=960",
+   "source": "Wikimedia Commons – File:Seagate-Logo.svg"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seagate-Logo.svg?width=500",
+   "source": "Wikimedia Commons – File:Seagate-Logo.svg"
+  }
+ ],
+ "western-digital": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Digital_logo_(2025).svg?width=960",
+   "source": "Wikimedia Commons – File:Western Digital logo (2025).svg"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_Digital_logo_(2025).svg?width=500",
+   "source": "Wikimedia Commons – File:Western Digital logo (2025).svg"
+  }
  ]
 }
