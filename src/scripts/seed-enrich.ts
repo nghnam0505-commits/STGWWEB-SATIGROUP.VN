@@ -1,9 +1,9 @@
 /**
- * Bổ sung thông số + ảnh sản phẩm tra cứu từ trang chính thức của hãng (seed/enrichment/*.json).
+ * Bổ sung thông số, ảnh, mô tả ngắn và mô tả chi tiết đã tra cứu, kèm link nguồn (seed/enrichment/*.json).
  * - Chỉ THÊM vào chỗ trống: không ghi đè thông số/ảnh/mô tả đã có (kể cả do người dùng nhập)
  * - Thông số thêm vào luôn "chưa xác minh", kèm link nguồn; ảnh ghi nguồn, chưa xác minh quyền
  * - KHÔNG đổi trạng thái xác minh / công khai của sản phẩm
- * - Ảnh được tải trực tiếp từ website hãng lúc chạy (cần Internet); lỗi tải thì bỏ qua ảnh đó
+ * - Ảnh được tải trực tiếp từ website nguồn lúc chạy (cần Internet); lỗi tải thì bỏ qua ảnh đó
  * - Tải logo cho hãng chưa có logo từ seed/assets/brand-logos.json
  * - Cuối cùng điền SEO mặc định (meta title/description/ảnh OG) cho sản phẩm còn trống
  * Chạy: pnpm seed:enrich   (chạy lại an toàn)
@@ -14,9 +14,10 @@ import path from 'node:path'
 import { getPayload } from 'payload'
 
 import { IMAGE_TYPES, isSafeImageUrl, MAX_IMAGE_BYTES, normalizeSpecValue } from '@/lib/catalog/enrich'
+import { lexical, type SimpleBlock } from '@/lib/lexical'
 import type { SpecDefinition } from '@/payload-types'
 
-type Item = { code: string; model?: string; official_url?: string; specs?: Record<string, string>; images?: string[]; short_description?: string }
+type Item = { code: string; model?: string; official_url?: string; specs?: Record<string, string>; images?: string[]; short_description?: string; full_description?: SimpleBlock[] }
 
 const payload = await getPayload({ config })
 const sys = () => ({ overrideAccess: true, context: { skipAudit: true } }) as const
@@ -56,6 +57,7 @@ let nSpecs = 0
 let nImgs = 0
 let nImgFail = 0
 let nDesc = 0
+let nFull = 0
 let nProducts = 0
 for (const [code, it] of items) {
   const found = await payload.find({ collection: 'products', where: { productCode: { equals: code } }, limit: 1, depth: 0, overrideAccess: true, locale: 'vi' })
@@ -87,6 +89,11 @@ for (const [code, it] of items) {
     nDesc++
   }
 
+  if (!p.fullDescription && it.full_description?.length) {
+    data.fullDescription = lexical(it.full_description)
+    nFull++
+  }
+
   // Ảnh: chỉ khi sản phẩm chưa có ảnh nào
   if (!noImages && !(p.gallery ?? []).length && it.images?.length) {
     const gallery: { image: string; isMain: boolean }[] = []
@@ -102,7 +109,7 @@ for (const [code, it] of items) {
         ...sys(),
         data: {
           alt: `${p.name} – ảnh ${gallery.length + 1}`,
-          source: `Ảnh chính thức từ ${host}${source ? ` (trang sản phẩm: ${source})` : ''} – ${url}`.slice(0, 1000),
+          source: `Ảnh từ ${host}${source ? ` (trang sản phẩm: ${source})` : ''} – ${url}`.slice(0, 1000),
           rightsVerified: false,
         },
         file: { data: file.data, mimetype: file.mimetype, name: `sp-${code.toLowerCase()}-${i + 1}.${file.ext}`, size: file.data.length },
@@ -166,6 +173,6 @@ for (const p of all.docs) {
 }
 payload.logger.info(`SEO: điền mặc định cho ${nSeo} sản phẩm`)
 
-payload.logger.info(`Cập nhật ${nProducts} sản phẩm: +${nSpecs} thông số (chưa xác minh), +${nImgs} ảnh, +${nDesc} mô tả ngắn; ${nImgFail} ảnh không tải được (bỏ qua)`)
+payload.logger.info(`Cập nhật ${nProducts} sản phẩm: +${nSpecs} thông số (chưa xác minh), +${nImgs} ảnh, +${nDesc} mô tả ngắn, +${nFull} mô tả chi tiết; ${nImgFail} ảnh không tải được (bỏ qua)`)
 payload.logger.info('Xong.')
 process.exit(0)

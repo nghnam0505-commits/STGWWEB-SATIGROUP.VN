@@ -1,0 +1,1055 @@
+{
+  "products": [
+    {
+      "code": "SATI-CAM-0206",
+      "model": "QNO-C9083R",
+      "official_url": "https://www.hanwha.vn/qno-c9083r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "3.2–10.2 mm",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_05_A-1-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_04_F-1-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_03_R-1-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision QNO-C9083R là camera IP thân trụ 8 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNO-C9083R là camera IP thân trụ 8 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP.",
+            "Ống kính 3.2–10.2 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0207",
+      "model": "QNO-C8083R",
+      "official_url": "https://www.hanwha.vn/qno-c8083r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.2–10.2 mm",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_05_A-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_04_F-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_03_R-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision QNO-C8083R là camera IP thân trụ 5 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNO-C8083R là camera IP thân trụ 5 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP.",
+            "Ống kính 3.2–10.2 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0208",
+      "model": "QNO-C6083R",
+      "official_url": "https://www.hanwha.vn/qno-c6083r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.2–10.2 mm",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_05_A-1-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_04_F-1-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-C8083RC9083R_KO_white_03_R-1-1-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision QNO-C6083R là camera IP thân trụ 2 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNO-C6083R là camera IP thân trụ 2 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 3.2–10.2 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0209",
+      "model": "QNV-C9083R",
+      "official_url": "https://www.hanwha.vn/qnv-c9083r/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "8",
+        "lens": "3.2–10.2 mm",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-C8083RC9083R_KO_white_04_F-1200x1200-3.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-C8083RC9083R_KO_white_03_R-1200x1200-3.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-C8083RC9083R_KO_white_02_L-1200x1200-3.png"
+      ],
+      "short_description": "Hanwha Vision QNV-C9083R là camera IP bán cầu (dome) 8 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNV-C9083R là camera IP bán cầu (dome) 8 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP.",
+            "Ống kính 3.2–10.2 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0210",
+      "model": "QNV-C6083R",
+      "official_url": "https://www.hanwha.vn/qnv-c6083r/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "3.2–10.2 mm",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-C8083RC9083R_KO_white_04_F-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-C8083RC9083R_KO_white_01_M-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-C8083RC9083R_KO_white_02_L-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision QNV-C6083R là camera IP bán cầu (dome) 2 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNV-C6083R là camera IP bán cầu (dome) 2 MP, ống kính 3.2–10.2 mm đa tiêu cự, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 3.2–10.2 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0211",
+      "model": "QNE-C9013RL",
+      "official_url": "https://www.hanwha.vn/qne-c9013rl/",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "8",
+        "lens": "3 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNE-C9013RLC8013RL_04_F-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNE-C9013RLC8013RL_03_R-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNE-C9013RLC8013RL_02_L-1200x1200-3.png"
+      ],
+      "short_description": "Hanwha Vision QNE-C9013RL là camera IP bán cầu (turret) 8 MP, ống kính 3 mm, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB.",
+      "full_description": [
+        "Hanwha Vision QNE-C9013RL là camera IP bán cầu (turret) 8 MP, ống kính 3 mm, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160).",
+            "Ống kính 3 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0212",
+      "model": "QNE-C8013RL",
+      "official_url": "https://www.hanwha.vn/qne-c8013rl/",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNE-C9013RLC8013RL_04_F-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNE-C9013RLC8013RL_03_R-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNE-C9013RLC8013RL_02_L-1200x1200-2.png"
+      ],
+      "short_description": "Hanwha Vision QNE-C8013RL là camera IP bán cầu (turret) 5 MP, ống kính 3 mm, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB.",
+      "full_description": [
+        "Hanwha Vision QNE-C8013RL là camera IP bán cầu (turret) 5 MP, ống kính 3 mm, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP (2592 × 1944).",
+            "Ống kính 3 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0213",
+      "model": "XNO-C6083R",
+      "official_url": "https://www.hanwha.vn/xno-c6083r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "40",
+        "wdr": "150 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNO-C6083R-C7083R-C8083R-C9083R_05_App-1200x1200-3.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNO-C6083R-C7083R-C8083R-C9083R_04_F-1200x1200-3.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNO-C6083R-C7083R-C8083R-C9083R_03_R-1200x1200-3.png"
+      ],
+      "short_description": "Hanwha Vision XNO-C6083R là camera IP thân trụ 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 150 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNO-C6083R là camera IP thân trụ 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 150 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 150 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0214",
+      "model": "XNO-C8083R",
+      "official_url": "https://www.hanwha.vn/xno-c8083r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "6",
+        "lens": "4.4–9.3 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNO-C6083R-C7083R-C8083R-C9083R_05_App-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNO-C6083R-C7083R-C8083R-C9083R_04_F-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNO-C6083R-C7083R-C8083R-C9083R_03_R-1200x1200-2.png"
+      ],
+      "short_description": "Hanwha Vision XNO-C8083R là camera IP thân trụ 6 MP, ống kính 4.4–9.3 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNO-C8083R là camera IP thân trụ 6 MP, ống kính 4.4–9.3 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 6 MP.",
+            "Ống kính 4.4–9.3 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0215",
+      "model": "XNV-C8083R",
+      "official_url": "https://www.hanwha.vn/xnv-c8083r/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "6",
+        "lens": "4.4–9.3 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNV-C9083RC8083RC7083RC6083R_KO_white_05_A-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNV-C9083RC8083RC7083RC6083R_KO_white_04_F-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNV-C9083RC8083RC7083RC6083R_KO_white_03_R-1200x1200-2.png"
+      ],
+      "short_description": "Hanwha Vision XNV-C8083R là camera IP bán cầu (dome) 6 MP, ống kính 4.4–9.3 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNV-C8083R là camera IP bán cầu (dome) 6 MP, ống kính 4.4–9.3 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 6 MP.",
+            "Ống kính 4.4–9.3 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0216",
+      "model": "XNV-C7083R",
+      "official_url": "https://www.hanwha.vn/xnv-c7083r/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8–10 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNV-C9083RC8083RC7083RC6083R_KO_white_01_M-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNV-C9083RC8083RC7083RC6083R_KO_white_02_L-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNV-C9083RC8083RC7083RC6083R_KO_white_03_R-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision XNV-C7083R là camera IP bán cầu (dome) 4 MP, ống kính 2.8–10 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNV-C7083R là camera IP bán cầu (dome) 4 MP, ống kính 2.8–10 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Ống kính 2.8–10 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0217",
+      "model": "XND-C6083RV",
+      "official_url": "https://www.hanwha.vn/xnd-c6083rv/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "40",
+        "wdr": "150 dB",
+        "compression": "H.265, H.264"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XND-C9083RVC8083RVC7083RVC6083RV_KO_white_04_F-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XND-C9083RVC8083RVC7083RVC6083RV_KO_white_03_R-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XND-C9083RVC8083RVC7083RVC6083RV_KO_white_02_L-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision XND-C6083RV là camera IP bán cầu (dome) 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 150 dB.",
+      "full_description": [
+        "Hanwha Vision XND-C6083RV là camera IP bán cầu (dome) 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 150 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 150 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0218",
+      "model": "XND-C7083RV",
+      "official_url": "https://www.hanwha.vn/xnd-c7083rv/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8–10 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XND-C9083RVC8083RVC7083RVC6083RV_KO_white_04_F-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XND-C9083RVC8083RVC7083RVC6083RV_KO_white_01_M-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XND-C9083RVC8083RVC7083RVC6083RV_KO_white_02_L-1200x1200-2.png"
+      ],
+      "short_description": "Hanwha Vision XND-C7083RV là camera IP bán cầu (dome) 4 MP, ống kính 2.8–10 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB.",
+      "full_description": [
+        "Hanwha Vision XND-C7083RV là camera IP bán cầu (dome) 4 MP, ống kính 2.8–10 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Ống kính 2.8–10 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0219",
+      "model": "XNP-C6403RW",
+      "official_url": "https://www.hanwha.vn/xnp-c6403rw/",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.25–170 mm, zoom quang 40x",
+        "wdr": "Có",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNP-C6403RW_KO_white_04_A-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNP-C6403RW_KO_white_01_M-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNP-C6403RW_KO_white_02_L-1200x1200-2.png"
+      ],
+      "short_description": "Hanwha Vision XNP-C6403RW là camera IP quay quét PTZ 2 MP, zoom quang 40x, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNP-C6403RW là camera IP quay quét PTZ 2 MP, zoom quang 40x, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4.25–170 mm, zoom quang 40x để quan sát chi tiết ở xa.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0220",
+      "model": "XNP-C6403R",
+      "official_url": "https://www.hanwha.vn/xnp-c6403r/",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.25–170 mm, zoom quang 40x",
+        "wdr": "Có",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNP-C6403R_KO_white_02_L-1-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNP-C6403R_KO_white_04_A-1-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/XNP-C6403R_KO_white_03_R-1-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision XNP-C6403R là camera IP quay quét PTZ 2 MP, zoom quang 40x, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNP-C6403R là camera IP quay quét PTZ 2 MP, zoom quang 40x, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4.25–170 mm, zoom quang 40x để quan sát chi tiết ở xa.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0221",
+      "model": "XNP-6400RW",
+      "official_url": "https://www.hanwha.vn/xnp-6400rw/",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.25–170 mm, zoom quang 40x",
+        "ir_distance_m": "200",
+        "wdr": "Có",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/camera-hong-ngoai-IP-dome-PTZ-XNP-6400RW-1.png.webp",
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/camera-hong-ngoai-IP-dome-PTZ-XNP-6400RW-3.png.webp",
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/camera-hong-ngoai-IP-dome-PTZ-XNP-6400RW-2.png.webp"
+      ],
+      "short_description": "Hanwha Vision XNP-6400RW là camera IP quay quét PTZ 2 MP, zoom quang 40x, hồng ngoại đến 200 m, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision XNP-6400RW là camera IP quay quét PTZ 2 MP, zoom quang 40x, hồng ngoại đến 200 m, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4.25–170 mm, zoom quang 40x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0222",
+      "model": "QNP-6250R",
+      "official_url": "https://www.hanwha.vn/qnp-6250r/",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.44–111 mm, zoom quang 25x",
+        "ir_distance_m": "100",
+        "wdr": "Có",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNP-6320RQNP-6250RXNP-9250RXNP-8250RXNP-6400R-3.jpg-1.webp",
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNP-6320RQNP-6250RXNP-9250RXNP-8250RXNP-6400R.jpg-1.webp",
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNP-6320RQNP-6250RXNP-9250RXNP-8250RXNP-6400R-2.jpg.webp"
+      ],
+      "short_description": "Hanwha Vision QNP-6250R là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 100 m, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNP-6250R là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 100 m, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4.44–111 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0223",
+      "model": "QNP-6320R",
+      "official_url": "https://www.hanwha.vn/qnp-6320r/",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.44–142.6 mm, zoom quang 32x",
+        "ir_distance_m": "100",
+        "wdr": "Có",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNP-6320RQNP-6250RXNP-9250RXNP-8250RXNP-6400R.jpg.webp"
+      ],
+      "short_description": "Hanwha Vision QNP-6320R là camera IP quay quét PTZ 2 MP, zoom quang 32x, hồng ngoại đến 100 m, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNP-6320R là camera IP quay quét PTZ 2 MP, zoom quang 32x, hồng ngoại đến 100 m, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4.44–142.6 mm, zoom quang 32x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0224",
+      "model": "QNO-6082R1",
+      "official_url": "https://www.hanwha.vn/qno-6082r1/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.2–10 mm",
+        "ir_distance_m": "30",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-6082R6082R17082R_05_App-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-6082R6082R17082R_04_F-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QNO-6082R6082R17082R_03_R-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision QNO-6082R1 là camera IP thân trụ 2 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 30 m, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNO-6082R1 là camera IP thân trụ 2 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 30 m, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 3.2–10 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0225",
+      "model": "QNV-6082R1",
+      "official_url": "https://www.hanwha.vn/qnv-6082r1/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "3.2–10 mm",
+        "ir_distance_m": "30",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-6072R6072R16082R6082R17082R8080R_01_M-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-6072R6072R16082R6082R17082R8080R_02_L-1200x1200-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/08/QNV-6072R6072R16082R6082R17082R8080R_03_R-1200x1200-2.png"
+      ],
+      "short_description": "Hanwha Vision QNV-6082R1 là camera IP bán cầu (dome) 2 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 30 m, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNV-6082R1 là camera IP bán cầu (dome) 2 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 30 m, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 3.2–10 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0226",
+      "model": "QND-6082R1",
+      "official_url": "https://www.hanwha.vn/qnd-6082r1/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "3.2–10 mm",
+        "ir_distance_m": "20",
+        "compression": "H.265, H.264",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QND-6082R6082R17082R_04_F-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QND-6082R6082R17082R_03_R-1200x1200-1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2024/09/QND-6082R6082R17082R_01_M-1200x1200-1.png"
+      ],
+      "short_description": "Hanwha Vision QND-6082R1 là camera IP bán cầu (dome) 2 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 20 m.",
+      "full_description": [
+        "Hanwha Vision QND-6082R1 là camera IP bán cầu (dome) 2 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 20 m.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 3.2–10 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 20 m.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0227",
+      "model": "QNO-8080R",
+      "official_url": "https://www.hanwha.vn/qno-8080r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.2–10 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNO-8080R-800x800.jpg.webp",
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNO-8080R-1-800x800.jpg.webp",
+        "https://www.hanwha.vn/wp-content/uploads/2023/09/QNO-8080R-2-800x800.jpg.webp"
+      ],
+      "short_description": "Hanwha Vision QNO-8080R là camera IP thân trụ 5 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNO-8080R là camera IP thân trụ 5 MP, ống kính 3.2–10 mm đa tiêu cự, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP (2592 × 1944).",
+            "Ống kính 3.2–10 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0228",
+      "model": "QNV-8030R",
+      "official_url": "https://www.hanwha.vn/qnv-8030r/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "5",
+        "lens": "6 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/08/qnv-8020r-camera-ip-wisenet-vietnet1.png",
+        "https://www.hanwha.vn/wp-content/uploads/2023/08/qnv-8020r-camera-ip-wisenet-vietnet.png"
+      ],
+      "short_description": "Hanwha Vision QNV-8030R là camera IP bán cầu (dome) 5 MP, ống kính 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNV-8030R là camera IP bán cầu (dome) 5 MP, ống kính 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP (2592 × 1944).",
+            "Ống kính 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0229",
+      "model": "QND-8020R",
+      "official_url": "https://www.hanwha.vn/qnd-8020r/",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "5",
+        "lens": "4 mm",
+        "ir_distance_m": "20",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/08/qnd-8020r-camera-ip-wisenet-vietnet.png",
+        "https://www.hanwha.vn/wp-content/uploads/2023/08/qnd-8020r-camera-ip-wisenet-vietnet1.png"
+      ],
+      "short_description": "Hanwha Vision QND-8020R là camera IP bán cầu (dome) 5 MP, ống kính 4 mm, hồng ngoại đến 20 m, WDR 120 dB.",
+      "full_description": [
+        "Hanwha Vision QND-8020R là camera IP bán cầu (dome) 5 MP, ống kính 4 mm, hồng ngoại đến 20 m, WDR 120 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP (2592 × 1944).",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 20 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0230",
+      "model": "QNO-8030R",
+      "official_url": "https://www.hanwha.vn/qno-8030r/",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "6 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265, H.264",
+        "protection_rating": "IP66, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://www.hanwha.vn/wp-content/uploads/2023/08/qno-8010r-8020r-8030r-camera-ip-wisenet-vietnet1-2.png",
+        "https://www.hanwha.vn/wp-content/uploads/2023/08/qno-8010r-8020r-8030r-camera-ip-wisenet-vietnet1-1.png"
+      ],
+      "short_description": "Hanwha Vision QNO-8030R là camera IP thân trụ 5 MP, ống kính 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP66/IK10.",
+      "full_description": [
+        "Hanwha Vision QNO-8030R là camera IP thân trụ 5 MP, ống kính 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP66/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP (2592 × 1944).",
+            "Ống kính 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Chuẩn nén H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP66/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    }
+  ]
+}

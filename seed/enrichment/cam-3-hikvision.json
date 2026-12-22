@@ -1,0 +1,4181 @@
+{
+  "products": [
+    {
+      "code": "SATI-CAM-0031",
+      "model": "DS-2CD1T43G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1t43g3-liu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "wdr": "120 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1T43G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T43G3-LIU là camera IP thân trụ 4 MP, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T43G3-LIU là camera IP thân trụ 4 MP, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0032",
+      "model": "DS-2CD1123G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-dome-2mp-hikvision-ds-2cd1123g3-li.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.8 mm",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1123G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1123G3-LIU là camera IP bán cầu (dome) 2 MP, ống kính 2.8 mm, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1123G3-LIU là camera IP bán cầu (dome) 2 MP, ống kính 2.8 mm, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0033",
+      "model": "DS-2CD1B47G3-LIUF/LSRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1b47g3-liuf-lsrb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "ir_distance_m": "50",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1B47G3-LIUF-LSRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1B47G3-LIUF/LSRB là camera IP thân trụ 4 MP, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1B47G3-LIUF/LSRB là camera IP thân trụ 4 MP, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440).",
+            "Quan sát ban đêm: hồng ngoại đến 50 m, ánh sáng trắng đến 50 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp loa.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0034",
+      "model": "DS-2CD1027G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1027g3-liuf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1027G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1027G3-LIUF là camera IP thân trụ 2 MP, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1027G3-LIUF là camera IP thân trụ 2 MP, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0035",
+      "model": "DS-2CD1127G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1127g3-liuf.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1127G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1127G3-LIUF là camera IP bán cầu (dome) 2 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1127G3-LIUF là camera IP bán cầu (dome) 2 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0036",
+      "model": "DS-2CD1327G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1327g3-liuf.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1327G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1327G3-LIUF là camera IP bán cầu (turret) 2 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1327G3-LIUF là camera IP bán cầu (turret) 2 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0037",
+      "model": "DS-2CD1T27G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1t27g3-liuf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1T27G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T27G3-LIUF là camera IP thân trụ 2 MP, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T27G3-LIUF là camera IP thân trụ 2 MP, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0038",
+      "model": "DS-2CD1T67G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-6mp-hikvision-ds-2cd1t67g3-liuf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "6",
+        "ir_distance_m": "50",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1T67G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T67G3-LIUF là camera IP thân trụ 6 MP, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T67G3-LIUF là camera IP thân trụ 6 MP, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 6 MP (3200 × 1800).",
+            "Quan sát ban đêm: hồng ngoại đến 50 m, ánh sáng trắng đến 50 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0039",
+      "model": "DS-2CD1367G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-6mp-hikvision-ds-2cd1367g3-liuf.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "6",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1367G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1367G3-LIUF là camera IP bán cầu (turret) 6 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1367G3-LIUF là camera IP bán cầu (turret) 6 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 6 MP (3200 × 1800).",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0040",
+      "model": "DS-2CD1347G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1347g3-liuf.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1347G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1347G3-LIUF là camera IP bán cầu (turret) 4 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1347G3-LIUF là camera IP bán cầu (turret) 4 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440).",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0041",
+      "model": "DS-2CD1047G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1047g3-liuf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1047G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1047G3-LIUF là camera IP thân trụ 4 MP, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1047G3-LIUF là camera IP thân trụ 4 MP, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440).",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp loa.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0042",
+      "model": "DS-2CD1147G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1147g3-liuf.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "ir_distance_m": "30",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1147G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1147G3-LIUF là camera IP bán cầu (dome) 4 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1147G3-LIUF là camera IP bán cầu (dome) 4 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440).",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0043",
+      "model": "DS-2CD1T47G3-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1t47g3-liuf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1T47G3-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T47G3-LIUF là camera IP thân trụ 4 MP, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T47G3-LIUF là camera IP thân trụ 4 MP, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440).",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0044",
+      "model": "DS-2CD1B67G3-LIUF/LSRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-6mp-hikvision-ds-2cd1b67g3-liuf-lsrb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "6",
+        "ir_distance_m": "50",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1B67G3-LIUF-LSRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1B67G3-LIUF/LSRB là camera IP thân trụ 6 MP, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1B67G3-LIUF/LSRB là camera IP thân trụ 6 MP, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 6 MP (3200 × 1800).",
+            "Quan sát ban đêm: hồng ngoại đến 50 m, ánh sáng trắng đến 50 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp loa.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0045",
+      "model": "DS-2CD1043G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1043g3-liu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "wdr": "120 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1043G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1043G3-LIU là camera IP thân trụ 4 MP, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1043G3-LIU là camera IP thân trụ 4 MP, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0046",
+      "model": "DS-2CD1143G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1143g3-liu.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "wdr": "120 dB",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1143G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1143G3-LIU là camera IP bán cầu (dome) 4 MP, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1143G3-LIU là camera IP bán cầu (dome) 4 MP, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0047",
+      "model": "DS-2CD1T23G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1t23g3-liu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1T23G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T23G3-LIU là camera IP thân trụ 2 MP, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T23G3-LIU là camera IP thân trụ 2 MP, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0048",
+      "model": "DS-2CD1023G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1023g3-liu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1023G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1023G3-LIU là camera IP thân trụ 2 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1023G3-LIU là camera IP thân trụ 2 MP, hồng ngoại và đèn trắng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0049",
+      "model": "DS-2CD1343G3-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd1343g3-liu.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1343G3-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1343G3-LIU là camera IP bán cầu (turret) 4 MP, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1343G3-LIU là camera IP bán cầu (turret) 4 MP, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520).",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0050",
+      "model": "DS-2CD2687G3-LIZS2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2687g3-lizs2uy-srb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "60",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2687G3-LIZS2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2687G3-LIZS2UY/SRB là camera IP thân trụ 8 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD2687G3-LIZS2UY/SRB là camera IP thân trụ 8 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP, cảm biến 1/1.8 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 60 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0051",
+      "model": "DS-2CD2647G3-LIZS2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2647g3-lizs2uy-srb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "60",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2647G3-LIZS2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2647G3-LIZS2UY/SRB là camera IP thân trụ 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD2647G3-LIZS2UY/SRB là camera IP thân trụ 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 60 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0052",
+      "model": "DS-2CD2187G3-LIS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvsion-ds-2cd2187g3-lis2uy.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2187G3-LIS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2187G3-LIS2UY là camera IP bán cầu (dome) 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2187G3-LIS2UY là camera IP bán cầu (dome) 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0053",
+      "model": "DS-2CD2147G3-LIS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2147g3-lis2uy.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2147G3-LIS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2147G3-LIS2UY là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2147G3-LIS2UY là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0054",
+      "model": "DS-2CD2T87G3-LIS2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2t87g3-lis2uy-srb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "60",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2T87G3-LIS2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2T87G3-LIS2UY/SRB là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2T87G3-LIS2UY/SRB là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 60 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0055",
+      "model": "DS-2CD2T47G3-LIS2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2t47g3-lis2uy-srb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "60",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2T47G3-LIS2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2T47G3-LIS2UY/SRB là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2T47G3-LIS2UY/SRB là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 60 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0056",
+      "model": "DS-2CD2387G3-LIS2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2387g3-lis2uy-srb.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2387G3-LIS2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2387G3-LIS2UY/SRB là camera IP bán cầu (turret) 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2387G3-LIS2UY/SRB là camera IP bán cầu (turret) 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0057",
+      "model": "DS-2CD2347G3-LIS2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2347g3-lis2uy-srb.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2347G3-LIS2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2347G3-LIS2UY/SRB là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2347G3-LIS2UY/SRB là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0058",
+      "model": "DS-2CD2087G3-LI2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2087g3-li2uy-srb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2087G3-LI2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2087G3-LI2UY/SRB là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2087G3-LI2UY/SRB là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0059",
+      "model": "DS-2CD2047G3-LI2UY/SRB",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2047g3-li2uy-srb.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2047G3-LI2UY-SRB.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2047G3-LI2UY/SRB là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2047G3-LI2UY/SRB là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0060",
+      "model": "DS-2CD2743G3-LIZS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2743g3-lizs2uy.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "40",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2743G3-LIZS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2743G3-LIZS2UY là camera IP bán cầu (dome) 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 40 m, WDR 130 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD2743G3-LIZS2UY là camera IP bán cầu (dome) 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 40 m, WDR 130 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/2.9 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0061",
+      "model": "DS-2CD2643G3-LIZS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2643g3-lizs2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "60",
+        "wdr": "130 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2643G3-LIZS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2643G3-LIZS2UY là camera IP thân trụ 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2643G3-LIZS2UY là camera IP thân trụ 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, WDR 130 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/2.9 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 60 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0062",
+      "model": "DS-2CD2623G3-LIZS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd2623g3-lizs2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "60",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2623G3-LIZS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2623G3-LIZS2UY là camera IP thân trụ 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2623G3-LIZS2UY là camera IP thân trụ 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại và đèn trắng đến 60 m, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 60 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0063",
+      "model": "DS-2CD2343G3-LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2343g3-li2uy.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2343G3-LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2343G3-LI2UY là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2343G3-LI2UY là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/2.9 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m, ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0064",
+      "model": "DS-2CD2T83G3-4LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2t83g3-4li2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "80",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2T83G3-4LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2T83G3-4LI2UY là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 80 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2T83G3-4LI2UY là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 80 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 80 m, ánh sáng trắng đến 80 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0065",
+      "model": "DS-2CD2T43G3-4LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2t43g3-4li2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "80",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2T43G3-4LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2T43G3-4LI2UY là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 80 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2T43G3-4LI2UY là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 80 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/2.9 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 80 m, ánh sáng trắng đến 80 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0066",
+      "model": "DS-2CD2T23G3-4LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd2t23g3-4li2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "80",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2T23G3-4LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2T23G3-4LI2UY là camera IP thân trụ 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 80 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2T23G3-4LI2UY là camera IP thân trụ 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 80 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 80 m, ánh sáng trắng đến 80 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0067",
+      "model": "DS-2CD2183G3-LIS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2183g3-lis2uy.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2183G3-LIS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2183G3-LIS2UY là camera IP bán cầu (dome) 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2183G3-LIS2UY là camera IP bán cầu (dome) 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0068",
+      "model": "DS-2CD2143G3-LIS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2143g3-lis2uy.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2143G3-LIS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2143G3-LIS2UY là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2143G3-LIS2UY là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/2.9 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0069",
+      "model": "DS-2CD2123G3-LIS2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd2123g3-lis2uy.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2123G3-LIS2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2123G3-LIS2UY là camera IP bán cầu (dome) 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2123G3-LIS2UY là camera IP bán cầu (dome) 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0070",
+      "model": "DS-2CD2083G3-LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-8mp-hikvision-ds-2cd2083g3-li2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2083G3-LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2083G3-LI2UY là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2083G3-LI2UY là camera IP thân trụ 8 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0071",
+      "model": "DS-2CD2043G3-LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2cd2043g3-li2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2043G3-LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2043G3-LI2UY là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2043G3-LI2UY là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/2.9 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0072",
+      "model": "DS-2CD2023G3-LI2UY",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd2023g3-li2uy.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2CD2023G3-LI2UY.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2023G3-LI2UY là camera IP thân trụ 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2023G3-LI2UY là camera IP thân trụ 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại và đèn trắng đến 40 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0073",
+      "model": "DS-2DE7A825IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ptz-8mp-hikvision-ds-2de7a825iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "8",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2DE7A825IWG1-E.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE7A825IWG1-E là camera IP quay quét PTZ 8 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE7A825IWG1-E là camera IP quay quét PTZ 8 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/1.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0074",
+      "model": "DS-2DE7A432IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ptz-4mp-hikvision-ds-2de7a432iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "5.5–176 mm, zoom quang 32x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2DE7A432IWG1-E-.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE7A432IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 32x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE7A432IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 32x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.5 inch.",
+            "Ống kính 5.5–176 mm, zoom quang 32x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0075",
+      "model": "DS-2DE7A425IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ptz-4mp-hikvision-ds-2de7a425iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2DE7A425IWG1-E-.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE7A425IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE7A425IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0076",
+      "model": "DS-2DE7A225IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ptz-2mp-hikvision-ds-2de7a225iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2DE7A225IWG1-E.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE7A225IWG1-E là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE7A225IWG1-E là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0077",
+      "model": "DS-2DE7A232IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2de7a232iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–153.6 mm, zoom quang 32x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265",
+        "protection_rating": "IP67, IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2DE7A232IWG1-E.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE7A232IWG1-E là camera IP quay quét PTZ 2 MP, zoom quang 32x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE7A232IWG1-E là camera IP quay quét PTZ 2 MP, zoom quang 32x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–153.6 mm, zoom quang 32x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0078",
+      "model": "DS-2DE4225IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ptz-speed-dome-2mp-hikvision-ds-2de4225iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "100",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2DE4225IWG1-E.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4225IWG1-E là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 100 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2DE4225IWG1-E là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 100 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp loa.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0079",
+      "model": "DS-2DE5425IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-hikvision-ds-2de5425iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "zoom quang 25x",
+        "ir_distance_m": "150",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265, H.264",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2DE5425IWG1-E.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE5425IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 150 m, WDR 120 dB, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2DE5425IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 150 m, WDR 120 dB, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 150 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Chuẩn nén H.265+, H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0080",
+      "model": "DS-2DE4425IWG1-E",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip/camera-ip-speed-dome-4mp-hikvision-ds-2de4425iwg1-e.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "zoom quang 25x",
+        "ir_distance_m": "100",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2DE4425IWG1-E.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4425IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 100 m, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE4425IWG1-E là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 100 m, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm và loa."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0081",
+      "model": "DS-2CD2026G2-IU/SL",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx6-acusense-series/camera-ip-acusense-tru-2mp-hikvision-ds-2cd2026g2-iusl.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2026G2-IU_SL.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2026G2-IU/SL là camera IP thân trụ 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại đến 40 m, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2026G2-IU/SL là camera IP thân trụ 2 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại đến 40 m, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0082",
+      "model": "DS-2CD2723G2-IZS",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx3-easyip-2-0/camera-ip-series-2xx3-ds-2cd2723g2-izs.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2743G2-IZS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2723G2-IZS là camera IP bán cầu (dome) 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD2723G2-IZS là camera IP bán cầu (dome) 2 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0083",
+      "model": "DS-2CD2743G2-IZS",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx3-easyip-2-0/camera-ip-series-2xx3-ds-2cd2743g2-izs.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8–12 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2743G2-IZS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2743G2-IZS là camera IP bán cầu (dome) 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD2743G2-IZS là camera IP bán cầu (dome) 4 MP, ống kính 2.8–12 mm đa tiêu cự, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/3 inch.",
+            "Ống kính 2.8–12 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0084",
+      "model": "DS-2CD2343G2-IU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx3-easyip-2-0/camera-ip-series-2xx3-tich-hop-mic-3.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2343G2-IU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2343G2-IU là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2343G2-IU là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/3 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0085",
+      "model": "DS-2CD2123G2-IU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx3-easyip-2-0/camera-ip-series-2xx3-tich-hop-mic-ds-2cd2123g2-iu.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2143G2-IU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2123G2-IU là camera IP bán cầu (dome) 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2123G2-IU là camera IP bán cầu (dome) 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0086",
+      "model": "DS-2CD2143G2-IU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx3-easyip-2-0/camera-ip-series-2xx3-tich-hop-mic-ds-2cd2143g2-iu.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2143G2-IU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2143G2-IU là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2143G2-IU là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/3 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0087",
+      "model": "DS-2CD2043G2-IU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx3-easyip-2-0/camera-ip-series-2xx3-tich-hop-mic.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4/6 mm",
+        "ir_distance_m": "40",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD2043G2-IU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD2043G2-IU là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD2043G2-IU là camera IP thân trụ 4 MP, ống kính 2.8 / 4 / 6 mm, hồng ngoại đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/3 inch.",
+            "Ống kính 2.8 / 4 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0088",
+      "model": "DS-2CE10DF0T-PF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/camera-hinh-tru-co-mau-ban-dem-2mp-ds-2ce10df0t-pf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "wdr": "DWDR (WDR số)"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/11/DS-2CE10DF0T-PF.png"
+      ],
+      "short_description": "Hikvision DS-2CE10DF0T-PF là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 20 m.",
+      "full_description": [
+        "Hikvision DS-2CE10DF0T-PF là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 20 m. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0089",
+      "model": "DS-2CE72DF0T-F",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/camera-hdtvi-colorvu-2mp-ban-cau-hikvision-ds-2ce72df0t-f.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/04/DS-2CE72DF0T-F.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE72DF0T-F là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE72DF0T-F là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 40 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0090",
+      "model": "DS-2CE70DF0T-MF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce70df0t-mf.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CE70DF0T-MF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE70DF0T-MF là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 20 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE70DF0T-MF là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 20 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0091",
+      "model": "DS-2CE12DF0T-F",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce12df0t-f.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CE12DF0T-F.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE12DF0T-F là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE12DF0T-F là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 40 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0092",
+      "model": "DS-2CE10DF0T-F",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce10df0t-f.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CE10DF0T-F.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE10DF0T-F là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 20 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE10DF0T-F là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 20 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0093",
+      "model": "DS-2CE16D0T-LFS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-2mp-hikvision-tich-hop-mic-2mp-ds-2ce17d0t-lfs.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "40",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2022/06/DS-2CE17D0T-LFS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE16D0T-LFS là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại và đèn trắng đến 40 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE16D0T-LFS là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại và đèn trắng đến 40 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0094",
+      "model": "DS-2CE17D0T-LFS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-hikvision-2mp-ds-2ce17d0t-lfs.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "40",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2022/06/DS-2CE17D0T-LFS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE17D0T-LFS là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại và đèn trắng đến 40 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE17D0T-LFS là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại và đèn trắng đến 40 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Quan sát ban đêm: hồng ngoại đến 40 m, ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0095",
+      "model": "DS-2CE78D0T-IT3FS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-dome-4-1-hong-ngoai-2-0-megapixel-hikvision-ds-2ce78d0t-it3fs.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/6 mm",
+        "ir_distance_m": "40",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/04/DS-2CE78D0T-IT3FS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE78D0T-IT3FS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 6 mm, hồng ngoại đến 40 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE78D0T-IT3FS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 6 mm, hồng ngoại đến 40 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0096",
+      "model": "DS-2CE16D0T-ITFS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-hdtvi-2mp-co-mic-hikvision-ds-2ce16d0t-itfs.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/04/DS-2CE16D0T-ITFS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE16D0T-ITFS là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE16D0T-ITFS là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0097",
+      "model": "DS-2CE76D0T-ITPFS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/thong-ki-thuat-camera-ds-2ce76d0t-itpfs.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "ir_distance_m": "30",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/04/DS-2CE76D0T-ITPFS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE76D0T-ITPFS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE76D0T-ITPFS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0098",
+      "model": "DS-2CE72DF3T-FS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce72df3t-fs-2-mp-colorvu-audio-fixed-turret-camera.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6 mm",
+        "wdr": "130 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/08/DS-2CE70DF3T-PFS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE72DF3T-FS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE72DF3T-FS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0099",
+      "model": "DS-2CE70DF3T-PFS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce70df3t-pfs-2-mp-colorvu-indoor-audio-fixed-turret-camera.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6 mm",
+        "wdr": "Có",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/08/DS-2CE70DF3T-PFS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE70DF3T-PFS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 20 m, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE70DF3T-PFS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 20 m, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Tích hợp micro thu âm.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0100",
+      "model": "DS-2CE70DF3T-MFS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce70df3t-mfs.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6 mm",
+        "wdr": "130 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/08/DS-2CE70DF3T-MFS_audio.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE70DF3T-MFS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 20 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE70DF3T-MFS là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 20 m, WDR 130 dB, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0101",
+      "model": "DS-2CE12DF3T-FS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce12df3t-fs.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "wdr": "130 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/08/DS-2CE12DF3T-FS_0808.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE12DF3T-FS là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE12DF3T-FS là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, đèn trợ sáng đến 40 m, WDR 130 dB, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0102",
+      "model": "DS-2CE10DF3T-FS",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-colorvu/ds-2ce10df3t-fs-2-mp-colorvu-audio-fixed-mini-bullet-camera.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6 mm",
+        "wdr": "130 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/08/DS-2CE10DF3T-FS.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE10DF3T-FS là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 20 m, WDR 130 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CE10DF3T-FS là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 mm, đèn trợ sáng đến 20 m, WDR 130 dB, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 130 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0103",
+      "model": "DS-2CD1121G2H-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ban-cau-2mp-hikvision-ds-2cd1121g2h-liu.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "compression": "H.265+",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/12/DS-2CD1121G2H-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1121G2H-LIU là camera IP bán cầu (dome) 2 MP, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1121G2H-LIU là camera IP bán cầu (dome) 2 MP, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0104",
+      "model": "DS-2CD1021G2H-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-hikvision-ds-2cd1021g2h-liu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "20",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/12/DS-2CD1021G2H-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1021G2H-LIU là camera IP thân trụ 2 MP, hồng ngoại đến 20 m, đèn trợ sáng đến 15 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1021G2H-LIU là camera IP thân trụ 2 MP, hồng ngoại đến 20 m, đèn trợ sáng đến 15 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Quan sát ban đêm: hồng ngoại đến 20 m, ánh sáng trắng đến 15 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0105",
+      "model": "DS-2CD1T21G2-LIU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-2mp-than-tru-hikvision-ds-2cd1t21g2-liu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "50",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/12/DS-2CD1T21G2-LIU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T21G2-LIU là camera IP thân trụ 2 MP, hồng ngoại đến 50 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T21G2-LIU là camera IP thân trụ 2 MP, hồng ngoại đến 50 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0106",
+      "model": "DS-2CD1T47G2H-LIUF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-4mp-than-tru-hikvision-ds-2cd1t47g2h-liuf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "50",
+        "compression": "H.265+, H.265, H.264",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/10/DS-2CD1T47G2H-LIUF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1T47G2H-LIUF là camera IP thân trụ 4 MP, ống kính 2.8 / 4 mm, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2CD1T47G2H-LIUF là camera IP thân trụ 4 MP, ống kính 2.8 / 4 mm, hồng ngoại và đèn trắng đến 50 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440).",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m, ánh sáng trắng đến 50 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0107",
+      "model": "DS-2CD1023G0-IU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/camera-ip-2mp-hikvision-ds-2cd1023g0-iu.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP66"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD1023G0E-ID.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1023G0-IU là camera IP thân trụ 2 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66.",
+      "full_description": [
+        "Hikvision DS-2CD1023G0-IU là camera IP thân trụ 2 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0108",
+      "model": "DS-2CD1323G0-IU",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/camera-ip-dome-2mp-hikvision-ds-2cd1323g0-iu.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP66"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD1323G0-IU.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1323G0-IU là camera IP bán cầu (turret) 2 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66.",
+      "full_description": [
+        "Hikvision DS-2CD1323G0-IU là camera IP bán cầu (turret) 2 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0109",
+      "model": "DS-2CD1323G0E-IF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/camera-ip-hong-ngoai-2-0-megapixel-hikvision-ds-2cd1323g0e.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD1323G0E-ID.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1323G0E-IF là camera IP bán cầu (turret) 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1323G0E-IF là camera IP bán cầu (turret) 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0110",
+      "model": "DS-2CD1123G0E-IF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/camera-ip-hong-ngoai-2-0-megapixel-hikvision-ds-2cd1123g0e.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD1123G0E-ID.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1123G0E-IF là camera IP bán cầu (dome) 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD1123G0E-IF là camera IP bán cầu (dome) 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0111",
+      "model": "DS-2CD1023G0E-IF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/camera-ip-2-megapixel-hikvision-ds-2cd1023g0e.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 128 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/03/DS-2CD1023G0E-ID.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1023G0E-IF là camera IP thân trụ 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1023G0E-IF là camera IP thân trụ 2 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 128 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0112",
+      "model": "DS-2CD1343G0E-IF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/ds-2cd1343g0e-if.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "compression": "H.265+, H.265, H.264",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/02/DS-2CD1343G0E-IF-1.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1343G0E-IF là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1343G0E-IF là camera IP bán cầu (turret) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chuẩn nén H.265+, H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0113",
+      "model": "DS-2CD1143G0E-IF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/ds-2cd1143g0e-if.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "4",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "compression": "H.265+, H.265, H.264",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/02/DS-2CD1143G0E-IF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1143G0E-IF là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67/IK10.",
+      "full_description": [
+        "Hikvision DS-2CD1143G0E-IF là camera IP bán cầu (dome) 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chuẩn nén H.265+, H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0114",
+      "model": "DS-2CD1043G0E-IF",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-1xx1-series/ds-2cd1043g0e-if.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.8/4 mm",
+        "ir_distance_m": "30",
+        "compression": "H.265+, H.265, H.264",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2020/02/DS-2CD1043G0E-IF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CD1043G0E-IF là camera IP thân trụ 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CD1043G0E-IF là camera IP thân trụ 4 MP, ống kính 2.8 / 4 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 2.8 / 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chuẩn nén H.265+, H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0115",
+      "model": "DS-2DE2A404IW-DE3/W",
+      "official_url": "https://hikvision.vn/san-pham/camera-ip-2/camera-ip-2xx1-easyip-1-0/camera-ip-ptz-hikvision-ds-2de2a404iw-de3-w.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "2.8–12 mm, zoom quang 4x",
+        "ir_distance_m": "20",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265, H.264",
+        "protection_rating": "IK10",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2026/11/DS-2DE2A404IW-DE3-W.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE2A404IW-DE3/W là camera IP Wi-Fi quay quét PTZ 4 MP, zoom quang 4x, hồng ngoại đến 20 m, WDR 120 dB, chuẩn IK10, tích hợp micro.",
+      "full_description": [
+        "Hikvision DS-2DE2A404IW-DE3/W là camera IP Wi-Fi quay quét PTZ 4 MP, zoom quang 4x, hồng ngoại đến 20 m, WDR 120 dB, chuẩn IK10, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 2.8–12 mm, zoom quang 4x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 20 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, H.265, H.264, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IK10, chống va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0116",
+      "model": "DS-2DE4A215IW-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4a215iw-de-2mp-15x-network-ir-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 15x",
+        "ir_distance_m": "50",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/04/DS-2DE4A425IW.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4A215IW-DE là camera IP quay quét PTZ 2 MP, zoom quang 15x, hồng ngoại đến 50 m, WDR 120 dB.",
+      "full_description": [
+        "Hikvision DS-2DE4A215IW-DE là camera IP quay quét PTZ 2 MP, zoom quang 15x, hồng ngoại đến 50 m, WDR 120 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 15x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0117",
+      "model": "DS-2DE4215IW-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4215iw-de-2mp-15x-network-ir-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 15x",
+        "ir_distance_m": "100",
+        "wdr": "Có",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/DS-2DE4425IW-DE-1.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4215IW-DE là camera IP quay quét PTZ 2 MP, zoom quang 15x, hồng ngoại đến 100 m.",
+      "full_description": [
+        "Hikvision DS-2DE4215IW-DE là camera IP quay quét PTZ 2 MP, zoom quang 15x, hồng ngoại đến 100 m.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 15x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0118",
+      "model": "DS-2DE4415IW-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4415iw-de-4mp-15x-network-ir-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "zoom quang 15x",
+        "ir_distance_m": "100",
+        "wdr": "Có",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/DS-2DE4425IW-DE-1.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4415IW-DE là camera IP quay quét PTZ 4 MP, zoom quang 15x, hồng ngoại đến 100 m.",
+      "full_description": [
+        "Hikvision DS-2DE4415IW-DE là camera IP quay quét PTZ 4 MP, zoom quang 15x, hồng ngoại đến 100 m.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.5 inch.",
+            "Ống kính zoom quang 15x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0119",
+      "model": "DS-2DE4425IW-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4425iw-de-4mp-25x-network-ir-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "zoom quang 25x",
+        "ir_distance_m": "100",
+        "wdr": "Có",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/DS-2DE4425IW-DE.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4425IW-DE là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 100 m.",
+      "full_description": [
+        "Hikvision DS-2DE4425IW-DE là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 100 m.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.5 inch.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0120",
+      "model": "DS-2DE4425W-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4425w-deb-4mp-25x-network-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "zoom quang 25x",
+        "wdr": "Có",
+        "compression": "H.265+, H.265",
+        "protection_rating": "IP66"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/ds_2de4225w_de.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4425W-DE là camera IP quay quét PTZ 4 MP, zoom quang 25x, chuẩn IP66.",
+      "full_description": [
+        "Hikvision DS-2DE4425W-DE là camera IP quay quét PTZ 4 MP, zoom quang 25x, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.5 inch.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0121",
+      "model": "DS-2DE4225W-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4225w-de-2mp-25x-network-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 25x",
+        "wdr": "Có",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/ds_2de4225w_de.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4225W-DE là camera IP quay quét PTZ 2 MP, zoom quang 25x.",
+      "full_description": [
+        "Hikvision DS-2DE4225W-DE là camera IP quay quét PTZ 2 MP, zoom quang 25x.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0122",
+      "model": "DS-2DE5225IW-AE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de5225iw-ae2mp-25x-network-ir-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 25x",
+        "ir_distance_m": "150",
+        "wdr": "Có",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/DS-2DE5425IW-AE-B.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE5225IW-AE là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 150 m.",
+      "full_description": [
+        "Hikvision DS-2DE5225IW-AE là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 150 m.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 150 m.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 24 VAC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0123",
+      "model": "DS-2DE4A225IW-DE",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-ptz-pro-series/ds-2de4a225iw-de-camera-speed-dome-ip.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 25x",
+        "ir_distance_m": "50",
+        "wdr": "120 dB",
+        "compression": "H.265+, H.265"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/07/ds-2de4a220iw-de_pic.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE4A225IW-DE là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 50 m, WDR 120 dB.",
+      "full_description": [
+        "Hikvision DS-2DE4A225IW-DE là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 50 m, WDR 120 dB.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Chuẩn nén H.265+, H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0124",
+      "model": "DS-2DE2204IW",
+      "official_url": "https://hikvision.vn/san-pham/camera-ptz-2/camera-ip-mini-ptz/ds-2de2204iw-2-0-mp-network-ir-mini-ptz-camera.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 4x",
+        "ir_distance_m": "20",
+        "wdr": "DWDR (WDR số)"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2019/04/DS-2DE2204IW.jpg"
+      ],
+      "short_description": "Hikvision DS-2DE2204IW là camera IP quay quét PTZ 2 MP, zoom quang 4x, hồng ngoại đến 20 m.",
+      "full_description": [
+        "Hikvision DS-2DE2204IW là camera IP quay quét PTZ 2 MP, zoom quang 4x, hồng ngoại đến 20 m.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080), cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 4x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 20 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0125",
+      "model": "DS-2CE16D0T-ITF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-hdtvi-2mp-hikvision-ds-2ce16d0t-itf.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/04/DS-2CE16D0T-ITF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE16D0T-ITF là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE16D0T-ITF là camera analog HD HDTVI thân trụ 2 MP, hồng ngoại đến 30 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0126",
+      "model": "DS-2CE76D3T-ITPF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-dome-4-1-hong-ngoai-2-0-megapixel-hikvision-ds-2ce76d3t-itpf.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2021/04/DS-2CE76D3T-ITPF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE76D3T-ITPF là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 6 mm, hồng ngoại đến 30 m, WDR 120 dB.",
+      "full_description": [
+        "Hikvision DS-2CE76D3T-ITPF là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 6 mm, hồng ngoại đến 30 m, WDR 120 dB. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0127",
+      "model": "DS-2CE5AD3T-VPIT3ZF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/ds-2ce5ad3t-vpit3zf-camera-hd-tvi-ban-cau-2mp-ngoai-troi.html",
+      "specs": {
+        "camera_form": "Dome",
+        "resolution_mp": "2",
+        "lens": "2.7–13.5 mm",
+        "ir_distance_m": "70",
+        "wdr": "Có",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2018/09/DS-2CE5AD3T-VPIT3ZF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE5AD3T-VPIT3ZF là camera analog HD HDTVI bán cầu (dome) 2 MP, ống kính 2.7–13.5 mm đa tiêu cự, hồng ngoại đến 70 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE5AD3T-VPIT3ZF là camera analog HD HDTVI bán cầu (dome) 2 MP, ống kính 2.7–13.5 mm đa tiêu cự, hồng ngoại đến 70 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.7–13.5 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 70 m.",
+            "Chống ngược sáng WDR.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, sảnh, cửa hàng, trường học và khách sạn, nơi cần thiết bị gọn và khó bị xoay lệch.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0128",
+      "model": "DS-2CE76D3T-ITMF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/ds-2ce76d3t-itmf.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2018/09/DS-2CE76D3T-ITMF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE76D3T-ITMF là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE76D3T-ITMF là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0129",
+      "model": "DS-2CE78D3T-IT3F",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/ds-2ce78d3t-it3f.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6/8/12 mm",
+        "ir_distance_m": "50",
+        "wdr": "120 dB",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2018/09/DS-2CE78D3T-IT3F.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE78D3T-IT3F là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 / 8 / 12 mm, hồng ngoại đến 50 m, WDR 120 dB, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE78D3T-IT3F là camera analog HD HDTVI bán cầu (turret) 2 MP, ống kính 2.8 / 3.6 / 6 / 8 / 12 mm, hồng ngoại đến 50 m, WDR 120 dB, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 / 8 / 12 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0130",
+      "model": "DS-2CE16D3T-IT3F",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/ds-2ce16d3t-it3f-camera-hd-tvi-tru-2mp-ngoai-troi.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6/8/12 mm",
+        "ir_distance_m": "50",
+        "wdr": "120 dB",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2018/09/DS-2CE16D3T-IT3F.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE16D3T-IT3F là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 / 8 / 12 mm, hồng ngoại đến 50 m, WDR 120 dB, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE16D3T-IT3F là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 / 8 / 12 mm, hồng ngoại đến 50 m, WDR 120 dB, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 / 8 / 12 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0131",
+      "model": "DS-2CE16D3T-ITF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/ds-2ce16d3t-itf-camera-hd-tvi-tru-2mp-ngoai-troi.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "120 dB",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2018/09/DS-2CE16D3T-ITPF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE16D3T-ITF là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE16D3T-ITF là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, WDR 120 dB, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP (1920 × 1080).",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0132",
+      "model": "DS-2CE16D3T-ITPF",
+      "official_url": "https://hikvision.vn/san-pham/camera-tubo-hd/camera-turbo-hd-2mp/camera-hd-tvi-tru-2mp-ngoai-troi.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "2.8/3.6/6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://hikvision.vn/wp-content/uploads/2018/09/DS-2CE16D3T-ITPF.jpg"
+      ],
+      "short_description": "Hikvision DS-2CE16D3T-ITPF là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Hikvision DS-2CE16D3T-ITPF là camera analog HD HDTVI thân trụ 2 MP, ống kính 2.8 / 3.6 / 6 mm, hồng ngoại đến 30 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP.",
+            "Ống kính 2.8 / 3.6 / 6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDTVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    }
+  ]
+}

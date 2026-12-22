@@ -1,0 +1,3178 @@
+{
+  "products": [
+    {
+      "code": "SATI-CAM-0133",
+      "model": "DH-IPC-HFW2449T-AS-IL",
+      "official_url": "https://dahua.vn/4mp-smart-dual-light-fixed-focal-bullet-wizsense-network-camera-pd150398.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "60",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2249t-as-il-1708487758.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2449T-AS-IL là camera IP thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 60 m, đèn trợ sáng đến 50 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2449T-AS-IL là camera IP thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 60 m, đèn trợ sáng đến 50 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 50 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0134",
+      "model": "DH-IPC-HFW2249T-AS-IL",
+      "official_url": "https://dahua.vn/2mp-smart-dual-light-fixed-focal-bullet-wizsense-network-camera-pd150397.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "ir_distance_m": "60",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2249t-as-il-1708487719.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2249T-AS-IL là camera IP thân trụ 2 MP, ống kính 3.6 mm, hồng ngoại đến 60 m, đèn trợ sáng đến 50 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2249T-AS-IL là camera IP thân trụ 2 MP, ống kính 3.6 mm, hồng ngoại đến 60 m, đèn trợ sáng đến 50 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m, ánh sáng trắng đến 50 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0135",
+      "model": "DH-IPC-HDW2449T-S-IL",
+      "official_url": "https://dahua.vn/4mp-smart-dual-illumination-fixed-focal-eyeball-wizsense-network-camera-pd150396.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/ipc-hdw2249t-s-il-1708487643.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2449T-S-IL là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2449T-S-IL là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0136",
+      "model": "DH-IPC-HDW2249T-S-IL",
+      "official_url": "https://dahua.vn/2mp-smart-dual-illumination-fixed-focal-eyeball-wizsense-network-camera-pd150395.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/ipc-hdw2249t-s-il-1708487601.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2249T-S-IL là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2249T-S-IL là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0137",
+      "model": "DH-IPC-HFW2449S-S-IL",
+      "official_url": "https://dahua.vn/4mp-smart-dual-illumination-fixed-focal-bullet-wizsense-network-camera-pd150394.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2249s-s-il-1708487382.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2449S-S-IL là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2449S-S-IL là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0138",
+      "model": "DH-IPC-HFW2249S-S-IL",
+      "official_url": "https://dahua.vn/2mp-smart-dual-illumination-fixed-focal-bullet-wizsense-network-camera-pd150393.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2249s-s-il-1708487302.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2249S-S-IL là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2249S-S-IL là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0139",
+      "model": "DH-IPC-HDW2449T-S-LED",
+      "official_url": "https://dahua.vn/4mp-full-color-fixed-focal-eyeball-wizsense-network-camera-pd150392.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/2249t-s-led-1708414218.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2449T-S-LED là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2449T-S-LED là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0140",
+      "model": "DH-IPC-HFW2449S-S-LED",
+      "official_url": "https://dahua.vn/4mp-full-color-fixed-focal-bullet-wizsense-network-camera-pd150391.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2249s-s-led-1708414147.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2449S-S-LED là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2449S-S-LED là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0141",
+      "model": "DH-IPC-HFW2249S-S-LED",
+      "official_url": "https://dahua.vn/2mp-full-color-fixed-focal-bullet-wizsense-network-camera-pd150390.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2249s-s-led-1708414119.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2249S-S-LED là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2249S-S-LED là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0142",
+      "model": "DH-IPC-HFW2439MP-AS-LED-B-S2",
+      "official_url": "https://dahua.vn/4mp-lite-full-color-fixed-focal-eyeball-network-camera-pd150388.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/2239m-1708413739.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2439MP-AS-LED-B-S2 là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2439MP-AS-LED-B-S2 là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0143",
+      "model": "DH-IPC-HDW2439TP-AS-LED-S2",
+      "official_url": "https://dahua.vn/4mp-lite-full-color-fixed-focal-bullet-network-camera-pd150387.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw2239tp-as-led-s2-1708413692.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2439TP-AS-LED-S2 là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2439TP-AS-LED-S2 là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0144",
+      "model": "DH-IPC-HFW2439SP-SA-LED-S2",
+      "official_url": "https://dahua.vn/4mp-lite-full-color-fixed-focal-bullet-network-camera-pd150386.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/10010433972347553242cropthumb-1708413657.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2439SP-SA-LED-S2 là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2439SP-SA-LED-S2 là camera IP thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0145",
+      "model": "DH-IPC-HDW2239TP-AS-LED-S2",
+      "official_url": "https://dahua.vn/2mp-lite-full-color-fixed-focal-eyeball-network-camera-pd150385.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw2239tp-as-led-s2-1708413534.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2239TP-AS-LED-S2 là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2239TP-AS-LED-S2 là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0146",
+      "model": "DH-IPC-HFW2239SP-SA-LED-S2",
+      "official_url": "https://dahua.vn/2mp-lite-full-color-fixed-focal-bullet-network-camera-pd150384.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/10010433972347553242cropthumb-1708413472.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2239SP-SA-LED-S2 là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2239SP-SA-LED-S2 là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0147",
+      "model": "DH-IPC-HFW2239MP-AS-LED-B-S2",
+      "official_url": "https://dahua.vn/2mp-lite-full-color-fixed-focal-bullet-network-camera-pd150383.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/2239m-1708413403.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2239MP-AS-LED-B-S2 là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2239MP-AS-LED-B-S2 là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0148",
+      "model": "DH-IPC-HDW1239T1-LED-S5",
+      "official_url": "https://dahua.vn/2mp-lite-full-color-fixed-focal-eyeball-netwok-camera-pd150381.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw1239t1-led-s5thumb-1708412926.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW1239T1-LED-S5 là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 15 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-IPC-HDW1239T1-LED-S5 là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 15 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 15 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0149",
+      "model": "DH-IPC-HFW1239S1-LED-S5",
+      "official_url": "https://dahua.vn/2mp-lite-full-color-fixed-focal-bullet-netwok-camera-pd150380.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/ipc-hfw1239s1-led-s4thumb-1708412875.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW1239S1-LED-S5 là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 15 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-IPC-HFW1239S1-LED-S5 là camera IP thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 15 m, chuẩn IP67.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 15 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0150",
+      "model": "DH-IPC-HFW2449M-S-B-PRO",
+      "official_url": "https://dahua.vn/camera-dh-ipc-hfw2449m-s-b-pro-pd150525.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3037/dh-ipc-hfw2449m-s-b-pro-768x768-1728956225-1728965784.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2449M-S-B-PRO là camera IP thân trụ 4 MP, ống kính 3.6 mm, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2449M-S-B-PRO là camera IP thân trụ 4 MP, ống kính 3.6 mm, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0151",
+      "model": "DH-IPC-HDW2449T-S-PRO",
+      "official_url": "https://dahua.vn/camera-dh-ipc-hdw2449t-s-pro-pd150523.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "2.8 mm",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3037/dh-ipc-hdw2449t-s-pro-768x768-1728956331-1728965496.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2449T-S-PRO là camera IP bán cầu (turret) 4 MP, ống kính 2.8 mm, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2449T-S-PRO là camera IP bán cầu (turret) 4 MP, ống kính 2.8 mm, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2688 × 1520), cảm biến 1/1.8 inch.",
+            "Ống kính 2.8 mm.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0152",
+      "model": "IPC-HFW2441T-AS",
+      "official_url": "https://dahua.vn/4mp-ir-vari-focal-bullet-wizsense-network-camera-pd150512.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "80",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/10010440153330801420cropthumb-1715845466.png"
+      ],
+      "short_description": "Dahua IPC-HFW2441T-AS là camera IP thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 80 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua IPC-HFW2441T-AS là camera IP thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 80 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 80 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0153",
+      "model": "IPC-HFW2841T-AS",
+      "official_url": "https://dahua.vn/8mp-ir-fixed-focal-bullet-wizsense-network-camera-pd150511.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/10010440153330801420cropthumb-1715844482.png"
+      ],
+      "short_description": "Dahua IPC-HFW2841T-AS là camera IP thân trụ 8 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua IPC-HFW2841T-AS là camera IP thân trụ 8 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0154",
+      "model": "DH-IPC-HFW2841T-ZS",
+      "official_url": "https://dahua.vn/8mp-ir-vari-focal-bullet-wizsense-network-camera-do-phan-giai-8mp-cam-bien-cmos-127-pd150379.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "2.7–13.5 mm",
+        "ir_distance_m": "60",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2841t-zs-1708412548.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2841T-ZS là camera IP thân trụ 8 MP, ống kính 2.7–13.5 mm đa tiêu cự, hồng ngoại đến 60 m, chuẩn IP67/IK10.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2841T-ZS là camera IP thân trụ 8 MP, ống kính 2.7–13.5 mm đa tiêu cự, hồng ngoại đến 60 m, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 2.7–13.5 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0155",
+      "model": "DH-IPC-HDW2841T-S",
+      "official_url": "https://dahua.vn/8mp-ir-fixed-focal-eyeball-wizsense-network-camera-pd150378.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "8",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw2241t-s-1708412428.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2841T-S là camera IP bán cầu (turret) 8 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2841T-S là camera IP bán cầu (turret) 8 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0156",
+      "model": "DH-IPC-HFW2841S-S",
+      "official_url": "https://dahua.vn/8mp-ir-fixed-focal-bullet-wizsense-network-camera-pd150377.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "8",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/1-1708412372.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2841S-S là camera IP thân trụ 8 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2841S-S là camera IP thân trụ 8 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 8 MP (3840 × 2160), cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0157",
+      "model": "DH-IPC-HDW2541T-S",
+      "official_url": "https://dahua.vn/5mp-ir-fixed-focal-eyeball-wizsense-network-camera-pd150376.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw2241t-s-1708412339.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2541T-S là camera IP bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2541T-S là camera IP bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0158",
+      "model": "DH-IPC-HFW2441T-ZS",
+      "official_url": "https://dahua.vn/4mp-ir-vari-focal-bullet-wizsense-network-camera-pd150374.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "2.7–13.5 mm",
+        "ir_distance_m": "60",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hfw2441t-zs-1708412009.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2441T-ZS là camera IP thân trụ 4 MP, ống kính 2.7–13.5 mm đa tiêu cự, hồng ngoại đến 60 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2441T-ZS là camera IP thân trụ 4 MP, ống kính 2.7–13.5 mm đa tiêu cự, hồng ngoại đến 60 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 2.7–13.5 mm đa tiêu cự, điều chỉnh được góc quan sát theo vị trí lắp.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0159",
+      "model": "DH-IPC-HDW2441T-S",
+      "official_url": "https://dahua.vn/4mp-ir-vari-focal-eyeball-wizsense-network-camera-pd150373.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw2241t-s-1708411933.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2441T-S là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2441T-S là camera IP bán cầu (turret) 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0160",
+      "model": "DH-IPC-HDW2241T-S",
+      "official_url": "https://dahua.vn/2mp-ir-vari-focal-eyeball-wizsense-network-camera-pd150372.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-ipc-hdw2241t-s-1708411886.png"
+      ],
+      "short_description": "Dahua DH-IPC-HDW2241T-S là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HDW2241T-S là camera IP bán cầu (turret) 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0161",
+      "model": "DH-IPC-HFW2441S-S",
+      "official_url": "https://dahua.vn/4mp-ir-fixed-focal-bullet-wizsense-network-camera-pd150371.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/1-1708411743.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2441S-S là camera IP thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2441S-S là camera IP thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.9 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0162",
+      "model": "DH-IPC-HFW2241S-S",
+      "official_url": "https://dahua.vn/2mp-ir-fixed-focal-bullet-wizsense-network-camera-pd150370.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "Có",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/1-1708411711.png"
+      ],
+      "short_description": "Dahua DH-IPC-HFW2241S-S là camera IP thân trụ 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-IPC-HFW2241S-S là camera IP thân trụ 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Chống ngược sáng WDR.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0163",
+      "model": "H4AE",
+      "official_url": "https://dahua.vn/4mp-indoor-fixed-focal-wi-fi-network-pt-camera-pd150408.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "10",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/h2ae-1708491299.png"
+      ],
+      "short_description": "Dahua H4AE là camera IP Wi-Fi quay quét PTZ 4 MP, ống kính 3.6 mm, hồng ngoại đến 10 m, tích hợp micro.",
+      "full_description": [
+        "Dahua H4AE là camera IP Wi-Fi quay quét PTZ 4 MP, ống kính 3.6 mm, hồng ngoại đến 10 m, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/3.2 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 10 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0164",
+      "model": "H2AE",
+      "official_url": "https://dahua.vn/2mp-indoor-fixed-focal-wi-fi-network-pt-camera-pd150407.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "ir_distance_m": "10",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/h2ae-1708491263.png"
+      ],
+      "short_description": "Dahua H2AE là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 3.6 mm, hồng ngoại đến 10 m, tích hợp micro.",
+      "full_description": [
+        "Dahua H2AE là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 3.6 mm, hồng ngoại đến 10 m, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/3.2 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 10 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0165",
+      "model": "H4C",
+      "official_url": "https://dahua.vn/4mp-indoor-fixed-focal-wi-fi-network-pt-camera-pd150406.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "4 mm",
+        "ir_distance_m": "15",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/h2c-1708491157.png"
+      ],
+      "short_description": "Dahua H4C là camera IP Wi-Fi quay quét PTZ 4 MP, ống kính 4 mm, hồng ngoại đến 15 m, tích hợp micro.",
+      "full_description": [
+        "Dahua H4C là camera IP Wi-Fi quay quét PTZ 4 MP, ống kính 4 mm, hồng ngoại đến 15 m, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 15 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0166",
+      "model": "H2C",
+      "official_url": "https://dahua.vn/2mp-indoor-fixed-focal-wi-fi-network-pt-camera-pd150405.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "ir_distance_m": "15",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/h2c-1708488473.png"
+      ],
+      "short_description": "Dahua H2C là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, hồng ngoại đến 15 m, tích hợp micro.",
+      "full_description": [
+        "Dahua H2C là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, hồng ngoại đến 15 m, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 15 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0167",
+      "model": "T4A-PV",
+      "official_url": "https://dahua.vn/4mp-smart-dual-light-active-deterrence-fixed-focal-wi-fi-eyeball-network-camera-pd150404.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/t2a-pv-1708488405.png"
+      ],
+      "short_description": "Dahua T4A-PV là camera IP Wi-Fi bán cầu (turret) 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua T4A-PV là camera IP Wi-Fi bán cầu (turret) 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0168",
+      "model": "T2A-PV",
+      "official_url": "https://dahua.vn/2mp-smart-dual-light-active-deterrence-fixed-focal-wi-fi-eyeball-network-camera-pd150403.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/t2a-pv-1708488374.png"
+      ],
+      "short_description": "Dahua T2A-PV là camera IP Wi-Fi bán cầu (turret) 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua T2A-PV là camera IP Wi-Fi bán cầu (turret) 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0169",
+      "model": "F4C-PV",
+      "official_url": "https://dahua.vn/4mp-smart-dual-light-active-deterrence-fixed-focal-wi-fi-bullet-network-camera-pd150402.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/f2c-led-1708488321.png"
+      ],
+      "short_description": "Dahua F4C-PV là camera IP Wi-Fi thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua F4C-PV là camera IP Wi-Fi thân trụ 4 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0170",
+      "model": "F2C-PV",
+      "official_url": "https://dahua.vn/2mp-smart-dual-light-active-deterrence-fixed-focal-wi-fi-bullet-network-camera-pd150401.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/f2c-led-1708488276.png"
+      ],
+      "short_description": "Dahua F2C-PV là camera IP Wi-Fi thân trụ 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua F2C-PV là camera IP Wi-Fi thân trụ 2 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0171",
+      "model": "F4C-LED",
+      "official_url": "https://dahua.vn/4mp-entry-full-color-fixed-focal-wi-fi-bullet-network-camera-pd150400.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "4",
+        "lens": "3.6 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/f2c-led-1708488231.png"
+      ],
+      "short_description": "Dahua F4C-LED là camera IP Wi-Fi thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua F4C-LED là camera IP Wi-Fi thân trụ 4 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP (2560 × 1440), cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0172",
+      "model": "F2C-LED",
+      "official_url": "https://dahua.vn/2mp-entry-full-color-fixed-focal-wi-fi-bullet-network-camera-pd150399.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "2",
+        "lens": "3.6 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265+",
+        "protection_rating": "IP67",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/f2c-led-1708488197.png"
+      ],
+      "short_description": "Dahua F2C-LED là camera IP Wi-Fi thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua F2C-LED là camera IP Wi-Fi thân trụ 2 MP, ống kính 3.6 mm, đèn trợ sáng đến 30 m, chuẩn IP67, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/3 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 30 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tích hợp micro thu âm.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0173",
+      "model": "DH-SD2A200HB-GN-A-PV-S2",
+      "official_url": "https://dahua.vn/dh-sd2a200hb-gn-a-pv-s2-pd150533.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/2970/sd2a200hb-gn-a-pv-s21thumb-1733453178.png"
+      ],
+      "short_description": "Dahua DH-SD2A200HB-GN-A-PV-S2 là camera IP quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD2A200HB-GN-A-PV-S2 là camera IP quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0174",
+      "model": "SD2A500NB-GNY-A-PV",
+      "official_url": "https://dahua.vn/sd2a500nb-gny-a-pv-pd150530.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "5",
+        "lens": "4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/2970/1001071550911121576341thumb-1732980341.png"
+      ],
+      "short_description": "Dahua SD2A500NB-GNY-A-PV là camera IP quay quét PTZ 5 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua SD2A500NB-GNY-A-PV là camera IP quay quét PTZ 5 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0175",
+      "model": "DH-SD3E405DB-GNY-A-PV1",
+      "official_url": "https://dahua.vn/4mp-5x-tioc-wizsense-network-ptz-camera-pd150444.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "2.7–13.5 mm, zoom quang 5x",
+        "ir_distance_m": "50",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP66",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/pv112thumb-1709090726.png"
+      ],
+      "short_description": "Dahua DH-SD3E405DB-GNY-A-PV1 là camera IP quay quét PTZ 4 MP, zoom quang 5x, hồng ngoại đến 50 m, WDR 120 dB, chuẩn IP66.",
+      "full_description": [
+        "Dahua DH-SD3E405DB-GNY-A-PV1 là camera IP quay quét PTZ 4 MP, zoom quang 5x, hồng ngoại đến 50 m, WDR 120 dB, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 2.7–13.5 mm, zoom quang 5x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 50 m.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Tích hợp loa.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0176",
+      "model": "DH-SD2A500HB-GN-A-PV-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-network-pt-camera-pd150443.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "5",
+        "lens": "4 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd2a200hb-gn-a-pv-s21thumb-1709090685.png"
+      ],
+      "short_description": "Dahua DH-SD2A500HB-GN-A-PV-S2 là camera IP quay quét PTZ 5 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD2A500HB-GN-A-PV-S2 là camera IP quay quét PTZ 5 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0177",
+      "model": "DH-SD2A500HB-GN-AW-PV-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-network-pt-camera-pd150442.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "5",
+        "lens": "4 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd2a200hb-gn-aw-pv-s21thumb-1709090651.png"
+      ],
+      "short_description": "Dahua DH-SD2A500HB-GN-AW-PV-S2 là camera IP Wi-Fi quay quét PTZ 5 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD2A500HB-GN-AW-PV-S2 là camera IP Wi-Fi quay quét PTZ 5 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0178",
+      "model": "DH-SD2A200HB-GN-AW-PV-S2",
+      "official_url": "https://dahua.vn/2mp-full-color-network-pt-camera-pd150441.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd2a200hb-gn-aw-pv-s21thumb-1709090614.png"
+      ],
+      "short_description": "Dahua DH-SD2A200HB-GN-AW-PV-S2 là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD2A200HB-GN-AW-PV-S2 là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0179",
+      "model": "DH-SD2A200-GN-AW-PV",
+      "official_url": "https://dahua.vn/2mp-ir-and-white-light-full-color-network-pt-camera-pd150440.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd2a1thumb-1709090549.png"
+      ],
+      "short_description": "Dahua DH-SD2A200-GN-AW-PV là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD2A200-GN-AW-PV là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0180",
+      "model": "DH-SD2A200-GN-A-PV",
+      "official_url": "https://dahua.vn/2mp-ir-and-white-light-full-color-network-pt-camera-pd150439.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "wdr": "DWDR (WDR số)",
+        "compression": "H.265",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/23thumb-1709090515.png"
+      ],
+      "short_description": "Dahua DH-SD2A200-GN-A-PV là camera IP quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD2A200-GN-A-PV là camera IP quay quét PTZ 2 MP, ống kính 4 mm, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Hỗ trợ hình ảnh có màu cả khi thiếu sáng.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm và loa.",
+            "Chuẩn nén H.265, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0181",
+      "model": "DH-SD3A205-GNP-PV",
+      "official_url": "https://dahua.vn/2mp-starlight-ir-active-deterrence-wizsense-network-ptz-camera-pd150438.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "2.7–13.5 mm, zoom quang 5x",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd3a205-gnr-pv-2thumbthumb-1709090447.png"
+      ],
+      "short_description": "Dahua DH-SD3A205-GNP-PV là camera IP quay quét PTZ 2 MP, zoom quang 5x, hồng ngoại đến 30 m, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD3A205-GNP-PV là camera IP quay quét PTZ 2 MP, zoom quang 5x, hồng ngoại đến 30 m, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 2.7–13.5 mm, zoom quang 5x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0182",
+      "model": "DH-SD3A200-GNP-W-PV",
+      "official_url": "https://dahua.vn/2mp-starlight-ir-active-deterrence-wizsense-network-ptz-camera-pd150437.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP66",
+        "audio": "yes",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/1thumb-11thumb-1709090391.png"
+      ],
+      "short_description": "Dahua DH-SD3A200-GNP-W-PV là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-SD3A200-GNP-W-PV là camera IP Wi-Fi quay quét PTZ 2 MP, ống kính 4 mm, hồng ngoại đến 30 m, chuẩn IP66, tích hợp micro.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Cảnh báo tại chỗ bằng đèn hoặc âm thanh khi có sự kiện.",
+            "Tích hợp micro thu âm.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại nhà ở, cửa hàng, văn phòng nhỏ cần quay quét từ xa và lắp đặt nhanh.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0183",
+      "model": "DH-SD5A225GB-HNR",
+      "official_url": "https://dahua.vn/2mp-25x-starlight-ir-wizsense-network-ptz-camera-pd150436.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "150",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd5a225xa-hnrthumb-1709090313.png"
+      ],
+      "short_description": "Dahua DH-SD5A225GB-HNR là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 150 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Dahua DH-SD5A225GB-HNR là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 150 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 150 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0184",
+      "model": "DH-SD5A225XA-HNR",
+      "official_url": "https://dahua.vn/2mp-25x-starlight-ir-wizsense-network-ptz-camera-pd150435.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "5.4–135 mm, zoom quang 25x",
+        "ir_distance_m": "150",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd5a225xa-hnrthumb-1709090273.png"
+      ],
+      "short_description": "Dahua DH-SD5A225XA-HNR là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 150 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Dahua DH-SD5A225XA-HNR là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 150 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 5.4–135 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 150 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 24 VAC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0185",
+      "model": "DH-SD49425GB-HNR",
+      "official_url": "https://dahua.vn/4mp-25x-starlight-ir-network-ptz-camera-pd150434.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "4",
+        "lens": "5–125 mm, zoom quang 25x",
+        "ir_distance_m": "100",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP66",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-sd49425gb-hnr-1709089981.png"
+      ],
+      "short_description": "Dahua DH-SD49425GB-HNR là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 100 m, WDR 120 dB, chuẩn IP66.",
+      "full_description": [
+        "Dahua DH-SD49425GB-HNR là camera IP quay quét PTZ 4 MP, zoom quang 25x, hồng ngoại đến 100 m, WDR 120 dB, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 4 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 5–125 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0186",
+      "model": "DH-SD6CE225DB-HNY",
+      "official_url": "https://dahua.vn/2mp-25x-startlight-ir-network-ptz-camera-pd150433.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "250",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/10010714597886831692cropthumb-1709089912.png"
+      ],
+      "short_description": "Dahua DH-SD6CE225DB-HNY là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 250 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Dahua DH-SD6CE225DB-HNY là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 250 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 250 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0187",
+      "model": "DH-SD49216DB-HNY",
+      "official_url": "https://dahua.vn/2mp-16-ordinary-ir-network-ptz-camera-pd150432.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "5–80 mm, zoom quang 16x",
+        "ir_distance_m": "100",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP66",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd1thumb-1709089744.png"
+      ],
+      "short_description": "Dahua DH-SD49216DB-HNY là camera IP quay quét PTZ 2 MP, zoom quang 16x, hồng ngoại đến 100 m, WDR 120 dB, chuẩn IP66.",
+      "full_description": [
+        "Dahua DH-SD49216DB-HNY là camera IP quay quét PTZ 2 MP, zoom quang 16x, hồng ngoại đến 100 m, WDR 120 dB, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 5–80 mm, zoom quang 16x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0188",
+      "model": "DH-SD49225DB-HNY",
+      "official_url": "https://dahua.vn/2mp-25-ordinary-ir-network-ptz-camera-pd150431.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "100",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP66",
+        "storage": "Thẻ nhớ microSD tối đa 512 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd1thumb-1709089706.png"
+      ],
+      "short_description": "Dahua DH-SD49225DB-HNY là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 100 m, WDR 120 dB, chuẩn IP66.",
+      "full_description": [
+        "Dahua DH-SD49225DB-HNY là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 100 m, WDR 120 dB, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 100 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân loại người và phương tiện, giảm báo động giả.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 512 GB.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0189",
+      "model": "DH-SD6CE230U-HNI",
+      "official_url": "https://dahua.vn/2mp-30x-starlight-ir-ptz-network-camera-pd150430.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.5–135 mm, zoom quang 30x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd6ce225u-hnithumb-1709089624.png"
+      ],
+      "short_description": "Dahua DH-SD6CE230U-HNI là camera IP quay quét PTZ 2 MP, zoom quang 30x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Dahua DH-SD6CE230U-HNI là camera IP quay quét PTZ 2 MP, zoom quang 30x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4.5–135 mm, zoom quang 30x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 24 VAC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0190",
+      "model": "DH-SD6CE225U-HNI",
+      "official_url": "https://dahua.vn/2mp-25x-starlight-ir-ptz-network-camera-pd150429.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "4.8–120 mm, zoom quang 25x",
+        "ir_distance_m": "200",
+        "wdr": "120 dB",
+        "compression": "H.265+",
+        "protection_rating": "IP67, IK10",
+        "storage": "Thẻ nhớ microSD tối đa 256 GB"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/sd6ce225u-hnithumb-1709089572.png"
+      ],
+      "short_description": "Dahua DH-SD6CE225U-HNI là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10.",
+      "full_description": [
+        "Dahua DH-SD6CE225U-HNI là camera IP quay quét PTZ 2 MP, zoom quang 25x, hồng ngoại đến 200 m, WDR 120 dB, chuẩn IP67/IK10.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 4.8–120 mm, zoom quang 25x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 200 m.",
+            "Chống ngược sáng WDR 120 dB.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Tự động bám theo đối tượng chuyển động.",
+            "Chuẩn nén H.265+, tiết kiệm băng thông và dung lượng lưu trữ.",
+            "Hỗ trợ thẻ nhớ microSD tối đa 256 GB.",
+            "Vỏ đạt chuẩn IP67/IK10, chống bụi, nước và va đập.",
+            "Nguồn cấp: 24 VAC hoặc PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0191",
+      "model": "SD1A203T-GN",
+      "official_url": "https://dahua.vn/2mp-3x-starlight-ir-ptz-network-camera-pd150222.html",
+      "specs": {
+        "camera_form": "PTZ",
+        "resolution_mp": "2",
+        "lens": "zoom quang 3x",
+        "ir_distance_m": "15",
+        "wdr": "Có",
+        "protection_rating": "IP66"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3031/1-1609121521.png"
+      ],
+      "short_description": "Dahua SD1A203T-GN là camera IP quay quét PTZ 2 MP, zoom quang 3x, hồng ngoại đến 15 m, chuẩn IP66.",
+      "full_description": [
+        "Dahua SD1A203T-GN là camera IP quay quét PTZ 2 MP, zoom quang 3x, hồng ngoại đến 15 m, chuẩn IP66.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 2 MP, cảm biến 1/2.8 inch.",
+            "Ống kính zoom quang 3x để quan sát chi tiết ở xa.",
+            "Quan sát ban đêm: hồng ngoại đến 15 m.",
+            "Chống ngược sáng WDR.",
+            "Phân tích thông minh: phát hiện xâm nhập, vượt hàng rào ảo.",
+            "Vỏ đạt chuẩn IP66, chống bụi và nước.",
+            "Nguồn cấp: PoE."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại khu vực rộng cần quan sát chủ động như sân bãi, kho, khuôn viên nhà máy, ngã tư nội bộ.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0192",
+      "model": "DH-HAC-HDW1509TLQP-LED-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-hdcvi-quick-to-install-eyeball-camera-pd150367.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hdw1509tlqp-a-led-s2-1708410808.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1509TLQP-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 20 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1509TLQP-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 20 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0193",
+      "model": "DH-HAC-HDW1509TLQP-A-LED-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-hdcvi-quick-to-install-eyeball-camera-pd150366.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hdw1509tlqp-a-led-s2-1708410779.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1509TLQP-A-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 20 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1509TLQP-A-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 20 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0194",
+      "model": "DH-HAC-HFW1509TLMP-A-LED-S2",
+      "official_url": "https://dahua.vn/5m-full-color-starlight-hdcvi-bullet-camera-pd150365.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "120 dB",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hfw1509tlmp-a-led-s2-1708410638.png"
+      ],
+      "short_description": "Dahua DH-HAC-HFW1509TLMP-A-LED-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HFW1509TLMP-A-LED-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, WDR 120 dB, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.8 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR 120 dB, phù hợp vị trí cửa ra vào, sảnh kính.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0195",
+      "model": "DH-HAC-HDW1509TP-A-LED-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-hdcvi-eyeball-camera-pd150364.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hdw1509tp-led-s2-1708410515.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1509TP-A-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1509TP-A-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0196",
+      "model": "DH-HAC-HFW1509TP-A-LED-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-hdcvi-bullet-camera-pd150363.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hfw1509tp-a-led-s2-1708410450.png"
+      ],
+      "short_description": "Dahua DH-HAC-HFW1509TP-A-LED-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 20 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HFW1509TP-A-LED-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 20 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 20 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0197",
+      "model": "DH-HAC-HDW1509TP-LED-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-hdcvi-eyeball-camera-pd150360.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/hac-hdw1509t-a-led1thumb-1708410169.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1509TP-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1509TP-LED-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0198",
+      "model": "DH-HAC-HFW1509TLMP-LED-S2",
+      "official_url": "https://dahua.vn/5mp-full-color-hdcvi-bullet-camera-pd150358.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "Có",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/hac-hfw1509tlm-a-ledthumb-1708409984.png"
+      ],
+      "short_description": "Dahua DH-HAC-HFW1509TLMP-LED-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-HAC-HFW1509TLMP-LED-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, đèn trợ sáng đến 40 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: ánh sáng trắng đến 40 m, giữ hình ảnh có màu khi thiếu sáng.",
+            "Chống ngược sáng WDR.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0199",
+      "model": "DH-HAC-HFW1500TLP-A-S2",
+      "official_url": "https://dahua.vn/5mp-starlight-hdcvi-ir-bullet-camera-pd150357.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "ir_distance_m": "80",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hfw1500tlp-s2-1708409896.png"
+      ],
+      "short_description": "Dahua DH-HAC-HFW1500TLP-A-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, hồng ngoại đến 80 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HFW1500TLP-A-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, hồng ngoại đến 80 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 80 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0200",
+      "model": "DH-HAC-HFW1500TLP-S2",
+      "official_url": "https://dahua.vn/5mp-starlight-hdcvi-ir-bullet-camera-pd150356.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "ir_distance_m": "40",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hfw1500tlp-s2-1708409860.png"
+      ],
+      "short_description": "Dahua DH-HAC-HFW1500TLP-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, hồng ngoại đến 40 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-HAC-HFW1500TLP-S2 là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, hồng ngoại đến 40 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 40 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0201",
+      "model": "DH-HAC-HDW1500TLQP-A-S2",
+      "official_url": "https://dahua.vn/5mp-starlight-hdcvi-quick-to-install-ir-eyeball-camera-pd150355.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hdw1500tlqp-a-s2-1708409799.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1500TLQP-A-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1500TLQP-A-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0202",
+      "model": "DH-HAC-HDW1500TMQP-A-S2",
+      "official_url": "https://dahua.vn/5mp-starlight-hdcvi-quick-to-install-ir-eyeball-camera-pd150354.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "ir_distance_m": "60",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hdw1500tlmqp-s2-1708409733.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1500TMQP-A-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 60 m, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1500TMQP-A-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 60 m, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 60 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0203",
+      "model": "DH-HAC-HDW1500TLMQP-S2",
+      "official_url": "https://dahua.vn/5mp-starlight-hdcvi-quick-to-install-ir-eyeball-camera-pd150353.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "ir_distance_m": "30",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/dh-hac-hdw1500tlmqp-s2-1708409703.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1500TLMQP-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1500TLMQP-S2 là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, hồng ngoại đến 30 m, chuẩn IP67. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Quan sát ban đêm: hồng ngoại đến 30 m.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục, chuyển đổi được các chuẩn TVI/AHD/CVI/CVBS."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0204",
+      "model": "DH-HAC-HFW1500TLMP-IL-A",
+      "official_url": "https://dahua.vn/5mp-smart-dual-light-hdcvi-fixed-focal-bullet-camera-pd150352.html",
+      "specs": {
+        "camera_form": "Bullet",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/hac-hfw1500tlm-il-a11thumb-1708409498.png"
+      ],
+      "short_description": "Dahua DH-HAC-HFW1500TLMP-IL-A là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HFW1500TLMP-IL-A là camera analog HD HDCVI thân trụ 5 MP, ống kính 3.6 mm, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại cổng ra vào, tường rào, bãi xe, nhà xưởng và hành lang dài.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-CAM-0205",
+      "model": "DH-HAC-HDW1500TP-IL-A",
+      "official_url": "https://dahua.vn/5mp-smart-dual-light-hdcvi-fixed-focal-eyeball-camera-pd150351.html",
+      "specs": {
+        "camera_form": "Turret",
+        "resolution_mp": "5",
+        "lens": "3.6 mm",
+        "wdr": "DWDR (WDR số)",
+        "protection_rating": "IP67",
+        "audio": "yes"
+      },
+      "images": [
+        "https://dahua.vn/mediacenter/media/images/2556/products/2556/3036/hac-hdw1500t-il-a1thumb-1708409453.png"
+      ],
+      "short_description": "Dahua DH-HAC-HDW1500TP-IL-A là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, chuẩn IP67, tích hợp micro.",
+      "full_description": [
+        "Dahua DH-HAC-HDW1500TP-IL-A là camera analog HD HDCVI bán cầu (turret) 5 MP, ống kính 3.6 mm, chuẩn IP67, tích hợp micro. Tín hiệu truyền qua cáp đồng trục, phù hợp nâng cấp hệ thống analog sẵn có.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Độ phân giải 5 MP, cảm biến 1/2.7 inch.",
+            "Ống kính 3.6 mm.",
+            "Đèn trợ sáng kép hồng ngoại và ánh sáng trắng, tự chuyển theo tình huống.",
+            "WDR số (DWDR) hỗ trợ cải thiện hình ảnh ngược sáng.",
+            "Tích hợp micro thu âm.",
+            "Vỏ đạt chuẩn IP67, chống bụi và nước.",
+            "Nguồn cấp: 12 VDC.",
+            "Tín hiệu HDCVI qua cáp đồng trục."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp đặt tại văn phòng, cửa hàng, nhà ở và khu vực có mái che, dễ chỉnh góc khi lắp trần hoặc tường.",
+        "SatiGroup tư vấn chọn ống kính, vị trí lắp, đầu ghi và dung lượng lưu trữ theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    }
+  ]
+}
