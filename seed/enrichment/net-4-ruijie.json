@@ -1,0 +1,549 @@
+{
+ "products": [
+  {
+   "code": "SATI-NET-0132",
+   "model": "RG-AP820-L(V3)",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/indoor-access-points/rg-ap820-l-v3",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "number_of_ports": "2",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x Gigabit RJ45, 1 x 2.5G SFP",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-27/3979206f20f24ab9b540974cf7212070.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-27/5b8b79f678e64c728901698884645146.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AP820-L(V3) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 2,976 Gbps, tối đa 256 thiết bị kết nối.",
+   "full_description": [
+    "Ruijie RG-AP820-L(V3) là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 2,976 Gbps, tối đa 256 thiết bị kết nối.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2,976 Gbps.",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 x Gigabit RJ45, 1 x 2.5G SFP.",
+      "Hai băng tần, mỗi băng tần 2x2 MIMO.",
+      "Vỏ đạt chuẩn IP41.",
+      "Công suất tiêu thụ tối đa 12,95 W, cấp nguồn PoE hoặc nguồn DC.",
+      "Nhiệt độ hoạt động -10°C đến 50°C.",
+      "Quản lý qua bộ điều khiển không dây hoặc Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng doanh nghiệp, trường học, bệnh viện và khách sạn cần mạng không dây ổn định.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0133",
+   "model": "RG-AP810-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/indoor-access-points/rg-ap810-l",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "number_of_ports": "1",
+    "port_speed": "1G",
+    "uplink": "1 x Gigabit RJ45",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-28/4ee24b6707b04e40b298d4d085441bfb.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-01-24/3881a31c3e4941638e2d70351cc320b4.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AP810-L là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,775 Gbps, tối đa 256 thiết bị kết nối.",
+   "full_description": [
+    "Ruijie RG-AP810-L là bộ phát Wi-Fi 6 trong nhà, tốc độ tổng 1,775 Gbps, tối đa 256 thiết bị kết nối.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 1,775 Gbps.",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 x Gigabit RJ45.",
+      "Hai băng tần, mỗi băng tần 2x2 MIMO.",
+      "Công suất tiêu thụ tối đa 12,95 W, cấp nguồn PoE hoặc nguồn DC.",
+      "Nhiệt độ hoạt động -10°C đến 50°C.",
+      "Quản lý qua bộ điều khiển không dây hoặc Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng doanh nghiệp, trường học, bệnh viện và khách sạn cần mạng không dây ổn định.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0134",
+   "model": "RG-AP880-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/indoor-access-points/rg-ap880-l",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6E",
+    "concurrent_users": "1536",
+    "number_of_ports": "3",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 5G RJ45, 1 x 5G SFP/RJ45 combo, 1 x Gigabit RJ45",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-22/0ac5da00d67b49babf13b5f83326bab7.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-22/06e96e1d9f48461f859514441cd59970.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-22/e0247d179c8243108a951a02a70b3355.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AP880-L là bộ phát Wi-Fi 6E trong nhà, tốc độ tổng 7,78 Gbps, tối đa 1536 thiết bị kết nối.",
+   "full_description": [
+    "Ruijie RG-AP880-L là bộ phát Wi-Fi 6E trong nhà, tốc độ tổng 7,78 Gbps, tối đa 1536 thiết bị kết nối.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6E, tổng tốc độ lý thuyết 7,78 Gbps.",
+      "Tối đa 1536 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 x 5G RJ45, 1 x 5G SFP/RJ45 combo, 1 x Gigabit RJ45.",
+      "Ba băng tần: 2,4 GHz 2x2, 5 GHz 2x2 và 6 GHz 4x4 MU-MIMO.",
+      "Cổng Gigabit cấp nguồn 12,95 W cho thiết bị IoT.",
+      "Công suất tiêu thụ tối đa 40 W, cấp nguồn PoE hoặc nguồn DC.",
+      "Nhiệt độ hoạt động -10°C đến 50°C.",
+      "Quản lý qua bộ điều khiển không dây hoặc Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp hội trường, giảng đường, văn phòng mở và khu vực mật độ người dùng cao.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0135",
+   "model": "RG-AP680-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/outdoor-access-points/rg-ap680-l",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "1024",
+    "number_of_ports": "2",
+    "port_speed": "1G",
+    "uplink": "1 x Gigabit RJ45, 1 x 1G SFP",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/b0777a6cad8149159d76612c20fe5f31.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/1e89f1887807429baa93168d382cdf0d.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AP680-L là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 2,976 Gbps, tối đa 1024 thiết bị kết nối.",
+   "full_description": [
+    "Ruijie RG-AP680-L là bộ phát Wi-Fi 6 ngoài trời, tốc độ tổng 2,976 Gbps, tối đa 1024 thiết bị kết nối.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2,976 Gbps.",
+      "Tối đa 1024 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 x Gigabit RJ45, 1 x 1G SFP.",
+      "Hai băng tần, mỗi băng tần 2x2 MU-MIMO.",
+      "Vỏ đạt chuẩn IP68, chống bụi và nước.",
+      "Công suất tiêu thụ tối đa 12,95 W, cấp nguồn PoE hoặc nguồn DC.",
+      "Nhiệt độ hoạt động -40°C đến 65°C.",
+      "Quản lý qua bộ điều khiển không dây hoặc Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp khuôn viên trường học, khu công nghiệp, bãi xe và khu nghỉ dưỡng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0136",
+   "model": "RG-AP180P-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/wall-plate-access-points/rg-ap180p-l",
+   "specs": {
+    "wifi_standard": "Wi-Fi 6",
+    "concurrent_users": "256",
+    "number_of_ports": "5",
+    "port_speed": "1G, 2.5G",
+    "uplink": "1 x 2.5G RJ45 uplink, 4 x Gigabit RJ45",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-01/f37a6a16b73549e1ac4b722cebe43f69.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-04-01/6d6af212ac6a49af8311ac256197fd7a.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-AP180P-L là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,976 Gbps, tối đa 256 thiết bị kết nối.",
+   "full_description": [
+    "Ruijie RG-AP180P-L là bộ phát Wi-Fi 6 gắn tường, tốc độ tổng 2,976 Gbps, tối đa 256 thiết bị kết nối.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chuẩn Wi-Fi 6, tổng tốc độ lý thuyết 2,976 Gbps.",
+      "Tối đa 256 thiết bị kết nối theo công bố của hãng, số thực tế tùy môi trường.",
+      "Cổng mạng: 1 x 2.5G RJ45 uplink, 4 x Gigabit RJ45.",
+      "4 cổng Gigabit phía dưới cho TV, điện thoại, máy tính.",
+      "Cổng LAN 1 cấp nguồn đến 10 W khi thiết bị dùng PoE+.",
+      "Công suất tiêu thụ tối đa 25 W, cấp nguồn PoE hoặc nguồn DC.",
+      "Nhiệt độ hoạt động 0°C đến 40°C.",
+      "Quản lý qua bộ điều khiển không dây hoặc Ruijie Cloud."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng khách sạn, ký túc xá, phòng bệnh và văn phòng chia phòng.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0137",
+   "model": "RG-WS6012-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/access-controllers/rg-ws6012-l",
+   "specs": {
+    "number_of_ports": "12",
+    "port_speed": "1G, 10G",
+    "uplink": "2 x 10G SFP+",
+    "management": "Managed"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-28/Property%201=Variant1-20250528-174055.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-28/Property%201=Variant2-20250528-174055.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-05-28/Property%201=Variant3-20250528-174055.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-WS6012-L là bộ điều khiển không dây tập trung, quản lý tối đa 896 điểm phát, 2 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-WS6012-L là bộ điều khiển không dây tập trung, quản lý tối đa 896 điểm phát, 2 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Mặc định quản lý 32 điểm phát, mở rộng tối đa 896 điểm phát tùy dòng AP và giấy phép.",
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng combo 1G SFP/RJ45, 2 cổng 10G SFP+.",
+      "Thiết kế 1U lắp tủ rack, bộ nhớ 4 GB."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp trường học, bệnh viện, khu công nghiệp và doanh nghiệp nhiều chi nhánh cần quản lý Wi-Fi tập trung.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0138",
+   "model": "RG-WS6512-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/wireless/access-controllers/rg-ws6512-l",
+   "specs": {
+    "number_of_ports": "12",
+    "port_speed": "1G, 10G",
+    "uplink": "4 x 10G SFP+",
+    "management": "Managed"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/4d7e27b86e1547ae9756fe2d14dffb5c.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/6513748f560d4d1ea18ab161c75aa2da.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-03-26/b75df05006b94dc993e6f8671f967bcc.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-WS6512-L là bộ điều khiển không dây tập trung, quản lý tối đa 2304 điểm phát, 4 cổng 10G SFP+.",
+   "full_description": [
+    "Ruijie RG-WS6512-L là bộ điều khiển không dây tập trung, quản lý tối đa 2304 điểm phát, 4 cổng 10G SFP+.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Mặc định quản lý 128 điểm phát, mở rộng tối đa 2304 điểm phát tùy dòng AP và giấy phép.",
+      "Cổng kết nối: 8 cổng combo Gigabit, 4 cổng 10G SFP+.",
+      "Thiết kế 1U, 2 khe nguồn hỗ trợ nguồn dự phòng (kèm sẵn 1 nguồn)."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp trường học, bệnh viện, khu công nghiệp và doanh nghiệp nhiều chi nhánh cần quản lý Wi-Fi tập trung.",
+    "SatiGroup tư vấn số lượng, vị trí đặt điểm phát và switch PoE đi kèm theo mặt bằng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0139",
+   "model": "RG-S5315-24MG6XS-UP-E",
+   "official_url": "https://www.ruijie.com/vi-vn/products/switches/campus-switches/rg-s5315-24mg6xs-up-e",
+   "specs": {
+    "number_of_ports": "30",
+    "port_speed": "1G, 2.5G, 10G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "240",
+    "uplink": "6 x 10G SFP+",
+    "poe_standard": "802.3af, 802.3at, 802.3bt"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-08-06/Property%201=Variant1-20250806-113635.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-08-06/Property%201=Variant5-20250806-113636.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2025-08-06/Property%201=Variant2-20250806-113635.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-S5315-24MG6XS-UP-E là switch PoE 30 cổng L3 quản lý, 24 cổng 2.5G RJ45, 6 cổng 10G SFP+, băng thông chuyển mạch 240 Gbps.",
+   "full_description": [
+    "Ruijie RG-S5315-24MG6XS-UP-E là switch PoE 30 cổng L3 quản lý, 24 cổng 2.5G RJ45, 6 cổng 10G SFP+, băng thông chuyển mạch 240 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng 2.5G RJ45, 6 cổng 10G SFP+.",
+      "24 cổng hỗ trợ PoE/PoE+/PoE++, tối đa 90 W mỗi cổng, tổng công suất tùy module nguồn.",
+      "2 khe nguồn thay nóng, hỗ trợ dự phòng.",
+      "Băng thông chuyển mạch 240 Gbps, tốc độ chuyển tiếp 180 Mpps."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp lớp truy cập mạng doanh nghiệp, trường học, bệnh viện với nhiều bộ phát Wi-Fi và camera IP.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0140",
+   "model": "RG-S5310-48SFP4XS-E",
+   "official_url": "https://www.ruijie.com/vi-vn/products/switches/campus-switches/rg-s5310-48sfp4xs-e",
+   "specs": {
+    "number_of_ports": "52",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "211",
+    "uplink": "4 x 10G SFP+"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-04/9a989f97aa3e49258afd0b19a50f6254.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-04/9d246eb4abb84f2aa460642d63dfce4f.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-12-04/661436153cc645519e017b4179797f7a.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-S5310-48SFP4XS-E là switch 52 cổng L3 quản lý, 48 cổng 1G SFP, 4 cổng 10G SFP+, băng thông chuyển mạch 211 Gbps.",
+   "full_description": [
+    "Ruijie RG-S5310-48SFP4XS-E là switch 52 cổng L3 quản lý, 48 cổng 1G SFP, 4 cổng 10G SFP+, băng thông chuyển mạch 211 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 48 cổng 1G SFP, 4 cổng 10G SFP+.",
+      "2 khe nguồn, hỗ trợ nguồn dự phòng.",
+      "Hỗ trợ ảo hóa VSU, gộp nhiều switch thành một hệ thống.",
+      "Băng thông chuyển mạch 211 Gbps, tốc độ chuyển tiếp 158 Mpps."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp gom tuyến cáp quang trong tòa nhà, khu công nghiệp và khuôn viên trường học.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0141",
+   "model": "RG-CS83-12GT4XS-P",
+   "official_url": "https://www.ruijie.com/vi-vn/products/switches/campus-switches/rg-cs83-12gt4xs-p",
+   "specs": {
+    "number_of_ports": "16",
+    "port_speed": "1G, 10G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "104",
+    "uplink": "4 x 10G SFP+",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "370"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-14/89c6fe209a05468a84590a2d1ac2bb50.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-09-21/fabe12f6eea04fb8a41ca98387fa58d0.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-CS83-12GT4XS-P là switch PoE 16 cổng L3 quản lý, 12 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+, băng thông chuyển mạch 104 Gbps.",
+   "full_description": [
+    "Ruijie RG-CS83-12GT4XS-P là switch PoE 16 cổng L3 quản lý, 12 cổng Gigabit RJ45, tổng công suất PoE 370 W, 4 cổng 10G SFP+, băng thông chuyển mạch 104 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 12 cổng Gigabit RJ45, 4 cổng 10G SFP+.",
+      "12 cổng PoE/PoE+ tối đa 30 W mỗi cổng, tổng công suất 370 W.",
+      "Bảng địa chỉ MAC 16.000 mục.",
+      "Băng thông chuyển mạch 104 Gbps, tốc độ chuyển tiếp 78 Mpps."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp lớp truy cập mạng doanh nghiệp, trường học, bệnh viện với nhiều bộ phát Wi-Fi và camera IP.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0142",
+   "model": "RG-S2915-10GT2MS-P-L",
+   "official_url": "https://www.ruijie.com/vi-vn/products/switches/campus-switches/rg-s2915-10gt2ms-p-l",
+   "specs": {
+    "number_of_ports": "12",
+    "port_speed": "1G, 2.5G",
+    "layer": "L2+",
+    "management": "Managed",
+    "switching_capacity_gbps": "30",
+    "uplink": "2 x 2.5G SFP",
+    "poe_standard": "802.3af, 802.3at",
+    "poe_budget_w": "125"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2023/3-9/20233954355192.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2023/3-9/20233951730953.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-S2915-10GT2MS-P-L là switch PoE 12 cổng L2+ quản lý, 10 cổng Gigabit RJ45, tổng công suất PoE 125 W, 2 cổng 2.5G SFP, băng thông chuyển mạch 30 Gbps.",
+   "full_description": [
+    "Ruijie RG-S2915-10GT2MS-P-L là switch PoE 12 cổng L2+ quản lý, 10 cổng Gigabit RJ45, tổng công suất PoE 125 W, 2 cổng 2.5G SFP, băng thông chuyển mạch 30 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 10 cổng Gigabit RJ45, 2 cổng 2.5G SFP.",
+      "8 cổng PoE/PoE+ tối đa 30 W mỗi cổng, tổng công suất 125 W.",
+      "Băng thông chuyển mạch 30 Gbps, tốc độ chuyển tiếp 22,5 Mpps."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, cửa hàng, tủ camera cần cấp nguồn PoE.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0143",
+   "model": "RG-S6110-24MG4VS-UP",
+   "official_url": "https://www.ruijie.com/vi-vn/products/switches/campus-switches/rg-s6110-24mg4vs-up",
+   "specs": {
+    "number_of_ports": "28",
+    "port_speed": "1G, 2.5G, 10G, 25G",
+    "layer": "L3",
+    "management": "Managed",
+    "switching_capacity_gbps": "528",
+    "uplink": "4 x 25G SFP28",
+    "poe_standard": "802.3af, 802.3at, 802.3bt",
+    "poe_budget_w": "370"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-31/47621730e6bb46dbbf5533c94eb6acd8.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-31/6aa414013a744c738db59766e0361409.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-08-31/109df249135740daa064824a7e70ded9.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-S6110-24MG4VS-UP là switch PoE 28 cổng L3 quản lý, 24 cổng 5G RJ45, tổng công suất PoE 370 W, 4 cổng 25G SFP28, băng thông chuyển mạch 528 Gbps.",
+   "full_description": [
+    "Ruijie RG-S6110-24MG4VS-UP là switch PoE 28 cổng L3 quản lý, 24 cổng 5G RJ45, tổng công suất PoE 370 W, 4 cổng 25G SFP28, băng thông chuyển mạch 528 Gbps.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 24 cổng 5G RJ45, 4 cổng 25G SFP28.",
+      "24 cổng 100M/1G/2.5G/5G cấp nguồn PoE/PoE+/PoE++, tối đa 90 W mỗi cổng, tổng công suất 370 W.",
+      "Uplink SFP28 chạy được tốc độ 10G hoặc 25G.",
+      "Băng thông chuyển mạch 528 Gbps, tốc độ chuyển tiếp 392 Mpps."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp mạng doanh nghiệp dùng bộ phát Wi-Fi 6, Wi-Fi 7 tốc độ cao và cần uplink 25G.",
+    "SatiGroup tư vấn chọn số cổng, công suất PoE và module quang phù hợp với sơ đồ mạng thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0144",
+   "model": "RG-WALL 1600-Z3200-S",
+   "official_url": "https://www.ruijie.com/vi-vn/products/security/next-generation-firewall/rg-wall-1600-z3200-s",
+   "specs": {
+    "number_of_ports": "10",
+    "port_speed": "1G, 10G",
+    "uplink": "1 x 10G SFP+",
+    "firewall_throughput_gbps": "10",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-05-04/e9ce665486844de5a9c44ddf91dfdc2e.png?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2023-05-04/fe41d6530dcf49b0848efeba1a1d24e6.png?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-WALL 1600-Z3200-S là tường lửa thế hệ mới, thông lượng firewall 10 Gbps, 500.000 phiên đồng thời.",
+   "full_description": [
+    "Ruijie RG-WALL 1600-Z3200-S là tường lửa thế hệ mới, thông lượng firewall 10 Gbps, 500.000 phiên đồng thời.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 1 cổng 1G SFP, 1 cổng 10G SFP+.",
+      "Thông lượng firewall tối đa 10 Gbps (gói UDP 1518 byte).",
+      "Tối đa 500.000 phiên TCP đồng thời, 50.000 phiên mới mỗi giây.",
+      "VPN IPsec 2,6 Gbps, SSL VPN 1,7 Gbps.",
+      "Hiệu năng các tính năng nâng cao tùy giấy phép đi kèm.",
+      "Thiết kế 1U, có thể gắn thêm ổ cứng 1 TB để lưu nhật ký."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bảo vệ cổng ra Internet, kết nối VPN chi nhánh cho doanh nghiệp vừa và lớn.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  },
+  {
+   "code": "SATI-NET-0145",
+   "model": "RG-WALL 1600-Z5100-S",
+   "official_url": "https://www.ruijie.com/vi-vn/products/security/next-generation-firewall/rg-wall-1600-z5100-s",
+   "specs": {
+    "number_of_ports": "14",
+    "port_speed": "1G, 10G",
+    "uplink": "4 x 10G SFP+",
+    "firewall_throughput_gbps": "15",
+    "management": "Cloud"
+   },
+   "images": [
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-05/db33fc7c3c8e44f1876f91a7e34d997f.webp?imageMogr2/thumbnail/1200x",
+    "https://eo-sgp-cos.ruijie.com/background/other/2024-08-05/8cf8dd4628e542db85efd6daa295ba59.webp?imageMogr2/thumbnail/1200x"
+   ],
+   "short_description": "Ruijie RG-WALL 1600-Z5100-S là tường lửa thế hệ mới, thông lượng firewall 15 Gbps, 1.000.000 phiên đồng thời.",
+   "full_description": [
+    "Ruijie RG-WALL 1600-Z5100-S là tường lửa thế hệ mới, thông lượng firewall 15 Gbps, 1.000.000 phiên đồng thời.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cổng kết nối: 8 cổng Gigabit RJ45, 2 cổng 1G SFP, 4 cổng 10G SFP+.",
+      "Thông lượng firewall tối đa 15 Gbps (gói UDP 1518 byte).",
+      "Tối đa 1.000.000 phiên TCP đồng thời, 134.000 phiên mới mỗi giây.",
+      "SSL VPN 3 Gbps, khuyến nghị tối đa 1.000 người dùng SSL VPN.",
+      "Hiệu năng các tính năng nâng cao tùy giấy phép đi kèm.",
+      "Thiết kế 1U, có thể gắn thêm ổ cứng 1 TB để lưu nhật ký."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bảo vệ cổng ra Internet, kết nối VPN chi nhánh cho doanh nghiệp vừa và lớn.",
+    "SatiGroup tư vấn chọn thiết bị theo số người dùng, đường truyền và nhu cầu bảo mật thực tế. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+   ]
+  }
+ ]
+}
