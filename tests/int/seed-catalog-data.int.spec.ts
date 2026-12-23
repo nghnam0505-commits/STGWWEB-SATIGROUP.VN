@@ -39,6 +39,7 @@ describe.each([
   { batch: 'Thiết bị lưu trữ', csv: 'catalog-luu-tru.csv', files: ['sto-hdd', 'sto-ssd', 'sto-ram'], categoryCode: 'STO' },
   { batch: 'Camera giám sát', csv: 'catalog-camera-200.csv', files: ['cam-3-hikvision', 'cam-3-dahua', 'cam-3-hanwha'], categoryCode: 'CAM' },
   { batch: 'Network & Wi-Fi', csv: 'catalog-network-150.csv', files: ['net-4-reyee', 'net-4-ruijie', 'net-4-cisco', 'net-4-aruba'], categoryCode: 'NET' },
+  { batch: 'Tủ rack, PDU', csv: 'catalog-rack-pdu-100.csv', files: ['dcr-4-tu-rack', 'dcr-4-pdu-phu-kien'], categoryCode: 'DCR' },
 ])('Nội dung đợt $batch', ({ csv, files, categoryCode }) => {
   type Item = { code: string; official_url: string; specs: Record<string, string>; images: string[]; short_description: string; full_description: unknown[] }
   const items = files.flatMap(

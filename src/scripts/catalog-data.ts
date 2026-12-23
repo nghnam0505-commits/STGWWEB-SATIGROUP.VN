@@ -40,6 +40,13 @@ export const SPEC_DEFINITIONS: SpecSeed[] = [
   { key: 'dimensions_mm', label: 'Kích thước', dataType: 'text', unit: 'mm', group: 'Vật lý' },
   { key: 'max_load_kg', label: 'Tải trọng tối đa', dataType: 'number', unit: 'kg', group: 'Vật lý' },
   { key: 'pdu_type', label: 'Loại PDU', dataType: 'enum', options: ['Basic', 'Metered', 'Switched', 'Monitored'], group: 'Nguồn', filterable: true },
+  { key: 'rack_equipment_type', label: 'Loại thiết bị', dataType: 'enum', options: ['Tủ rack treo tường', 'Tủ rack đứng', 'Tủ rack ngoài trời', 'Thanh nguồn PDU', 'Phụ kiện tủ rack'], group: 'Tổng quan', filterable: true, showInCard: true },
+  { key: 'rack_width_mm', label: 'Chiều rộng tủ', dataType: 'number', unit: 'mm', group: 'Vật lý', filterable: true },
+  { key: 'rack_depth_mm', label: 'Chiều sâu tủ', dataType: 'number', unit: 'mm', group: 'Vật lý', filterable: true, showInCard: true },
+  { key: 'rack_door', label: 'Kiểu cửa', dataType: 'enum', options: ['Cửa lưới', 'Cửa lưới, cánh đôi trước', 'Cửa mica', 'Cửa kính', 'Cửa kín'], group: 'Vật lý', filterable: true },
+  { key: 'weight_kg', label: 'Trọng lượng', dataType: 'number', unit: 'kg', group: 'Vật lý' },
+  { key: 'pdu_outlets', label: 'Số ổ cắm', dataType: 'number', unit: 'ổ', group: 'Nguồn', filterable: true, showInCard: true },
+  { key: 'pdu_outlet_type', label: 'Chuẩn ổ cắm', dataType: 'multi_enum', options: ['Đa năng', 'C13', 'C19'], group: 'Nguồn', filterable: true },
   // UPS
   { key: 'capacity_va', label: 'Công suất (VA)', dataType: 'number', unit: 'VA', group: 'Công suất', filterable: true, showInCard: true },
   { key: 'capacity_w', label: 'Công suất (W)', dataType: 'number', unit: 'W', group: 'Công suất', filterable: true },
@@ -146,7 +153,7 @@ export const CATEGORIES: CategorySeed[] = [
   {
     code: 'DCR', slug: 'data-center-rack-pdu', name: 'Data Center, Rack & PDU',
     description: 'Tủ rack, cabinet, PDU và phụ kiện hạ tầng phòng máy chủ.',
-    specs: ['rack_units', 'dimensions_mm', 'max_load_kg', 'pdu_type', 'capacity_va', 'input_voltage'],
+    specs: ['rack_equipment_type', 'rack_units', 'rack_width_mm', 'rack_depth_mm', 'rack_door', 'color', 'dimensions_mm', 'weight_kg', 'max_load_kg', 'material', 'pdu_type', 'pdu_outlets', 'pdu_outlet_type', 'rated_current_a', 'capacity_va', 'input_voltage'],
   },
   {
     code: 'UPS', slug: 'ups-power-backup', name: 'UPS & Power Backup',
