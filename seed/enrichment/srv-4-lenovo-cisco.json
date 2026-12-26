@@ -1,0 +1,1054 @@
+{
+ "products": [
+  {
+   "code": "SATI-SRV-0103",
+   "model": "ThinkSystem SR630 V4",
+   "official_url": "https://lenovopress.lenovo.com/lp1971-thinksystem-sr630-v4-server",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe TruDDR5, RDIMM đến 6400 MHz, MRDIMM đến 8000 MHz",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 10 x 2.5 inch phía trước và 2 phía sau, hoặc 16 x E3.S NVMe",
+    "drive_bays": "16",
+    "raid_controller": "RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC",
+    "network_interface": "2 khe OCP 3.0, card 1GbE đến 100GbE",
+    "power_supply": "800 W, 1300 W hoặc 2000 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1971/SR630%20V4%20Hydra%20Security%20Bezel%20Front%20Left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1971/SR630%20V4%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1971/SR630%20V4%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 1U Lenovo ThinkSystem SR630 V4 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 10 x 2.5 inch phía trước và 2 phía sau, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR630 V4 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU.",
+      "Bộ nhớ: 32 khe TruDDR5, RDIMM đến 6400 MHz, MRDIMM đến 8000 MHz, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch phía trước và 2 phía sau, hoặc 16 x E3.S NVMe.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC.",
+      "Mở rộng: tối đa 3 khe PCIe 5.0, 3 GPU một khe.",
+      "Mạng: 2 khe OCP 3.0, card 1GbE đến 100GbE.",
+      "Nguồn: 800 W, 1300 W hoặc 2000 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 43 x 440 x 788 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cụm ảo hóa và dịch vụ đám mây riêng cần nhiều nhân, bộ nhớ nhanh trong 1U.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0104",
+   "model": "ThinkSystem SR650 V4",
+   "official_url": "https://lenovopress.lenovo.com/lp2127-thinksystem-sr650-v4-server",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon 6, tối đa 86 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe TruDDR5, RDIMM đến 6400 MHz, MRDIMM đến 8000 MHz",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 40 x 2.5 inch, 32 x E3.S hoặc 16 x 3.5 inch",
+    "drive_bays": "40",
+    "raid_controller": "RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC",
+    "network_interface": "2 khe OCP 3.0, card đến 400GbE",
+    "power_supply": "800 W đến 3200 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP2127/SR650%20V4%20Santorini%20Security%20Bezel%2024x25%20Front%20Left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP2127/SR650%20V4%20front%20view.png",
+    "https://lenovopress.lenovo.com/assets/images/LP2127/SR650%20V4%20rear%20view.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR650 V4 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 40 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR650 V4 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon 6, tối đa 86 nhân mỗi CPU.",
+      "Bộ nhớ: 32 khe TruDDR5, RDIMM đến 6400 MHz, MRDIMM đến 8000 MHz, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 40 x 2.5 inch, 32 x E3.S hoặc 16 x 3.5 inch.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC.",
+      "Mở rộng: tối đa 10 khe PCIe 5.0, 10 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: 2 khe OCP 3.0, card đến 400GbE.",
+      "Nguồn: 800 W đến 3200 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 445 x 796 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp cần một máy chủ 2U linh hoạt cho cơ sở dữ liệu, ảo hóa và lưu trữ dung lượng lớn.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0105",
+   "model": "ThinkSystem SR650a V4",
+   "official_url": "https://lenovopress.lenovo.com/lp2128-thinksystem-sr650a-v4-server",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon 6, tối đa 86 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe TruDDR5, RDIMM đến 6400 MHz, MRDIMM đến 8000 MHz",
+    "max_memory_gb": "8192",
+    "storage_bays": "8 x 2.5 inch SAS/SATA/NVMe hoặc 8 x E3.S NVMe phía trước",
+    "drive_bays": "8",
+    "raid_controller": "RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC",
+    "network_interface": "2 khe OCP 3.0, card đến 400GbE",
+    "power_supply": "800 W đến 3200 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP2128/SR650a%20V4%20Santorini%20Front%202_5x8%20angled%20left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP2128/SR650a%20V4%20front%20view.png",
+    "https://lenovopress.lenovo.com/assets/images/LP2128/SR650a%20V4%20rear%20view.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR650a V4 hai CPU Intel Xeon 6, RAM tối đa 8 TB, 8 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR650a V4 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon 6, tối đa 86 nhân mỗi CPU.",
+      "Bộ nhớ: 32 khe TruDDR5, RDIMM đến 6400 MHz, MRDIMM đến 8000 MHz, dung lượng tối đa 8 TB.",
+      "Khay ổ: 8 x 2.5 inch SAS/SATA/NVMe hoặc 8 x E3.S NVMe phía trước.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC.",
+      "Mở rộng: 4 GPU hai khe hoặc 8 GPU một khe gắn phía trước, thêm 6 khe PCIe 5.0 phía sau.",
+      "Mạng: 2 khe OCP 3.0, card đến 400GbE.",
+      "Nguồn: 800 W đến 3200 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 445 x 924 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với suy luận AI, dựng hình và máy trạm ảo đồ họa cần nhiều GPU được làm mát từ mặt trước.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0106",
+   "model": "ThinkSystem SR850 V4",
+   "official_url": "https://lenovopress.lenovo.com/lp2230-thinksystem-sr850-v4-server",
+   "specs": {
+    "cpu": "2 hoặc 4 x Intel Xeon 6700P, tối đa 86 nhân mỗi CPU",
+    "cpu_sockets": "4",
+    "memory": "64 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "16384",
+    "storage_bays": "Tối đa 24 x 2.5 inch hoặc 32 x E3.S NVMe",
+    "drive_bays": "32",
+    "raid_controller": "RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC",
+    "network_interface": "2 khe OCP 3.0, card đến 400GbE",
+    "power_supply": "1300 W đến 3200 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP2230/SR850%20V4%20Sifnos%20Security%20Bezel%20angled%20left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP2230/SR850%20V4%20Front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP2230/SR850%20V4%20Rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR850 V4 bốn CPU Intel Xeon 6, RAM tối đa 16 TB, tối đa 24 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR850 V4 là máy chủ rack 2U hỗ trợ tối đa bốn CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 hoặc 4 x Intel Xeon 6700P, tối đa 86 nhân mỗi CPU.",
+      "Bộ nhớ: 64 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 16 TB.",
+      "Khay ổ: tối đa 24 x 2.5 inch hoặc 32 x E3.S NVMe.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC.",
+      "Mở rộng: tối đa 12 khe PCIe, 4 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: 2 khe OCP 3.0, card đến 400GbE.",
+      "Nguồn: 1300 W đến 3200 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 447 x 906 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cơ sở dữ liệu trong bộ nhớ và hợp nhất máy ảo cần bốn CPU nhưng chỉ chiếm 2U.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0107",
+   "model": "ThinkSystem SR860 V4",
+   "official_url": "https://lenovopress.lenovo.com/lp2231-thinksystem-sr860-v4-server",
+   "specs": {
+    "cpu": "2 hoặc 4 x Intel Xeon 6700P, tối đa 86 nhân mỗi CPU",
+    "cpu_sockets": "4",
+    "memory": "64 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "16384",
+    "storage_bays": "Tối đa 48 x 2.5 inch, hoặc 32 x E3.S kèm 24 x 2.5 inch",
+    "drive_bays": "56",
+    "raid_controller": "RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC",
+    "network_interface": "2 khe OCP 3.0, card đến 400GbE",
+    "power_supply": "1300 W đến 3200 W, tối đa 4 nguồn dự phòng nóng",
+    "form_factor": "4U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP2231/SR860%20V4%20Andros%20security%20bezel%20front%20angled%20left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP2231/SR860%20V4%20Front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP2231/SR860%20V4%20Rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 4U Lenovo ThinkSystem SR860 V4 bốn CPU Intel Xeon 6, RAM tối đa 16 TB, tối đa 48 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR860 V4 là máy chủ rack 4U hỗ trợ tối đa bốn CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 hoặc 4 x Intel Xeon 6700P, tối đa 86 nhân mỗi CPU.",
+      "Bộ nhớ: 64 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 16 TB.",
+      "Khay ổ: tối đa 48 x 2.5 inch, hoặc 32 x E3.S kèm 24 x 2.5 inch.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, RAID Tri-mode, Intel VROC.",
+      "Mở rộng: tối đa 18 khe PCIe, 8 GPU một khe hoặc 4 GPU hai khe.",
+      "Mạng: 2 khe OCP 3.0, card đến 400GbE.",
+      "Nguồn: 1300 W đến 3200 W, tối đa 4 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 175 x 447 x 906 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với ERP, SAP HANA và phân tích dữ liệu lớn cần bốn CPU, nhiều ổ đĩa và chỗ cho GPU.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0108",
+   "model": "ThinkSystem SR450 V4",
+   "official_url": "https://lenovopress.lenovo.com/lp2494-thinksystem-sr450-v4-server",
+   "specs": {
+    "cpu": "1 x Intel Xeon 6, tối đa 32 nhân",
+    "cpu_sockets": "1",
+    "memory": "8 khe TruDDR5 RDIMM, tốc độ 6400 MT/s",
+    "max_memory_gb": "512",
+    "storage_bays": "8 x 2.5 inch SAS/SATA hoặc NVMe, hoặc 8 x 3.5 inch SAS/SATA",
+    "drive_bays": "8",
+    "raid_controller": "RAID SAS/SATA 12 Gb, Intel VROC",
+    "network_interface": "1 khe OCP 3.0, card đến 25GbE",
+    "power_supply": "800 W hoặc 1300 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP2494/SR450%20V4%20Troy%20security%20bezel%20angled%20left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP2494/SR450%20V4%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP2494/SR450%20V4%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR450 V4 một CPU Intel Xeon 6, RAM tối đa 512 GB, 8 x 2.5 inch SAS/SATA, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR450 V4 là máy chủ rack 2U hỗ trợ một CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon 6, tối đa 32 nhân.",
+      "Bộ nhớ: 8 khe TruDDR5 RDIMM, tốc độ 6400 MT/s, dung lượng tối đa 512 GB.",
+      "Khay ổ: 8 x 2.5 inch SAS/SATA hoặc NVMe, hoặc 8 x 3.5 inch SAS/SATA.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, Intel VROC.",
+      "Mở rộng: 3 khe PCIe 5.0.",
+      "Mạng: 1 khe OCP 3.0, card đến 25GbE.",
+      "Nguồn: 800 W hoặc 1300 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 445 x 797 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp nhỏ và vừa cần máy chủ rack một CPU thế hệ mới cho máy chủ tệp, camera và ứng dụng quản lý.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0109",
+   "model": "ThinkSystem SR635 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1609-thinksystem-sr635-v3-server",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân",
+    "cpu_sockets": "1",
+    "memory": "12 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 10 x 2.5 inch phía trước và 2 phía sau, hoặc 16 x E1.S NVMe",
+    "drive_bays": "16",
+    "raid_controller": "RAID SAS/SATA 12 Gb 8 hoặc 16 cổng, bộ đệm đến 8 GB",
+    "network_interface": "1 khe OCP 3.0, card 1GbE đến 25GbE",
+    "power_supply": "750 W, 1100 W hoặc 1800 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1609/ThinkSystem-SR635-V3.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1609/SR635%20V3%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1609/SR635%20V3%20rear%20views%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 1U Lenovo ThinkSystem SR635 V3 một CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 3 TB, tối đa 10 x 2.5 inch phía trước và 2 phía sau, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR635 V3 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân.",
+      "Bộ nhớ: 12 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch phía trước và 2 phía sau, hoặc 16 x E1.S NVMe.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb 8 hoặc 16 cổng, bộ đệm đến 8 GB.",
+      "Mở rộng: tối đa 5 khe PCIe, 5 GPU một khe.",
+      "Mạng: 1 khe OCP 3.0, card 1GbE đến 25GbE.",
+      "Nguồn: 750 W, 1100 W hoặc 1800 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 43 x 440 x 773 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với ảo hóa, dịch vụ web và máy trạm ảo cần một CPU nhiều nhân trong 1U.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0110",
+   "model": "ThinkSystem SR645 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1607-thinksystem-sr645-v3-server",
+   "specs": {
+    "cpu": "1 hoặc 2 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "6144",
+    "storage_bays": "10 x 2.5 inch, 4 x 3.5 inch hoặc 16 x E1.S NVMe phía trước",
+    "drive_bays": "16",
+    "raid_controller": "RAID SAS/SATA 12 Gb 8, 16 hoặc 32 cổng, bộ đệm đến 8 GB",
+    "network_interface": "1 khe OCP 3.0, card 1GbE đến 25GbE",
+    "power_supply": "500 W đến 1800 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1607/ThinkSystem-SR645-V3.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1607/SR645%20V3%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1607/SR645%20V3%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 1U Lenovo ThinkSystem SR645 V3 hai CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 6 TB, 10 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR645 V3 là máy chủ rack 1U hỗ trợ tối đa hai CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 6 TB.",
+      "Khay ổ: 10 x 2.5 inch, 4 x 3.5 inch hoặc 16 x E1.S NVMe phía trước.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb 8, 16 hoặc 32 cổng, bộ đệm đến 8 GB.",
+      "Mở rộng: tối đa 5 khe PCIe, 5 GPU một khe.",
+      "Mạng: 1 khe OCP 3.0, card 1GbE đến 25GbE.",
+      "Nguồn: 500 W đến 1800 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 43 x 440 x 773 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với tính toán hiệu năng cao và cụm ảo hóa cần hai CPU EPYC trong không gian 1U.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0111",
+   "model": "ThinkSystem SR655 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1610-thinksystem-sr655-v3-server",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân",
+    "cpu_sockets": "1",
+    "memory": "12 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 40 x 2.5 inch hoặc 20 x 3.5 inch",
+    "drive_bays": "40",
+    "raid_controller": "RAID SAS/SATA 12 Gb 8, 16 hoặc 32 cổng, bộ đệm đến 8 GB",
+    "network_interface": "1 khe OCP 3.0, card 1GbE đến 25GbE",
+    "power_supply": "750 W đến 2600 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1610/ThinkSystem-SR655-V3.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1610/SR655%20V3%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1269/SR665%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR655 V3 một CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 3 TB, tối đa 40 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR655 V3 là máy chủ rack 2U hỗ trợ một CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân.",
+      "Bộ nhớ: 12 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 40 x 2.5 inch hoặc 20 x 3.5 inch.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb 8, 16 hoặc 32 cổng, bộ đệm đến 8 GB.",
+      "Mở rộng: tối đa 10 khe PCIe.",
+      "Mạng: 1 khe OCP 3.0, card 1GbE đến 25GbE.",
+      "Nguồn: 750 W đến 2600 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 445 x 766 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với lưu trữ định nghĩa bằng phần mềm, sao lưu và lưu hình camera cần rất nhiều ổ trên một CPU.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0112",
+   "model": "ThinkSystem SR665 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1608-thinksystem-sr665-v3-server",
+   "specs": {
+    "cpu": "1 hoặc 2 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 40 x 2.5 inch hoặc 20 x 3.5 inch",
+    "drive_bays": "40",
+    "raid_controller": "RAID SAS/SATA 12 Gb 8, 16 hoặc 32 cổng, bộ đệm đến 8 GB",
+    "network_interface": "1 khe OCP 3.0, card 1GbE đến 25GbE",
+    "power_supply": "750 W đến 2600 W, tối đa 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1608/ThinkSystem-SR665-V3.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1608/SR665%20V3%20front%20view%20with%20callouts2.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1269/SR665%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR665 V3 hai CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 6 TB, tối đa 40 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR665 V3 là máy chủ rack 2U hỗ trợ tối đa hai CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 40 x 2.5 inch hoặc 20 x 3.5 inch.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb 8, 16 hoặc 32 cổng, bộ đệm đến 8 GB.",
+      "Mở rộng: tối đa 12 khe PCIe.",
+      "Mạng: 1 khe OCP 3.0, card 1GbE đến 25GbE.",
+      "Nguồn: 750 W đến 2600 W, tối đa 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 445 x 766 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hợp nhất máy chủ, cơ sở dữ liệu và phân tích dữ liệu cần cả nhiều nhân lẫn nhiều ổ đĩa.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0113",
+   "model": "ThinkSystem SR675 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1611-thinksystem-sr675-v3-server",
+   "specs": {
+    "cpu": "Tối đa 2 x AMD EPYC 9004 hoặc 9005, 160 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 8 x 2.5 inch, hoặc 6 x E1.S, hoặc 4 x E3.S tùy cấu hình GPU",
+    "drive_bays": "8",
+    "raid_controller": "RAID SAS/SATA 12 Gb",
+    "network_interface": "Khe OCP 3.0 tùy cấu hình, card 1GbE đến 25GbE",
+    "power_supply": "1800 W, 2400 W hoặc 2600 W, tối đa 4 nguồn dự phòng nóng"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1611/SR675%20V3%20Talladega%20Front%20View%208DW%20Left.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1611/SR675%20V3%204x%20GPUs%208x2_5HSdrives%202PCIe_copy2.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1611/SR675%20V3%20rear%20view%20of%20the%20server.png"
+   ],
+   "short_description": "Máy chủ rack 3U Lenovo ThinkSystem SR675 V3 hai CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 3 TB, tối đa 8 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR675 V3 là máy chủ rack 3U hỗ trợ tối đa hai CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: Tối đa 2 x AMD EPYC 9004 hoặc 9005, 160 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe TruDDR5 RDIMM, tốc độ đến 6400 MHz, dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 8 x 2.5 inch, hoặc 6 x E1.S, hoặc 4 x E3.S tùy cấu hình GPU.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb.",
+      "Mở rộng: tối đa 8 GPU hai khe PCIe hoặc 4 GPU SXM5 700 W.",
+      "Mạng: khe OCP 3.0 tùy cấu hình, card 1GbE đến 25GbE.",
+      "Nguồn: 1800 W, 2400 W hoặc 2600 W, tối đa 4 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 131 x 448 x 892 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với huấn luyện và suy luận AI, mô phỏng, dựng hình cần đến tám GPU trong một máy.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0114",
+   "model": "ThinkSystem SR850 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1605-thinksystem-sr850-v3-server",
+   "specs": {
+    "cpu": "2 hoặc 4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU",
+    "cpu_sockets": "4",
+    "memory": "64 khe TruDDR5 RDIMM, tốc độ đến 4800 MHz",
+    "max_memory_gb": "16384",
+    "storage_bays": "Tối đa 24 x 2.5 inch SAS/SATA/NVMe",
+    "drive_bays": "24",
+    "raid_controller": "RAID SAS/SATA 12 Gb, Intel VROC cho NVMe",
+    "network_interface": "2 khe OCP 3.0, card đến 100GbE",
+    "power_supply": "1100 W đến 2600 W, 2 nguồn dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1605/SR850%20V3%20Chicago%20front%20angled%20left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1605/SR850%20V3%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1605/SR850%20V3%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 2U Lenovo ThinkSystem SR850 V3 bốn CPU Intel Xeon Scalable thế hệ 4, RAM tối đa 16 TB, tối đa 24 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR850 V3 là máy chủ rack 2U hỗ trợ tối đa bốn CPU Intel Xeon Scalable thế hệ 4, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 hoặc 4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU.",
+      "Bộ nhớ: 64 khe TruDDR5 RDIMM, tốc độ đến 4800 MHz, dung lượng tối đa 16 TB.",
+      "Khay ổ: tối đa 24 x 2.5 inch SAS/SATA/NVMe.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, Intel VROC cho NVMe.",
+      "Mở rộng: tối đa 12 khe PCIe, 4 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: 2 khe OCP 3.0, card đến 100GbE.",
+      "Nguồn: 1100 W đến 2600 W, 2 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 87 x 447 x 902 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cơ sở dữ liệu lớn và hợp nhất hệ thống cần bốn CPU trong khung 2U tiết kiệm không gian.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0115",
+   "model": "ThinkSystem SR860 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1606-thinksystem-sr860-v3-server",
+   "specs": {
+    "cpu": "2 hoặc 4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU",
+    "cpu_sockets": "4",
+    "memory": "64 khe TruDDR5 RDIMM, tốc độ đến 4800 MHz",
+    "max_memory_gb": "16384",
+    "storage_bays": "Tối đa 48 x 2.5 inch, trong đó 24 khay hỗ trợ NVMe",
+    "drive_bays": "48",
+    "raid_controller": "RAID SAS/SATA 12 Gb, Intel VROC cho NVMe",
+    "network_interface": "2 khe OCP 3.0, card đến 100GbE",
+    "power_supply": "1100 W đến 2600 W, tối đa 4 nguồn dự phòng nóng",
+    "form_factor": "4U"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1606/SR860%20V3%20Charlotte%20front%20angled%20left.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1606/SR860%20V3%20front%20view%20with%20callouts.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1606/SR860%20V3%20rear%20view%20with%20callouts.png"
+   ],
+   "short_description": "Máy chủ rack 4U Lenovo ThinkSystem SR860 V3 bốn CPU Intel Xeon Scalable thế hệ 4, RAM tối đa 16 TB, tối đa 48 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem SR860 V3 là máy chủ rack 4U hỗ trợ tối đa bốn CPU Intel Xeon Scalable thế hệ 4, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 hoặc 4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU.",
+      "Bộ nhớ: 64 khe TruDDR5 RDIMM, tốc độ đến 4800 MHz, dung lượng tối đa 16 TB.",
+      "Khay ổ: tối đa 48 x 2.5 inch, trong đó 24 khay hỗ trợ NVMe.",
+      "Điều khiển lưu trữ: RAID SAS/SATA 12 Gb, Intel VROC cho NVMe.",
+      "Mở rộng: tối đa 18 khe PCIe, 8 GPU một khe hoặc 4 GPU hai khe.",
+      "Mạng: 2 khe OCP 3.0, card đến 100GbE.",
+      "Nguồn: 1100 W đến 2600 W, tối đa 4 nguồn dự phòng nóng.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 175 x 447 x 906 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với SAP HANA, kho dữ liệu và ứng dụng trọng yếu cần bốn CPU cùng khả năng mở rộng cao.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0116",
+   "model": "ThinkSystem ST45 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1994-thinksystem-st45-v3-server",
+   "specs": {
+    "cpu": "1 x AMD EPYC 4005, tối đa 16 nhân, 65 W",
+    "cpu_sockets": "1",
+    "memory": "2 khe TruDDR5 UDIMM ECC, 5600 MHz",
+    "max_memory_gb": "64",
+    "storage_bays": "3 x 3.5 inch và 1 x 2.5 inch gắn cố định",
+    "drive_bays": "4",
+    "raid_controller": "RAID 5350-8i tùy chọn, RAID phần mềm AMD",
+    "network_interface": "1 x 1GbE",
+    "power_supply": "300 W hoặc 500 W",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1994/ST45%20V3%20Monowi%20front%20left%20angled-v4.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1994/Front%20view%20of%20the%20ThinkSystem%20ST45%20V3_v2.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1994/Rear%20view%20of%20the%20ThinkSystem%20ST45%20V3.png"
+   ],
+   "short_description": "Máy chủ dạng tháp Lenovo ThinkSystem ST45 V3 một CPU AMD EPYC 4005, RAM tối đa 64 GB, 3 x 3.5 inch và 1 x 2.5 inch gắn cố định, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem ST45 V3 là máy chủ dạng tháp hỗ trợ một CPU AMD EPYC 4005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 4005, tối đa 16 nhân, 65 W.",
+      "Bộ nhớ: 2 khe TruDDR5 UDIMM ECC, 5600 MHz, dung lượng tối đa 64 GB.",
+      "Khay ổ: 3 x 3.5 inch và 1 x 2.5 inch gắn cố định.",
+      "Điều khiển lưu trữ: RAID 5350-8i tùy chọn, RAID phần mềm AMD.",
+      "Mở rộng: 2 khe PCIe 3.0.",
+      "Mạng: 1 x 1GbE.",
+      "Nguồn: 300 W hoặc 500 W.",
+      "Kích thước (cao x rộng x sâu): 376 x 170 x 316 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cửa hàng, văn phòng nhỏ cần máy chủ gọn như máy tính để bàn cho phần mềm bán hàng và chia sẻ tệp.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0117",
+   "model": "ThinkSystem ST50 V3",
+   "official_url": "https://lenovopress.lenovo.com/lp1907-thinksystem-st50-v3-server",
+   "specs": {
+    "cpu": "1 x Intel Xeon 6300 hoặc E-2400 tối đa 8 nhân, hoặc Pentium 2 nhân",
+    "cpu_sockets": "1",
+    "memory": "4 khe TruDDR5 UDIMM ECC, 4400 MHz",
+    "max_memory_gb": "128",
+    "storage_bays": "3 x 3.5 inch và 1 x 2.5 inch SATA gắn cố định",
+    "drive_bays": "4",
+    "raid_controller": "Intel VROC SATA RAID 0, 1, 5; card RAID SAS/SATA 12 Gb tùy chọn",
+    "network_interface": "2 x 1GbE, thêm 1 cổng quản trị riêng",
+    "power_supply": "300 W hoặc 500 W",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://lenovopress.lenovo.com/assets/images/LP1907/ST50%20V3%20Owasco%20front%20angled%20right.jpg",
+    "https://lenovopress.lenovo.com/assets/images/LP1907/Front%20view%20of%20the%20ThinkSystem%20ST50V3_v1.png",
+    "https://lenovopress.lenovo.com/assets/images/LP1907/Rear%20view%20of%20the%20ThinkSystem%20ST50V3_v1.png"
+   ],
+   "short_description": "Máy chủ dạng tháp Lenovo ThinkSystem ST50 V3 một CPU Intel Xeon 6300 hoặc E-2400, RAM tối đa 128 GB, 3 x 3.5 inch và 1 x 2.5 inch SATA gắn cố định, cho doanh nghiệp.",
+   "full_description": [
+    "Lenovo ThinkSystem ST50 V3 là máy chủ dạng tháp hỗ trợ một CPU Intel Xeon 6300 hoặc E-2400, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon 6300 hoặc E-2400 tối đa 8 nhân, hoặc Pentium 2 nhân.",
+      "Bộ nhớ: 4 khe TruDDR5 UDIMM ECC, 4400 MHz, dung lượng tối đa 128 GB.",
+      "Khay ổ: 3 x 3.5 inch và 1 x 2.5 inch SATA gắn cố định.",
+      "Điều khiển lưu trữ: Intel VROC SATA RAID 0, 1, 5; card RAID SAS/SATA 12 Gb tùy chọn.",
+      "Mở rộng: 3 khe PCIe (1 khe 5.0 và 2 khe 4.0).",
+      "Mạng: 2 x 1GbE, thêm 1 cổng quản trị riêng.",
+      "Nguồn: 300 W hoặc 500 W.",
+      "Quản trị từ xa qua Lenovo XClarity Controller, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 376 x 170 x 315 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp nhỏ cần máy chủ tháp đầu tiên cho tên miền, chia sẻ tệp và phần mềm kế toán.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0118",
+   "model": "UCS C220 M8",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c220-m8-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon 6 dòng 6700P hoặc 6500P",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 đến 6400 MT/s, MRDIMM đến 8000 MT/s",
+    "max_memory_gb": "4096",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 16 x E3.S NVMe",
+    "drive_bays": "16",
+    "raid_controller": "RAID Tri-mode 24 Gbps SAS4/NVMe, HBA",
+    "network_interface": "1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps",
+    "power_supply": "1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/4C25C578-5E0E-430F-9617-F4CC4FD1F1F7.jpg",
+    "https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c220-m8-rack-server-ds.docx/_jcr_content/renditions/ucs-c220-m8-rack-server-ds_0.png"
+   ],
+   "short_description": "Máy chủ rack 1U Cisco UCS C220 M8 hai CPU Intel Xeon 6, RAM tối đa 4 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C220 M8 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon 6 dòng 6700P hoặc 6500P.",
+      "Bộ nhớ: 32 khe DDR5 đến 6400 MT/s, MRDIMM đến 8000 MT/s, dung lượng tối đa 4 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 16 x E3.S NVMe.",
+      "Điều khiển lưu trữ: RAID Tri-mode 24 Gbps SAS4/NVMe, HBA.",
+      "Mở rộng: tối đa 3 khe PCIe 5.0, 3 GPU một khe.",
+      "Mạng: 1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps.",
+      "Nguồn: 1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hạ tầng Cisco UCS cần máy chủ 1U hai CPU cho ảo hóa, cộng tác và ứng dụng doanh nghiệp.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0119",
+   "model": "UCS C240 M8",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m8-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon 6 dòng 6700P hoặc 6500P",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 đến 6400 MT/s, MRDIMM đến 8000 MT/s",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 28 x 2.5 inch, 36 x E3.S NVMe hoặc 16 x 3.5 inch",
+    "drive_bays": "36",
+    "raid_controller": "RAID Tri-mode 24 Gbps SAS4/NVMe, HBA",
+    "network_interface": "1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps",
+    "power_supply": "1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m8-rack-server-ds.docx/_jcr_content/renditions/ucs-c240-m8-rack-server-ds_0.png"
+   ],
+   "short_description": "Máy chủ rack 2U Cisco UCS C240 M8 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 28 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C240 M8 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon 6 dòng 6700P hoặc 6500P.",
+      "Bộ nhớ: 32 khe DDR5 đến 6400 MT/s, MRDIMM đến 8000 MT/s, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 28 x 2.5 inch, 36 x E3.S NVMe hoặc 16 x 3.5 inch.",
+      "Điều khiển lưu trữ: RAID Tri-mode 24 Gbps SAS4/NVMe, HBA.",
+      "Mở rộng: tối đa 8 khe PCIe 5.0, 3 GPU hai khe hoặc 8 GPU một khe.",
+      "Mạng: 1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps.",
+      "Nguồn: 1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cơ sở dữ liệu, lưu trữ phân tán và suy luận AI trên nền tảng quản trị tập trung Cisco Intersight.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0120",
+   "model": "UCS C225 M8",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c225-m8-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 x AMD EPYC thế hệ 4 hoặc 5",
+    "cpu_sockets": "1",
+    "memory": "12 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 6000 MT/s (thế hệ 5)",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe",
+    "drive_bays": "10",
+    "raid_controller": "RAID Tri-mode 24 Gbps SAS4/NVMe, HBA",
+    "network_interface": "1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps",
+    "power_supply": "1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c225-m8-rack-server-ds.docx/_jcr_content/renditions/ucs-c225-m8-rack-server-ds_0.png"
+   ],
+   "short_description": "Máy chủ rack 1U Cisco UCS C225 M8 một CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 3 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C225 M8 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC thế hệ 4 hoặc 5.",
+      "Bộ nhớ: 12 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 6000 MT/s (thế hệ 5), dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe.",
+      "Điều khiển lưu trữ: RAID Tri-mode 24 Gbps SAS4/NVMe, HBA.",
+      "Mở rộng: tối đa 3 khe PCIe 4.0 hoặc 2 khe PCIe 5.0.",
+      "Mạng: 1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps.",
+      "Nguồn: 1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp dùng Cisco UCS muốn một CPU EPYC nhiều nhân cho ảo hóa và dịch vụ web.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0121",
+   "model": "UCS C245 M8",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c245-m8-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x AMD EPYC thế hệ 4 hoặc 5",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 6000 MT/s (thế hệ 5)",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 28 x 2.5 inch SAS/SATA/NVMe",
+    "drive_bays": "28",
+    "raid_controller": "2 card RAID Tri-mode 24 Gbps bộ đệm 4 GB, HBA",
+    "network_interface": "1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps",
+    "power_supply": "1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://service.pcconnection.com/images/inhouse/5795E8CB-69C7-4074-BCC0-CE62EBEAFA51.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Cisco UCS C245 M8 hai CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 6 TB, tối đa 28 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C245 M8 là máy chủ rack 2U hỗ trợ tối đa hai CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x AMD EPYC thế hệ 4 hoặc 5.",
+      "Bộ nhớ: 24 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 6000 MT/s (thế hệ 5), dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 28 x 2.5 inch SAS/SATA/NVMe.",
+      "Điều khiển lưu trữ: 2 card RAID Tri-mode 24 Gbps bộ đệm 4 GB, HBA.",
+      "Mở rộng: tối đa 8 khe PCIe 4.0 hoặc 4 khe PCIe 5.0.",
+      "Mạng: 1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps.",
+      "Nguồn: 1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với dữ liệu lớn, cơ sở dữ liệu và lưu trữ phân tán cần hai CPU EPYC cùng 28 khay ổ.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0122",
+   "model": "UCS C220 M7",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c220-m7-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon Scalable thế hệ 4 hoặc 5",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 5600 MT/s (thế hệ 5)",
+    "max_memory_gb": "4096",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe",
+    "drive_bays": "10",
+    "raid_controller": "RAID Tri-mode 24 Gbps, RAID 12 Gbps bộ đệm 4 GB, HBA",
+    "network_interface": "1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps",
+    "power_supply": "770 W đến 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c220-m7-rack-server-ds.docx/_jcr_content/renditions/ucs-c220-m7-rack-server-ds_0.png"
+   ],
+   "short_description": "Máy chủ rack 1U Cisco UCS C220 M7 hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, RAM tối đa 4 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C220 M7 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon Scalable thế hệ 4 hoặc 5.",
+      "Bộ nhớ: 32 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 5600 MT/s (thế hệ 5), dung lượng tối đa 4 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe.",
+      "Điều khiển lưu trữ: RAID Tri-mode 24 Gbps, RAID 12 Gbps bộ đệm 4 GB, HBA.",
+      "Mở rộng: tối đa 3 khe PCIe 4.0 hoặc 2 khe PCIe 5.0.",
+      "Mạng: 1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps.",
+      "Nguồn: 770 W đến 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với tổng đài IP, cộng tác Cisco và cụm ảo hóa cần máy chủ 1U hai CPU.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0123",
+   "model": "UCS C240 M7",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m7-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon Scalable thế hệ 4 hoặc 5",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 5600 MT/s (thế hệ 5)",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 28 x 2.5 inch SAS/SATA/NVMe",
+    "drive_bays": "28",
+    "raid_controller": "RAID Tri-mode 24 Gbps, RAID 12 Gbps bộ đệm 4 GB, HBA",
+    "network_interface": "1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps",
+    "power_supply": "1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m7-rack-server-ds.docx/_jcr_content/renditions/ucs-c240-m7-rack-server-ds_0.png",
+    "https://service.pcconnection.com/images/inhouse/B138290B-6C62-4E7E-B8C3-FB1FA075225E.jpg",
+    "https://service.pcconnection.com/images/inhouse/FF7D0054-F73A-46A0-92BF-6DD7226FFBED.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Cisco UCS C240 M7 hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, RAM tối đa 8 TB, tối đa 28 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C240 M7 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon Scalable thế hệ 4 hoặc 5.",
+      "Bộ nhớ: 32 khe DDR5, đến 4800 MT/s (thế hệ 4) hoặc 5600 MT/s (thế hệ 5), dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 28 x 2.5 inch SAS/SATA/NVMe.",
+      "Điều khiển lưu trữ: RAID Tri-mode 24 Gbps, RAID 12 Gbps bộ đệm 4 GB, HBA.",
+      "Mở rộng: tối đa 8 khe PCIe 4.0 hoặc 4 khe PCIe 5.0.",
+      "Mạng: 1 khe mLOM/OCP 3.0, card Cisco VIC đến 200 Gbps.",
+      "Nguồn: 1200 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với lưu trữ siêu hội tụ, cơ sở dữ liệu và ứng dụng cần nhiều khay ổ trong hạ tầng Cisco.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0124",
+   "model": "UCS C220 M6",
+   "official_url": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-c-series-rack-servers/ucs-c220-m6-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon Scalable thế hệ 3",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR4, thanh 16 GB đến 128 GB, tốc độ đến 3200 MHz",
+    "max_memory_gb": "4096",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe",
+    "drive_bays": "10",
+    "raid_controller": "RAID 12 Gbps bộ đệm 4 GB, HBA SAS 12 Gbps",
+    "network_interface": "2 x 10GBASE-T, 1 khe mLOM đến 100 Gbps",
+    "power_supply": "1050 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.cisco.com/c/dam/en/us/products/servers-unified-computing/ucs-c-series-rack-servers/ucs-c220-m6-rack-server-ds.docx/_jcr_content/renditions/ucs-c220-m6-rack-server-ds_0.png"
+   ],
+   "short_description": "Máy chủ rack 1U Cisco UCS C220 M6 hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 4 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C220 M6 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon Scalable thế hệ 3.",
+      "Bộ nhớ: 32 khe DDR4, thanh 16 GB đến 128 GB, tốc độ đến 3200 MHz, dung lượng tối đa 4 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe.",
+      "Điều khiển lưu trữ: RAID 12 Gbps bộ đệm 4 GB, HBA SAS 12 Gbps.",
+      "Mở rộng: 3 khe PCIe 4.0.",
+      "Mạng: 2 x 10GBASE-T, 1 khe mLOM đến 100 Gbps.",
+      "Nguồn: 1050 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống đang dùng DDR4 cần bổ sung máy chủ 1U có sẵn hai cổng 10GBASE-T.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0125",
+   "model": "UCS C240 M6",
+   "official_url": "https://www.cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m6-rack-server-ds.html",
+   "specs": {
+    "cpu": "1 hoặc 2 x Intel Xeon Scalable thế hệ 3",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR4, thanh 16 GB đến 256 GB, tốc độ đến 3200 MHz",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 28 x 2.5 inch hoặc 16 x 3.5 inch SAS/SATA",
+    "drive_bays": "28",
+    "raid_controller": "RAID 12 Gbps bộ đệm 4 GB, HBA SAS 12 Gbps",
+    "network_interface": "2 x 10GBASE-T, 1 khe mLOM đến 100 Gbps",
+    "power_supply": "1050 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m6-rack-server-ds.docx/_jcr_content/renditions/ucs-c240-m6-rack-server-ds_0.png"
+   ],
+   "short_description": "Máy chủ rack 2U Cisco UCS C240 M6 hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 8 TB, tối đa 28 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Cisco UCS C240 M6 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 hoặc 2 x Intel Xeon Scalable thế hệ 3.",
+      "Bộ nhớ: 32 khe DDR4, thanh 16 GB đến 256 GB, tốc độ đến 3200 MHz, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 28 x 2.5 inch hoặc 16 x 3.5 inch SAS/SATA.",
+      "Điều khiển lưu trữ: RAID 12 Gbps bộ đệm 4 GB, HBA SAS 12 Gbps.",
+      "Mở rộng: 8 khe PCIe 4.0.",
+      "Mạng: 2 x 10GBASE-T, 1 khe mLOM đến 100 Gbps.",
+      "Nguồn: 1050 W, 1600 W hoặc 2300 W AC, 1050 W DC, dự phòng nóng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với máy chủ lưu trữ, sao lưu và camera cần nhiều khay 3.5 inch trong hạ tầng Cisco UCS.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  }
+ ]
+}

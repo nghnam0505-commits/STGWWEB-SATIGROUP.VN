@@ -1,0 +1,101 @@
+﻿stt,product_code,category_slug,category_name,brand_raw,brand,manufacturer_model,model_kind_goi_y,verification_status,publish_status,price_type,stock_status,priority,note,product_name
+1,SATI-SRV-0026,server-storage,Server & Storage,Synology,Synology,DS124,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS124
+2,SATI-SRV-0027,server-storage,Server & Storage,Synology,Synology,DS223,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS223
+3,SATI-SRV-0028,server-storage,Server & Storage,Synology,Synology,DS223j,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS223j
+4,SATI-SRV-0029,server-storage,Server & Storage,Synology,Synology,DS225+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS225+
+5,SATI-SRV-0030,server-storage,Server & Storage,Synology,Synology,DVA1622,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DVA1622
+6,SATI-SRV-0031,server-storage,Server & Storage,Synology,Synology,DS425+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS425+
+7,SATI-SRV-0032,server-storage,Server & Storage,Synology,Synology,DS725+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS725+
+8,SATI-SRV-0033,server-storage,Server & Storage,Synology,Synology,DS925+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS925+
+9,SATI-SRV-0034,server-storage,Server & Storage,Synology,Synology,DS1525+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS1525+
+10,SATI-SRV-0035,server-storage,Server & Storage,Synology,Synology,DS1825+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS1825+
+11,SATI-SRV-0036,server-storage,Server & Storage,Synology,Synology,DS2422+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS2422+
+12,SATI-SRV-0037,server-storage,Server & Storage,Synology,Synology,DS1823xs+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology DiskStation DS1823xs+
+13,SATI-SRV-0038,server-storage,Server & Storage,Synology,Synology,DS3622xs+,model,pending_verification,draft,request_quote,unknown,normal,"Model đời cũ, kiểm tra còn hàng trước khi báo giá",NAS Synology DiskStation DS3622xs+
+14,SATI-SRV-0039,server-storage,Server & Storage,Synology,Synology,RS422+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS422+
+15,SATI-SRV-0040,server-storage,Server & Storage,Synology,Synology,RS826+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS826+
+16,SATI-SRV-0041,server-storage,Server & Storage,Synology,Synology,RS826RP+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS826RP+
+17,SATI-SRV-0042,server-storage,Server & Storage,Synology,Synology,RS1226+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS1226+
+18,SATI-SRV-0043,server-storage,Server & Storage,Synology,Synology,RS1226RP+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS1226RP+
+19,SATI-SRV-0044,server-storage,Server & Storage,Synology,Synology,RS1221RP+,model,pending_verification,draft,request_quote,unknown,normal,"Model đời cũ, kiểm tra còn hàng trước khi báo giá",NAS Synology RackStation RS1221RP+
+20,SATI-SRV-0045,server-storage,Server & Storage,Synology,Synology,RS2423+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS2423+
+21,SATI-SRV-0046,server-storage,Server & Storage,Synology,Synology,RS2423RP+II,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS2423RP+II
+22,SATI-SRV-0047,server-storage,Server & Storage,Synology,Synology,RS2825RP+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS2825RP+
+23,SATI-SRV-0048,server-storage,Server & Storage,Synology,Synology,RS1626xs+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS1626xs+
+24,SATI-SRV-0049,server-storage,Server & Storage,Synology,Synology,RS3618xs,model,pending_verification,draft,request_quote,unknown,normal,"Model đời cũ, kiểm tra còn hàng trước khi báo giá",NAS Synology RackStation RS3618xs
+25,SATI-SRV-0050,server-storage,Server & Storage,Synology,Synology,RS3626xs,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS3626xs
+26,SATI-SRV-0051,server-storage,Server & Storage,Synology,Synology,RS4826xs+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS4826xs+
+27,SATI-SRV-0052,server-storage,Server & Storage,Synology,Synology,RS6426xs+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS6426xs+
+28,SATI-SRV-0053,server-storage,Server & Storage,Synology,Synology,RS11626xs+,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology RackStation RS11626xs+
+29,SATI-SRV-0054,server-storage,Server & Storage,Synology,Synology,FS200T,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology FlashStation FS200T
+30,SATI-SRV-0055,server-storage,Server & Storage,Synology,Synology,FS2500,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology FlashStation FS2500
+31,SATI-SRV-0056,server-storage,Server & Storage,Synology,Synology,FS3410,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology FlashStation FS3410
+32,SATI-SRV-0057,server-storage,Server & Storage,Synology,Synology,FS3420,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology FlashStation FS3420
+33,SATI-SRV-0058,server-storage,Server & Storage,Synology,Synology,FS6400,model,pending_verification,draft,request_quote,unknown,normal,"Model đời cũ, kiểm tra còn hàng trước khi báo giá",NAS Synology FlashStation FS6400
+34,SATI-SRV-0059,server-storage,Server & Storage,Synology,Synology,FS6420,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology FlashStation FS6420
+35,SATI-SRV-0060,server-storage,Server & Storage,Synology,Synology,HD6500,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology HD6500
+36,SATI-SRV-0061,server-storage,Server & Storage,Synology,Synology,SA3400D,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology SA3400D
+37,SATI-SRV-0062,server-storage,Server & Storage,Synology,Synology,SA3410,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology SA3410
+38,SATI-SRV-0063,server-storage,Server & Storage,Synology,Synology,SA3610,model,pending_verification,draft,request_quote,unknown,normal,,NAS Synology SA3610
+39,SATI-SRV-0064,server-storage,Server & Storage,Synology,Synology,UC3200,model,pending_verification,draft,request_quote,unknown,normal,,Thiết bị lưu trữ SAN Synology UC3200
+40,SATI-SRV-0065,server-storage,Server & Storage,Synology,Synology,UC3400,model,pending_verification,draft,request_quote,unknown,normal,,Thiết bị lưu trữ SAN Synology UC3400
+41,SATI-SRV-0066,server-storage,Server & Storage,Dell,Dell,PowerEdge R470,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R470
+42,SATI-SRV-0067,server-storage,Server & Storage,Dell,Dell,PowerEdge R570,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R570
+43,SATI-SRV-0068,server-storage,Server & Storage,Dell,Dell,PowerEdge R670,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R670
+44,SATI-SRV-0069,server-storage,Server & Storage,Dell,Dell,PowerEdge R770,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R770
+45,SATI-SRV-0070,server-storage,Server & Storage,Dell,Dell,PowerEdge R6715,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R6715
+46,SATI-SRV-0071,server-storage,Server & Storage,Dell,Dell,PowerEdge R7715,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R7715
+47,SATI-SRV-0072,server-storage,Server & Storage,Dell,Dell,PowerEdge R6725,model,pending_verification,draft,request_quote,unknown,normal,Chưa đối chiếu được công suất nguồn và kích thước với tài liệu hãng,Máy chủ Dell PowerEdge R6725
+48,SATI-SRV-0073,server-storage,Server & Storage,Dell,Dell,PowerEdge R7725,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R7725
+49,SATI-SRV-0074,server-storage,Server & Storage,Dell,Dell,PowerEdge R660,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R660
+50,SATI-SRV-0075,server-storage,Server & Storage,Dell,Dell,PowerEdge R860,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R860
+51,SATI-SRV-0076,server-storage,Server & Storage,Dell,Dell,PowerEdge R960,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R960
+52,SATI-SRV-0077,server-storage,Server & Storage,Dell,Dell,PowerEdge R6615,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R6615
+53,SATI-SRV-0078,server-storage,Server & Storage,Dell,Dell,PowerEdge R7615,model,pending_verification,draft,request_quote,unknown,normal,"Chưa đối chiếu được card RAID, công suất nguồn và kích thước với tài liệu hãng",Máy chủ Dell PowerEdge R7615
+54,SATI-SRV-0079,server-storage,Server & Storage,Dell,Dell,PowerEdge R6625,model,pending_verification,draft,request_quote,unknown,normal,"Tờ thông số bản đầu ghi tối đa 96 nhân, 3 TB; bản sau ghi 128 nhân, 6 TB",Máy chủ Dell PowerEdge R6625
+55,SATI-SRV-0080,server-storage,Server & Storage,Dell,Dell,PowerEdge R7625,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R7625
+56,SATI-SRV-0081,server-storage,Server & Storage,Dell,Dell,PowerEdge T560,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge T560
+57,SATI-SRV-0082,server-storage,Server & Storage,Dell,Dell,PowerEdge R450,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R450
+58,SATI-SRV-0083,server-storage,Server & Storage,Dell,Dell,PowerEdge R550,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R550
+59,SATI-SRV-0084,server-storage,Server & Storage,Dell,Dell,PowerEdge R650xs,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R650xs
+60,SATI-SRV-0085,server-storage,Server & Storage,Dell,Dell,PowerEdge R750xs,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R750xs
+61,SATI-SRV-0086,server-storage,Server & Storage,Dell,Dell,PowerEdge R750,model,pending_verification,draft,request_quote,unknown,normal,Bộ nhớ tối đa 8 TB khi dùng 32 thanh LRDIMM 256 GB,Máy chủ Dell PowerEdge R750
+62,SATI-SRV-0087,server-storage,Server & Storage,Dell,Dell,PowerEdge T550,model,pending_verification,draft,request_quote,unknown,normal,"Tài liệu hãng có bản ghi bộ nhớ tối đa 1 TB, có bản ghi 2 TB; đang dùng 1 TB",Máy chủ Dell PowerEdge T550
+63,SATI-SRV-0088,server-storage,Server & Storage,Dell,Dell,PowerEdge R250,model,pending_verification,draft,request_quote,unknown,normal,"Chưa đối chiếu được card RAID, công suất nguồn và kích thước với tài liệu hãng",Máy chủ Dell PowerEdge R250
+64,SATI-SRV-0089,server-storage,Server & Storage,Dell,Dell,PowerEdge R350,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R350
+65,SATI-SRV-0090,server-storage,Server & Storage,Dell,Dell,PowerEdge T150,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge T150
+66,SATI-SRV-0091,server-storage,Server & Storage,Dell,Dell,PowerEdge T350,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge T350
+67,SATI-SRV-0092,server-storage,Server & Storage,Dell,Dell,PowerEdge R6515,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Dell PowerEdge R6515
+68,SATI-SRV-0093,server-storage,Server & Storage,HPE,HPE,ProLiant DL320 Gen12,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL320 Gen12
+69,SATI-SRV-0094,server-storage,Server & Storage,HPE,HPE,ProLiant DL325 Gen12,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL325 Gen12
+70,SATI-SRV-0095,server-storage,Server & Storage,HPE,HPE,ProLiant DL360 Gen12,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL360 Gen12
+71,SATI-SRV-0096,server-storage,Server & Storage,HPE,HPE,ProLiant DL380 Gen12,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL380 Gen12
+72,SATI-SRV-0097,server-storage,Server & Storage,HPE,HPE,ProLiant DL325 Gen11,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL325 Gen11
+73,SATI-SRV-0098,server-storage,Server & Storage,HPE,HPE,ProLiant DL345 Gen11,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL345 Gen11
+74,SATI-SRV-0099,server-storage,Server & Storage,HPE,HPE,ProLiant DL365 Gen11,model,pending_verification,draft,request_quote,unknown,normal,"QuickSpecs có chỗ ghi tối đa 6 TB, có chỗ ghi 3 TB",Máy chủ HPE ProLiant DL365 Gen11
+75,SATI-SRV-0100,server-storage,Server & Storage,HPE,HPE,ProLiant DL385 Gen11,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant DL385 Gen11
+76,SATI-SRV-0101,server-storage,Server & Storage,HPE,HPE,ProLiant ML110 Gen11,model,pending_verification,draft,request_quote,unknown,normal,"Số khay ổ 3.5 inch và 2.5 inch tùy khung máy, có thể gắn thêm lồng ổ",Máy chủ HPE ProLiant ML110 Gen11
+77,SATI-SRV-0102,server-storage,Server & Storage,HPE,HPE,ProLiant MicroServer Gen11,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ HPE ProLiant MicroServer Gen11
+78,SATI-SRV-0103,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR630 V4,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR630 V4
+79,SATI-SRV-0104,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR650 V4,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR650 V4
+80,SATI-SRV-0105,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR650a V4,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR650a V4
+81,SATI-SRV-0106,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR850 V4,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR850 V4
+82,SATI-SRV-0107,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR860 V4,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR860 V4
+83,SATI-SRV-0108,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR450 V4,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR450 V4
+84,SATI-SRV-0109,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR635 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR635 V3
+85,SATI-SRV-0110,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR645 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR645 V3
+86,SATI-SRV-0111,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR655 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR655 V3
+87,SATI-SRV-0112,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR665 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR665 V3
+88,SATI-SRV-0113,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR675 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR675 V3
+89,SATI-SRV-0114,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR850 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR850 V3
+90,SATI-SRV-0115,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem SR860 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem SR860 V3
+91,SATI-SRV-0116,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem ST45 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem ST45 V3
+92,SATI-SRV-0117,server-storage,Server & Storage,Lenovo,Lenovo,ThinkSystem ST50 V3,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Lenovo ThinkSystem ST50 V3
+93,SATI-SRV-0118,server-storage,Server & Storage,Cisco,Cisco,UCS C220 M8,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Cisco UCS C220 M8
+94,SATI-SRV-0119,server-storage,Server & Storage,Cisco,Cisco,UCS C240 M8,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Cisco UCS C240 M8
+95,SATI-SRV-0120,server-storage,Server & Storage,Cisco,Cisco,UCS C225 M8,model,pending_verification,draft,request_quote,unknown,normal,"3 TB với EPYC thế hệ 5, 1,5 TB với thế hệ 4",Máy chủ Cisco UCS C225 M8
+96,SATI-SRV-0121,server-storage,Server & Storage,Cisco,Cisco,UCS C245 M8,model,pending_verification,draft,request_quote,unknown,normal,Bộ nhớ tối đa tính theo 24 khe x 256 GB,Máy chủ Cisco UCS C245 M8
+97,SATI-SRV-0122,server-storage,Server & Storage,Cisco,Cisco,UCS C220 M7,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Cisco UCS C220 M7
+98,SATI-SRV-0123,server-storage,Server & Storage,Cisco,Cisco,UCS C240 M7,model,pending_verification,draft,request_quote,unknown,normal,,Máy chủ Cisco UCS C240 M7
+99,SATI-SRV-0124,server-storage,Server & Storage,Cisco,Cisco,UCS C220 M6,model,pending_verification,draft,request_quote,unknown,normal,Bộ nhớ tối đa tính theo 32 khe x 128 GB,Máy chủ Cisco UCS C220 M6
+100,SATI-SRV-0125,server-storage,Server & Storage,Cisco,Cisco,UCS C240 M6,model,pending_verification,draft,request_quote,unknown,normal,Bộ nhớ tối đa tính theo 32 khe x 256 GB,Máy chủ Cisco UCS C240 M6
