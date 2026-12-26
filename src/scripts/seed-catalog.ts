@@ -49,6 +49,16 @@ for (const [i, cat] of CATEGORIES.entries()) {
     specDefinitions: cat.specs.map((key) => ({ definition: specIds.get(key)!, requiredForVerified: false })),
   }
   const doc = found.docs[0] ?? (await payload.create({ collection: 'categories', data, overrideAccess: true, context: ctx }))
+  // Danh mục đã có: chỉ gắn thêm thông số mới, giữ nguyên thứ tự và thiết lập người quản trị đã chỉnh
+  if (found.docs[0]) {
+    const current = (doc.specDefinitions ?? []).map((s) => ({ ...s, definition: String(typeof s.definition === 'object' ? s.definition.id : s.definition) }))
+    const have = new Set(current.map((s) => s.definition))
+    const missing = data.specDefinitions.filter((s) => !have.has(s.definition))
+    if (missing.length) {
+      await payload.update({ collection: 'categories', id: doc.id, data: { specDefinitions: [...current, ...missing] }, overrideAccess: true, context: { skipAudit: true } })
+      payload.logger.info(`Danh mục ${cat.slug}: gắn thêm ${missing.length} thông số`)
+    }
+  }
   categoryIds.set(cat.slug, String(doc.id))
 }
 payload.logger.info(`Danh mục: ${categoryIds.size}`)

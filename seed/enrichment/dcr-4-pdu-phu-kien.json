@@ -1,0 +1,952 @@
+{
+  "products": [
+    {
+      "code": "SATI-DCR-0103",
+      "model": "TMC-PDU62",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-dien-rack-6-cong-co-cong-tac-41.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "6",
+        "pdu_outlet_type": "Đa năng",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/6-port-da-nang-10-a.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 6 ổ đa năng lắp ngang 1U TMC Rack TMC-PDU62, có công tắc, chuẩn 19 inch, dùng cho tủ mạng, tủ rack.",
+      "full_description": [
+        "Thanh nguồn PDU 6 ổ đa năng lắp ngang 1U TMC Rack TMC-PDU62, có công tắc, chuẩn 19 inch, dùng cho tủ mạng, tủ rack.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "6 ổ đa năng, tổng 6 ổ cắm.",
+            "Có công tắc nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Dây nguồn 2 lõi."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0104",
+      "model": "TMC-PDU6CB",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-dien-rack-6-cong-co-cb.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "6",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "20",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/6-port-co-cb-1.1.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/pdu-6-port-khong-dau-cam-2.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/6-port-cb-co-jack-2-2.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 6 ổ đa năng 20A lắp ngang 1U TMC Rack TMC-PDU6CB, MCB 20A 4,5 kA, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 6 ổ đa năng 20A lắp ngang 1U TMC Rack TMC-PDU6CB, MCB 20A 4,5 kA, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "6 ổ đa năng, tổng 6 ổ cắm.",
+            "Aptomat MCB 20A 4,5 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0105",
+      "model": "TMC-PDU6CBW",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/thanh-nguon-pdu-6-cong-da-nang.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "6",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "20",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/files/6-port-cb-ganh-tuong.jpg",
+        "https://phukienturack.com/uploads/shops/files/6-port-da-nang-1-watermart-2.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 6 ổ đa năng 20A lắp ngang 1U TMC Rack TMC-PDU6CBW, MCB 20A 4,5 kA, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 6 ổ đa năng 20A lắp ngang 1U TMC Rack TMC-PDU6CBW, MCB 20A 4,5 kA, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "6 ổ đa năng, tổng 6 ổ cắm.",
+            "Aptomat MCB 20A 4,5 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0106",
+      "model": "TMC-PDU6CBC13",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-dien-rack-6-cong-co-cb-c13.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "6",
+        "pdu_outlet_type": "C13",
+        "rated_current_a": "20",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/6-port-c13-co-cb.jpg",
+        "https://phukienturack.com/uploads/shops/files/6-port-c13-1qq.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 6 ổ C13 20A lắp ngang 1U TMC Rack TMC-PDU6CBC13, MCB 20A 4,5 kA, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 6 ổ C13 20A lắp ngang 1U TMC Rack TMC-PDU6CBC13, MCB 20A 4,5 kA, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "6 ổ C13, tổng 6 ổ cắm.",
+            "Aptomat MCB 20A 4,5 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0107",
+      "model": "TMC-PDU6CBC19",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/thanh-nguon-pdu-6-cong-c19.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "6",
+        "pdu_outlet_type": "C19",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/files/6-port-c19-co-cb-32a-2.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 6 ổ C19 32A lắp ngang 1U TMC Rack TMC-PDU6CBC19, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 4U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 6 ổ C19 32A lắp ngang 1U TMC Rack TMC-PDU6CBC19, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 4U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "6 ổ C19, tổng 6 ổ cắm.",
+            "Aptomat MCB 32A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0108",
+      "model": "TMC-PDU8",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-cam-dien-8-cong-da-nang-20a.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "8",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "20",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/files/8-port-da-nang-cong-tac-2.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 8 ổ đa năng 20A lắp ngang 1U TMC Rack TMC-PDU8, có công tắc, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 8 ổ đa năng 20A lắp ngang 1U TMC Rack TMC-PDU8, có công tắc, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "8 ổ đa năng, tổng 8 ổ cắm.",
+            "Có công tắc và đèn báo nguồn.",
+            "Dòng định mức 20A.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0109",
+      "model": "TMC-PDU12C13",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-cam-dien-12-cong-20a-chuan-c13.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "C13",
+        "rated_current_a": "20",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/files/12-port-c13-cong-tac2.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 12 ổ C13 20A lắp ngang 1U TMC Rack TMC-PDU12C13, có công tắc, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 12 ổ C13 20A lắp ngang 1U TMC Rack TMC-PDU12C13, có công tắc, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "12 ổ C13, tổng 12 ổ cắm.",
+            "Có công tắc và đèn báo nguồn.",
+            "Dòng định mức 20A.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0110",
+      "model": "TMC-PDU12C13C19",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-cam-dien-10-cong-c13-2-cong-c19.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "1",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "C13, C19",
+        "rated_current_a": "20",
+        "dimensions_mm": "50 × 50 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/12port-c13c19-1.jpg",
+        "https://phukienturack.com/uploads/shops/2025_08/12port-c13c19-2_1.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 10 ổ C13 và 2 ổ C19 20A lắp ngang 1U TMC Rack TMC-PDU12C13C19, có công tắc, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 10 ổ C13 và 2 ổ C19 20A lắp ngang 1U TMC Rack TMC-PDU12C13C19, có công tắc, điện áp vào 220–250 V, dùng cho tủ 6U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "10 ổ C13 và 2 ổ C19, tổng 12 ổ cắm.",
+            "Có công tắc nguồn.",
+            "Dòng định mức 20A.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 1U.",
+            "Kích thước rộng 50 × cao 50 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0111",
+      "model": "TMC-PDU12CB19INCH",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-cam-dien-da-nang-12-cong-cb-32a-chuan-19.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "2",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 95 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/12-port-cb.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/12-port-2u-ko-jac_1.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/12-port-2u-co-jack_1.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 12 ổ đa năng 32A lắp ngang 2U TMC Rack TMC-PDU12CB19INCH, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 10U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 12 ổ đa năng 32A lắp ngang 2U TMC Rack TMC-PDU12CB19INCH, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 10U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "12 ổ đa năng, tổng 12 ổ cắm.",
+            "Aptomat MCB 32A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 2U.",
+            "Kích thước rộng 50 × cao 95 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0112",
+      "model": "TMC-PDU12CBUC13",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/thanh-nguon-pdu-6-cong-da-nang-6-cong-c13-chuan-19inch.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "2",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "Đa năng, C13",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 95 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/6-port-c12.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 6 ổ đa năng và 6 ổ C13 32A lắp ngang 2U TMC Rack TMC-PDU12CBUC13, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 10U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 6 ổ đa năng và 6 ổ C13 32A lắp ngang 2U TMC Rack TMC-PDU12CBUC13, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 10U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "6 ổ đa năng và 6 ổ C13, tổng 12 ổ cắm.",
+            "Aptomat MCB 32A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 2U.",
+            "Kích thước rộng 50 × cao 95 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0113",
+      "model": "TMC-PDU20CBC13C19",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-cam-dien-20-cong-16-c13-4-cong-c19.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "2",
+        "pdu_type": "Basic",
+        "pdu_outlets": "20",
+        "pdu_outlet_type": "C13, C19",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 95 × 500 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/20c13-4c19.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/20-port-c13c19-2u-ko-phich.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/20-port-c13c19-2u-phich-3-chan.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 16 ổ C13 và 4 ổ C19 32A lắp ngang 2U TMC Rack TMC-PDU20CBC13C19, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 10U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 16 ổ C13 và 4 ổ C19 32A lắp ngang 2U TMC Rack TMC-PDU20CBC13C19, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 10U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "16 ổ C13 và 4 ổ C19, tổng 20 ổ cắm.",
+            "Aptomat MCB 32A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp ngang trên thanh rack 19 inch, chiếm 2U.",
+            "Kích thước rộng 50 × cao 95 × dài 500 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0114",
+      "model": "TMC-PDU12CB16",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/thanh-nguon-pdu-12-cong-da-nang-mcb16a.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "0",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "16",
+        "dimensions_mm": "50 × 50 × 870 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/12-port-da-nang-11.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/12-port-ko-jack_1.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/12-port-3-jack-shopee.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 12 ổ đa năng 16A lắp dọc tủ TMC Rack TMC-PDU12CB16, MCB 16A 6 kA, điện áp vào 220–250 V, dùng cho tủ 20U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 12 ổ đa năng 16A lắp dọc tủ TMC Rack TMC-PDU12CB16, MCB 16A 6 kA, điện áp vào 220–250 V, dùng cho tủ 20U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "12 ổ đa năng, tổng 12 ổ cắm.",
+            "Aptomat MCB 16A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp dọc theo thân tủ, không chiếm U thiết bị.",
+            "Kích thước rộng 50 × cao 50 × dài 870 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0115",
+      "model": "TMC-PDU12CB",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-dien-rack-12-cong.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "0",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 50 × 870 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/12-port-da-nang-11.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/12-port-ko-jack_1.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/12-port-3-jack-shopee.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 12 ổ đa năng 32A lắp dọc tủ TMC Rack TMC-PDU12CB, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 20U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 12 ổ đa năng 32A lắp dọc tủ TMC Rack TMC-PDU12CB, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 20U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "12 ổ đa năng, tổng 12 ổ cắm.",
+            "Aptomat MCB 32A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp dọc theo thân tủ, không chiếm U thiết bị.",
+            "Kích thước rộng 50 × cao 50 × dài 870 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0116",
+      "model": "TMC-PDU12CBC13",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/thanh-nguon-pdu-12-cong-c13.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "0",
+        "pdu_type": "Basic",
+        "pdu_outlets": "12",
+        "pdu_outlet_type": "C13",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 50 × 870 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/12-port-c13-water.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 12 ổ C13 32A lắp dọc tủ TMC Rack TMC-PDU12CBC13, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 20U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 12 ổ C13 32A lắp dọc tủ TMC Rack TMC-PDU12CBC13, MCB 32A 6 kA, điện áp vào 220–250 V, dùng cho tủ 20U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "12 ổ C13, tổng 12 ổ cắm.",
+            "Aptomat MCB 32A 6 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp dọc theo thân tủ, không chiếm U thiết bị.",
+            "Kích thước rộng 50 × cao 50 × dài 870 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 2,5 mm², dài 1,5 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0117",
+      "model": "TMC-PDU24CB",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/o-dien-rack-24-cong-cb.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "0",
+        "pdu_type": "Basic",
+        "pdu_outlets": "24",
+        "pdu_outlet_type": "Đa năng",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 50 × 1450 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/24-port-da-nang-11.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 24 ổ đa năng 32A lắp dọc tủ TMC Rack TMC-PDU24CB, MCB 32A 10 kA, điện áp vào 220–250 V, dùng cho tủ 36U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 24 ổ đa năng 32A lắp dọc tủ TMC Rack TMC-PDU24CB, MCB 32A 10 kA, điện áp vào 220–250 V, dùng cho tủ 36U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "24 ổ đa năng, tổng 24 ổ cắm.",
+            "Aptomat MCB 32A 10 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp dọc theo thân tủ, không chiếm U thiết bị.",
+            "Kích thước rộng 50 × cao 50 × dài 1450 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 4 mm², dài 1,8 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho switch, router, modem, đầu ghi và thiết bị dùng phích cắm phổ thông trong tủ rack. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0118",
+      "model": "TMC-PDU24CBC13C19",
+      "official_url": "https://phukienturack.com/thanh-nguon-pdu-cho-tu-rack-tu-mang/thanh-nguon-24-cong-chuan-c13-c19.html",
+      "specs": {
+        "rack_equipment_type": "Thanh nguồn PDU",
+        "rack_units": "0",
+        "pdu_type": "Basic",
+        "pdu_outlets": "24",
+        "pdu_outlet_type": "C13, C19",
+        "rated_current_a": "32",
+        "dimensions_mm": "50 × 50 × 1450 (rộng × cao × dài)",
+        "input_voltage": "220–250 V",
+        "material": "Thép CT3 sơn tĩnh điện",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/24-port-c13-c19.jpg",
+        "https://phukienturack.com/uploads/shops/2021_07/24portc13c19.jpg"
+      ],
+      "short_description": "Thanh nguồn PDU 20 ổ C13 và 4 ổ C19 32A lắp dọc tủ TMC Rack TMC-PDU24CBC13C19, MCB 32A 10 kA, điện áp vào 220–250 V, dùng cho tủ 36U đến 45U.",
+      "full_description": [
+        "Thanh nguồn PDU 20 ổ C13 và 4 ổ C19 32A lắp dọc tủ TMC Rack TMC-PDU24CBC13C19, MCB 32A 10 kA, điện áp vào 220–250 V, dùng cho tủ 36U đến 45U.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "20 ổ C13 và 4 ổ C19, tổng 24 ổ cắm.",
+            "Aptomat MCB 32A 10 kA bảo vệ quá tải, kèm đèn báo nguồn.",
+            "Lắp dọc theo thân tủ, không chiếm U thiết bị.",
+            "Kích thước rộng 50 × cao 50 × dài 1450 mm, vỏ thép CT3 sơn tĩnh điện đen sần.",
+            "Dây nguồn 3 × 4 mm², dài 1,8 m; có thể đặt chiều dài khác.",
+            "Đầu vào để chờ, chưa gồm phích cắm: chọn loại 3 chấu, C14, C20 hoặc công nghiệp khi đặt hàng.",
+            "Điện áp vào 220–250 V."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp cấp nguồn cho máy chủ, thiết bị lưu trữ và switch dùng dây nguồn chuẩn IEC trong phòng server. Cần tính tổng dòng tải của thiết bị trước khi chọn PDU.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0119",
+      "model": "TMC-S600B-B",
+      "official_url": "https://phukienturack.com/phu-kien-tu-rack-tu-mang-phu-kien-tu-rack-tu-mang-khay-truot/khay-truot-sau-600-chat-luong-tmc-rack.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "rack_depth_mm": "600",
+        "max_load_kg": "10",
+        "material": "Thép tấm dày 1–1,2 mm, đột lỗ",
+        "rack_units": "1",
+        "color": "Đen, ghi"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02729.jpg",
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02721.jpg",
+        "https://phukienturack.com/uploads/shops/khay-truot.jpg"
+      ],
+      "short_description": "Khay trượt tủ rack sâu 600 mm TMC Rack TMC-S600B-B: khay sâu 400 mm, tải 10–15 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+      "full_description": [
+        "Khay trượt tủ rack sâu 600 mm TMC Rack TMC-S600B-B: khay sâu 400 mm, tải 10–15 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều sâu khay 400 mm, dùng cho tủ rack sâu 600 mm.",
+            "Tải trọng 10–15 kg.",
+            "Kéo ra vào được, cao 1U, dễ thao tác với thiết bị trên khay.",
+            "Thép tấm dày 1–1,2 mm, đột lỗ để thông thoáng và giảm khối lượng.",
+            "Bắt vào khung tiêu chuẩn bằng 4 vít ở hai bên thành khay."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp đặt thiết bị không có tai bắt rack: máy chủ tower, NAS để bàn, modem, bộ chuyển đổi quang, bàn phím và màn hình quản trị.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0120",
+      "model": "TMC-S800-B",
+      "official_url": "https://phukienturack.com/phu-kien-tu-rack-tu-mang-phu-kien-tu-rack-tu-mang-khay-truot/khay-truot-800-chat-luong-tmc-rack.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "rack_depth_mm": "800",
+        "max_load_kg": "15",
+        "material": "Thép tấm dày 1–1,2 mm, đột lỗ",
+        "rack_units": "1",
+        "color": "Đen, ghi"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02729.jpg",
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02721.jpg",
+        "https://phukienturack.com/uploads/shops/khay-truot.jpg"
+      ],
+      "short_description": "Khay trượt tủ rack sâu 800 mm TMC Rack TMC-S800-B: khay sâu 600 mm, tải 15–25 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+      "full_description": [
+        "Khay trượt tủ rack sâu 800 mm TMC Rack TMC-S800-B: khay sâu 600 mm, tải 15–25 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều sâu khay 600 mm, dùng cho tủ rack sâu 800 mm.",
+            "Tải trọng 15–25 kg.",
+            "Kéo ra vào được, cao 1U, dễ thao tác với thiết bị trên khay.",
+            "Thép tấm dày 1–1,2 mm, đột lỗ để thông thoáng và giảm khối lượng.",
+            "Bắt vào khung tiêu chuẩn bằng 4 vít ở hai bên thành khay."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp đặt thiết bị không có tai bắt rack: máy chủ tower, NAS để bàn, modem, bộ chuyển đổi quang, bàn phím và màn hình quản trị.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0121",
+      "model": "TMC-S1000-B",
+      "official_url": "https://phukienturack.com/phu-kien-tu-rack-tu-mang-phu-kien-tu-rack-tu-mang-khay-truot/khay-truot-1000-chat-luong-tmc-rack.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "rack_depth_mm": "1000",
+        "max_load_kg": "25",
+        "material": "Thép tấm dày 1–1,2 mm, đột lỗ",
+        "rack_units": "1"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02729.jpg",
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02721.jpg"
+      ],
+      "short_description": "Khay trượt tủ rack sâu 1000 mm TMC Rack TMC-S1000-B: khay sâu 760 mm, tải 25–30 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+      "full_description": [
+        "Khay trượt tủ rack sâu 1000 mm TMC Rack TMC-S1000-B: khay sâu 760 mm, tải 25–30 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều sâu khay 760 mm, dùng cho tủ rack sâu 1000 mm.",
+            "Tải trọng 25–30 kg.",
+            "Kéo ra vào được, cao 1U, dễ thao tác với thiết bị trên khay.",
+            "Thép tấm dày 1–1,2 mm, đột lỗ để thông thoáng và giảm khối lượng.",
+            "Bắt vào khung tiêu chuẩn bằng 4 vít ở hai bên thành khay."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp đặt thiết bị không có tai bắt rack: máy chủ tower, NAS để bàn, modem, bộ chuyển đổi quang, bàn phím và màn hình quản trị.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0122",
+      "model": "TMC-F800B-B",
+      "official_url": "https://phukienturack.com/phu-kien-tu-rack-tu-mang-Khay-Co-Dinh/khay-co-dinh-800-chat-luong-tmc-rack.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "rack_depth_mm": "800",
+        "max_load_kg": "30",
+        "material": "Thép tấm dày 1–1,2 mm, đột lỗ",
+        "color": "Đen"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02705.jpg"
+      ],
+      "short_description": "Khay cố định tủ rack sâu 800 mm TMC Rack TMC-F800B-B: khay sâu 600 mm, tải 30–45 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+      "full_description": [
+        "Khay cố định tủ rack sâu 800 mm TMC Rack TMC-F800B-B: khay sâu 600 mm, tải 30–45 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều sâu khay 600 mm, dùng cho tủ rack sâu 800 mm.",
+            "Tải trọng 30–45 kg.",
+            "Thép tấm dày 1–1,2 mm, đột lỗ để thông thoáng và giảm khối lượng.",
+            "Bắt vào khung tiêu chuẩn bằng 4 vít ở hai bên thành khay."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp đặt thiết bị không có tai bắt rack: máy chủ tower, NAS để bàn, modem, bộ chuyển đổi quang, UPS nhỏ trong mức tải cho phép.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0123",
+      "model": "TMC-F1000-B",
+      "official_url": "https://phukienturack.com/phu-kien-tu-rack-tu-mang-Khay-Co-Dinh/khay-co-dinh-1000-chat-luong-tmc-rack.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "rack_depth_mm": "1000",
+        "max_load_kg": "45",
+        "material": "Thép tấm dày 1–1,2 mm, đột lỗ"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/temp_pic/dsc02705.jpg"
+      ],
+      "short_description": "Khay cố định tủ rack sâu 1000 mm TMC Rack TMC-F1000-B: khay sâu 760 mm, tải 45–55 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+      "full_description": [
+        "Khay cố định tủ rack sâu 1000 mm TMC Rack TMC-F1000-B: khay sâu 760 mm, tải 45–55 kg, thép đột lỗ thông thoáng, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều sâu khay 760 mm, dùng cho tủ rack sâu 1000 mm.",
+            "Tải trọng 45–55 kg.",
+            "Thép tấm dày 1–1,2 mm, đột lỗ để thông thoáng và giảm khối lượng.",
+            "Bắt vào khung tiêu chuẩn bằng 4 vít ở hai bên thành khay."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp đặt thiết bị không có tai bắt rack: máy chủ tower, NAS để bàn, modem, bộ chuyển đổi quang, UPS nhỏ trong mức tải cho phép.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0124",
+      "model": "TMC-VCM42U",
+      "official_url": "https://phukienturack.com/thanh-quan-ly-cap/thanh-quan-ly-cap-doc-42u.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "dimensions_mm": "80 × 50 × 1720 (rộng × cao × dài)"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2020_11_11/dsc00238.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/quan-ly-cap-42u.jpg"
+      ],
+      "short_description": "Thanh quản lý cáp dọc TMC Rack TMC-VCM42U cho tủ rack 42U, dài 172 cm, rộng 8 cm, cao 5 cm, giúp bó cáp gọn dọc thân tủ.",
+      "full_description": [
+        "Thanh quản lý cáp dọc TMC Rack TMC-VCM42U cho tủ rack 42U, dài 172 cm, rộng 8 cm, cao 5 cm, giúp bó cáp gọn dọc thân tủ.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Dùng cho tủ rack 42U.",
+            "Kích thước dài 172 × rộng 8 × cao 5 cm.",
+            "Gom cáp chạy dọc thân tủ, giúp tủ gọn và dễ bảo trì."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp tủ 42U trong phòng server có nhiều dây nhảy và cáp nguồn cần tách tuyến.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0125",
+      "model": "TMC-HCM1U",
+      "official_url": "https://phukienturack.com/thanh-quan-ly-cap/thanh-quan-ly-cap-ngang-cho-tu-rack-1u-tmc-rack.html",
+      "specs": {
+        "rack_equipment_type": "Phụ kiện tủ rack",
+        "rack_units": "1",
+        "material": "Thép"
+      },
+      "images": [
+        "https://phukienturack.com/uploads/shops/2021_07/thanh-quan-ly-cap-ngang-den.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/qlc-tmc-2-2.jpg",
+        "https://phukienturack.com/uploads/shops/2020_11_11/qlc-tmc-2_1.jpg"
+      ],
+      "short_description": "Thanh quản lý cáp ngang TMC Rack TMC-HCM1U cao 1U, chuẩn 19 inch, giúp sắp xếp dây nhảy giữa switch và patch panel gọn gàng.",
+      "full_description": [
+        "Thanh quản lý cáp ngang TMC Rack TMC-HCM1U cao 1U, chuẩn 19 inch, giúp sắp xếp dây nhảy giữa switch và patch panel gọn gàng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 1U, lắp trên thanh rack chuẩn 19 inch.",
+            "Vật liệu thép.",
+            "Giữ dây nhảy theo hàng, dễ dò và thay dây khi có sự cố."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp xen kẽ giữa switch và patch panel trong tủ mạng, tủ rack.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    }
+  ]
+}

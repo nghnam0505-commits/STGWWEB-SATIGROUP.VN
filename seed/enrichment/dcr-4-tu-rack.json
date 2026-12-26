@@ -1,0 +1,4045 @@
+{
+  "products": [
+    {
+      "code": "SATI-DCR-0026",
+      "model": "TM426BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-42u-sau-d600-1-canh-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "95"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/42U-%C4%90EN-L%C6%AF%E1%BB%9AI-BB.jpg"
+      ],
+      "short_description": "Tủ rack 42U D600 cửa lưới đen TMC Rack TM426BN-B: rộng 600 × sâu 600 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D600 cửa lưới đen TMC Rack TM426BN-B: rộng 600 × sâu 600 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 600 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0027",
+      "model": "TM4262BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-42u-sau-d600-2-canh-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "95"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/42U-2CACNHMT.jpg"
+      ],
+      "short_description": "Tủ rack 42U D600 cánh đôi cửa lưới đen TMC Rack TM4262BN-B: rộng 600 × sâu 600 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D600 cánh đôi cửa lưới đen TMC Rack TM4262BN-B: rộng 600 × sâu 600 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 600 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0028",
+      "model": "TM4282BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-42u-sau-d800-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "100"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/42U-2CACNHMT.jpg"
+      ],
+      "short_description": "Tủ rack 42U D800 cánh đôi cửa lưới đen TMC Rack TM4282BN-B: rộng 600 × sâu 800 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D800 cánh đôi cửa lưới đen TMC Rack TM4282BN-B: rộng 600 × sâu 800 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 800 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "2 thanh quản lý cáp dọc tích hợp trong tủ.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0029",
+      "model": "TM428BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-42u-sau-d800-cua-canh-doi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "max_load_kg": "800"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/42U-%C4%90EN-L%C6%AF%E1%BB%9AI-BB.jpg"
+      ],
+      "short_description": "Tủ rack 42U D800 cửa lưới đen TMC Rack TM428BN-B: rộng 600 × sâu 800 × cao 2020 mm, tải trọng 800 kg, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D800 cửa lưới đen TMC Rack TM428BN-B: rộng 600 × sâu 800 × cao 2020 mm, tải trọng 800 kg, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 800 × cao 2020 mm (chưa gồm bánh xe).",
+            "Không gian sử dụng bên trong cao 1890 × rộng 482,6 × sâu 600 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Tải trọng theo nhà sản xuất: 800 kg.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0030",
+      "model": "TM4210BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-42u-sau-d1000-2-canh-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "110"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/42U-%C4%90EN-L%C6%AF%E1%BB%9AI-BB.jpg"
+      ],
+      "short_description": "Tủ rack 42U D1000 cửa lưới đen TMC Rack TM4210BN-B: rộng 600 × sâu 1000 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D1000 cửa lưới đen TMC Rack TM4210BN-B: rộng 600 × sâu 1000 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 1000 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0031",
+      "model": "TM42102BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-42u-sau-d1000-canh-doi-truoc-tmc-rack-19-ma-san-pham-tm42102bn-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2021/06/42U-2CACNHMT-1.jpg"
+      ],
+      "short_description": "Tủ rack 42U D1000 cánh đôi cửa lưới đen TMC Rack TM42102BN-B: rộng 600 × sâu 1000 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D1000 cánh đôi cửa lưới đen TMC Rack TM42102BN-B: rộng 600 × sâu 1000 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 1000 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0032",
+      "model": "TM4210BG-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-42u-sau-d1000-den-cua-kieng-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa kính",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2019/11/42U1000-1-ww.jpg"
+      ],
+      "short_description": "Tủ rack 42U D1000 cửa kính đen TMC Rack TM4210BG-B: rộng 600 × sâu 1000 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U D1000 cửa kính đen TMC Rack TM4210BG-B: rộng 600 × sâu 1000 × cao 2020 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 600 × sâu 1000 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước kính, dễ quan sát thiết bị bên trong mà không cần mở tủ.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0033",
+      "model": "TM42810BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-42u-sau-d1000-1-canh-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "42",
+        "rack_width_mm": "800",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "800 × 1000 × 2020 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "110"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/42UR8.jpg"
+      ],
+      "short_description": "Tủ rack 42U W800 D1000 cánh đôi cửa lưới đen TMC Rack TM42810BN-B: rộng 800 × sâu 1000 × cao 2020 mm, 4 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 42U W800 D1000 cánh đôi cửa lưới đen TMC Rack TM42810BN-B: rộng 800 × sâu 1000 × cao 2020 mm, 4 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 42U, kích thước ngoài rộng 800 × sâu 1000 × cao 2020 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "4 thanh quản lý cáp dọc tích hợp trong tủ.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "4 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0034",
+      "model": "TM366WN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-36u-sau-d600-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "36",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Trắng",
+        "dimensions_mm": "600 × 600 × 1760 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/32u-36u-1.jpg",
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/34f059064712a44cfd03.png",
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/5cdf31252f31cc6f9520.jpg"
+      ],
+      "short_description": "Tủ rack 36U D600 cửa lưới trắng TMC Rack TM366WN-B: rộng 600 × sâu 600 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 36U D600 cửa lưới trắng TMC Rack TM366WN-B: rộng 600 × sâu 600 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 36U, kích thước ngoài rộng 600 × sâu 600 × cao 1760 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "36 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0035",
+      "model": "TM366BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-36u-sau-d600den-luoi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "36",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1760 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/36U-%C4%90EN-L%C6%AF%E1%BB%9AI-B2.jpg"
+      ],
+      "short_description": "Tủ rack 36U D600 cửa lưới đen TMC Rack TM366BN-B: rộng 600 × sâu 600 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 36U D600 cửa lưới đen TMC Rack TM366BN-B: rộng 600 × sâu 600 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 36U, kích thước ngoài rộng 600 × sâu 600 × cao 1760 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "36 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0036",
+      "model": "TM368BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-36u-sau-d800-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "36",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 1760 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "95"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/36U-%C4%90EN-L%C6%AF%E1%BB%9AI-B2.jpg"
+      ],
+      "short_description": "Tủ rack 36U D800 cửa lưới đen TMC Rack TM368BN-B: rộng 600 × sâu 800 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 36U D800 cửa lưới đen TMC Rack TM368BN-B: rộng 600 × sâu 800 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 36U, kích thước ngoài rộng 600 × sâu 800 × cao 1760 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "36 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0037",
+      "model": "TM3610BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-36u-sau-d1000-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "36",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 1760 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "95"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/36U-%C4%90EN-L%C6%AF%E1%BB%9AI-B2.jpg"
+      ],
+      "short_description": "Tủ rack 36U D1000 cửa lưới đen TMC Rack TM3610BN-B: rộng 600 × sâu 1000 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 36U D1000 cửa lưới đen TMC Rack TM3610BN-B: rộng 600 × sâu 1000 × cao 1760 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 36U, kích thước ngoài rộng 600 × sâu 1000 × cao 1760 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "36 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0038",
+      "model": "TM326BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-32u-sau-d600-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "32",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1580 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "85"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/32U-%C4%90EN-L%C6%AF%E1%BB%9AI-B1.jpg"
+      ],
+      "short_description": "Tủ rack 32U D600 cửa lưới đen TMC Rack TM326BN-B: rộng 600 × sâu 600 × cao 1580 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 32U D600 cửa lưới đen TMC Rack TM326BN-B: rộng 600 × sâu 600 × cao 1580 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 32U, kích thước ngoài rộng 600 × sâu 600 × cao 1580 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "32 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0039",
+      "model": "TM328BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-32u-sau-d800-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "32",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 1580 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "85"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/36U-%C4%90EN-L%C6%AF%E1%BB%9AI-B2.jpg",
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/32ud800.jpg"
+      ],
+      "short_description": "Tủ rack 32U D800 cửa lưới đen TMC Rack TM328BN-B: rộng 600 × sâu 800 × cao 1580 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 32U D800 cửa lưới đen TMC Rack TM328BN-B: rộng 600 × sâu 800 × cao 1580 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 32U, kích thước ngoài rộng 600 × sâu 800 × cao 1580 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "32 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0040",
+      "model": "TM3210BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-32u-sau-d1000-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "32",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 1580 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "90"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/32U-%C4%90EN-L%C6%AF%E1%BB%9AI-B1.jpg"
+      ],
+      "short_description": "Tủ rack 32U D1000 cửa lưới đen TMC Rack TM3210BN-B: rộng 600 × sâu 1000 × cao 1580 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 32U D1000 cửa lưới đen TMC Rack TM3210BN-B: rộng 600 × sâu 1000 × cao 1580 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 32U, kích thước ngoài rộng 600 × sâu 1000 × cao 1580 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "32 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0041",
+      "model": "TM276BG-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-27u-kinh-sau-d600-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa kính",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/03/20u-kinh.jpg"
+      ],
+      "short_description": "Tủ rack 27U D600 cửa kính đen TMC Rack TM276BG-B: rộng 600 × sâu 600 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D600 cửa kính đen TMC Rack TM276BG-B: rộng 600 × sâu 600 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 600 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước kính, dễ quan sát thiết bị bên trong mà không cần mở tủ.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "28 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0042",
+      "model": "TM276BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-27u-sau-d600-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "70"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/27u800-2.png"
+      ],
+      "short_description": "Tủ rack 27U D600 cửa lưới đen TMC Rack TM276BN-B: rộng 600 × sâu 600 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D600 cửa lưới đen TMC Rack TM276BN-B: rộng 600 × sâu 600 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 600 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "28 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0043",
+      "model": "TM276BNL-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-27u-sau-d600-khung-han-lien-tmc-rack-19-ma-san-pham-tm276bnl-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1310 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "max_load_kg": "300"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2026/04/20U-den-luoi-khung-lien-1.jpg"
+      ],
+      "short_description": "Tủ rack 27U D600 khung hàn liền cửa lưới đen TMC Rack TM276BNL-B: rộng 600 × sâu 600 × cao 1310 mm, tải trọng 300 kg, 1 quạt tản nhiệt, chuẩn 19 inch.",
+      "full_description": [
+        "Tủ rack 27U D600 khung hàn liền cửa lưới đen TMC Rack TM276BNL-B: rộng 600 × sâu 600 × cao 1310 mm, tải trọng 300 kg, 1 quạt tản nhiệt, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 600 × cao 1310 mm (chưa gồm bánh xe).",
+            "Không gian sử dụng bên trong cao 1215 × rộng 482,6 × sâu 400 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Tải trọng theo nhà sản xuất: 300 kg.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Hai cánh hông hàn liền với khung, không tháo rời.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "28 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0044",
+      "model": "TM2762BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-27u-sau-d600-canh-doi-truoc-tmc-rack-19-ma-san-pham-tm2762bn-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2021/06/27U-2CANH-2.jpg"
+      ],
+      "short_description": "Tủ rack 27U D600 cánh đôi cửa lưới đen TMC Rack TM2762BN-B: rộng 600 × sâu 600 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D600 cánh đôi cửa lưới đen TMC Rack TM2762BN-B: rộng 600 × sâu 600 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 600 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0045",
+      "model": "TM278BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-27u-sau-d800-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "75"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/27u800-2.png"
+      ],
+      "short_description": "Tủ rack 27U D800 cửa lưới đen TMC Rack TM278BN-B: rộng 600 × sâu 800 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D800 cửa lưới đen TMC Rack TM278BN-B: rộng 600 × sâu 800 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 800 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "28 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0046",
+      "model": "TM2782BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-27u-sau-d800-canh-doi-truoc-tmc-rack-19-ma-san-pham-tm2782bn-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2021/06/27U-2CANH-2.jpg"
+      ],
+      "short_description": "Tủ rack 27U D800 cánh đôi cửa lưới đen TMC Rack TM2782BN-B: rộng 600 × sâu 800 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D800 cánh đôi cửa lưới đen TMC Rack TM2782BN-B: rộng 600 × sâu 800 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 800 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0047",
+      "model": "TM2710BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-27u-sau-d1000-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "80"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/27u800-2.png"
+      ],
+      "short_description": "Tủ rack 27U D1000 cửa lưới đen TMC Rack TM2710BN-B: rộng 600 × sâu 1000 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D1000 cửa lưới đen TMC Rack TM2710BN-B: rộng 600 × sâu 1000 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 1000 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "28 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0048",
+      "model": "TM27102BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-27u-sau-d1000-canh-doi-truoc-tmc-rack-19-ma-san-pham-tm27102bn-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "27",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới, cánh đôi trước",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 1355 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2021/06/27U-2CANH-2.jpg"
+      ],
+      "short_description": "Tủ rack 27U D1000 cánh đôi cửa lưới đen TMC Rack TM27102BN-B: rộng 600 × sâu 1000 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 27U D1000 cánh đôi cửa lưới đen TMC Rack TM27102BN-B: rộng 600 × sâu 1000 × cao 1355 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 27U, kích thước ngoài rộng 600 × sâu 1000 × cao 1355 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước hai cánh lưới, thông thoáng và cần ít khoảng trống khi mở.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "40 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0049",
+      "model": "TM206BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-20u-sau-d600-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "20",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 1056 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "55"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/20U-KHUNG-ROI-HANG-B.jpg"
+      ],
+      "short_description": "Tủ rack 20U D600 cửa lưới đen TMC Rack TM206BN-B: rộng 600 × sâu 600 × cao 1056 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 20U D600 cửa lưới đen TMC Rack TM206BN-B: rộng 600 × sâu 600 × cao 1056 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 20U, kích thước ngoài rộng 600 × sâu 600 × cao 1056 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "24 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0050",
+      "model": "TM206BNL-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-20u-sau-d600-khung-han-lien-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "20",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 972 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "max_load_kg": "200"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2018/12/20U-%C4%90EN-L%C6%AF%E1%BB%9AI-KL-B.jpg",
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/khoa-va-num.jpg",
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/danh-so.jpg"
+      ],
+      "short_description": "Tủ rack 20U D600 khung hàn liền cửa lưới đen TMC Rack TM206BNL-B: rộng 600 × sâu 600 × cao 972 mm, tải trọng 200 kg, 1 quạt tản nhiệt, chuẩn 19 inch.",
+      "full_description": [
+        "Tủ rack 20U D600 khung hàn liền cửa lưới đen TMC Rack TM206BNL-B: rộng 600 × sâu 600 × cao 972 mm, tải trọng 200 kg, 1 quạt tản nhiệt, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 20U, kích thước ngoài rộng 600 × sâu 600 × cao 972 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Tải trọng theo nhà sản xuất: 200 kg.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Hai cánh hông hàn liền với khung, không tháo rời.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "24 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng mạng và tủ tầng: đặt switch, patch panel, ODF, router, đầu ghi camera. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0051",
+      "model": "TM208BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-20u-sau-d800-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "20",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 1056 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "60"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/20U-KHUNG-ROI-HANG-B.jpg"
+      ],
+      "short_description": "Tủ rack 20U D800 cửa lưới đen TMC Rack TM208BN-B: rộng 600 × sâu 800 × cao 1056 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 20U D800 cửa lưới đen TMC Rack TM208BN-B: rộng 600 × sâu 800 × cao 1056 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 20U, kích thước ngoài rộng 600 × sâu 800 × cao 1056 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "24 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0052",
+      "model": "TM208BNL-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-20u-sau-d800-khung-han-lien-tmc-rack-19-ma-san-pham-tm208bnl-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "20",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 972 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "max_load_kg": "200"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2026/04/20U-den-luoi-khung-lien.jpg"
+      ],
+      "short_description": "Tủ rack 20U D800 khung hàn liền cửa lưới đen TMC Rack TM208BNL-B: rộng 600 × sâu 800 × cao 972 mm, tải trọng 200 kg, 1 quạt tản nhiệt, chuẩn 19 inch.",
+      "full_description": [
+        "Tủ rack 20U D800 khung hàn liền cửa lưới đen TMC Rack TM208BNL-B: rộng 600 × sâu 800 × cao 972 mm, tải trọng 200 kg, 1 quạt tản nhiệt, chuẩn 19 inch.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 20U, kích thước ngoài rộng 600 × sâu 800 × cao 972 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Tải trọng theo nhà sản xuất: 200 kg.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Hai cánh hông hàn liền với khung, không tháo rời.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "24 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server doanh nghiệp: đặt switch, thiết bị lưu trữ, UPS và máy chủ có thân ngắn. Máy chủ rack dài nên chọn tủ sâu 1000 mm.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0053",
+      "model": "TM2010BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-20u-sau-d1000-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "20",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 1056 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm",
+        "weight_kg": "66"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/20U-KHUNG-ROI-HANG-B.jpg"
+      ],
+      "short_description": "Tủ rack 20U D1000 cửa lưới đen TMC Rack TM2010BN-B: rộng 600 × sâu 1000 × cao 1056 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 20U D1000 cửa lưới đen TMC Rack TM2010BN-B: rộng 600 × sâu 1000 × cao 1056 mm, 2 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 20U, kích thước ngoài rộng 600 × sâu 1000 × cao 1056 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, khung 1,2 mm, đáy 1,5 mm, thanh rack 2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Cánh hông tháo lắp được, thuận tiện đi dây và bảo trì.",
+            "Thanh rack đánh số U, dễ căn vị trí lắp thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "2 bộ khóa.",
+            "2 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 6 ổ.",
+            "24 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe có khóa hãm.",
+            "1 bộ chân đế cố định."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng server và trung tâm dữ liệu: chiều sâu 1000 mm dành cho máy chủ rack, thiết bị lưu trữ, UPS rack và switch lõi.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0054",
+      "model": "TM156BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d600-den-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "35"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/04/15u-den.jpg"
+      ],
+      "short_description": "Tủ rack 15U D600 cửa lưới đen TMC Rack TM156BN-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D600 cửa lưới đen TMC Rack TM156BN-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 600 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0055",
+      "model": "TM156BM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d600-den-mica/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "600 × 600 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "35"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/15u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack 15U D600 cửa mica đen TMC Rack TM156BM-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D600 cửa mica đen TMC Rack TM156BM-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 600 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0056",
+      "model": "TM156GN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d600-trang-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "600 × 600 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "35"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/15u-ghi.jpg"
+      ],
+      "short_description": "Tủ rack 15U D600 cửa lưới ghi TMC Rack TM156GN-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D600 cửa lưới ghi TMC Rack TM156GN-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 600 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0057",
+      "model": "TM156GM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d600-trang-mica/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "600 × 600 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "35"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/15u-ghi-mika-2.jpg"
+      ],
+      "short_description": "Tủ rack 15U D600 cửa mica ghi TMC Rack TM156GM-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D600 cửa mica ghi TMC Rack TM156GM-B: rộng 600 × sâu 600 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 600 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0058",
+      "model": "TM158BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d800-den-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "45"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/04/15u-den.jpg"
+      ],
+      "short_description": "Tủ rack 15U D800 cửa lưới đen TMC Rack TM158BN-B: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D800 cửa lưới đen TMC Rack TM158BN-B: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 800 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0059",
+      "model": "15U D800 đen mica",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d800-den-mica/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "600 × 800 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–1,5 mm",
+        "weight_kg": "45"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/15u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack 15U D800 cửa mica đen TMC Rack: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D800 cửa mica đen TMC Rack: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 800 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0060",
+      "model": "15U D800 ghi lưới",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d800-trang-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "600 × 800 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–2 mm",
+        "weight_kg": "45"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/15u-ghi.jpg"
+      ],
+      "short_description": "Tủ rack 15U D800 cửa lưới ghi TMC Rack: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D800 cửa lưới ghi TMC Rack: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 800 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–2 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0061",
+      "model": "15U D800 ghi mica",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d800-trang-mica/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "800",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "600 × 800 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–1,5 mm",
+        "weight_kg": "45"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/15u-ghi-mika-2.jpg"
+      ],
+      "short_description": "Tủ rack 15U D800 cửa mica ghi TMC Rack: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D800 cửa mica ghi TMC Rack: rộng 600 × sâu 800 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 800 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0062",
+      "model": "TM1510BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-15u-sau-d1000-den-luoi-tmc-rack-19-ma-san-pham-tm1510bn-b/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "15",
+        "rack_width_mm": "600",
+        "rack_depth_mm": "1000",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "600 × 1000 × 750 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/04/15u-den.jpg"
+      ],
+      "short_description": "Tủ rack 15U D1000 cửa lưới đen TMC Rack TM1510BN-B: rộng 600 × sâu 1000 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 15U D1000 cửa lưới đen TMC Rack TM1510BN-B: rộng 600 × sâu 1000 × cao 750 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 15U, kích thước ngoài rộng 600 × sâu 1000 × cao 750 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "16 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0063",
+      "model": "TM126BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-rack-d600-mau-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "weight_kg": "25"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-den.jpg"
+      ],
+      "short_description": "Tủ rack 12U D600 cửa lưới đen TMC Rack TM126BN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 12U D600 cửa lưới đen TMC Rack TM126BN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0064",
+      "model": "TM126BM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-rack-d600-den-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/03/10-12u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack 12U D600 cửa mica đen TMC Rack TM126BM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 12U D600 cửa mica đen TMC Rack TM126BM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0065",
+      "model": "TM126GN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-rack-d600-mau-trang-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "weight_kg": "25"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-ghi-dat.jpg"
+      ],
+      "short_description": "Tủ rack 12U D600 cửa lưới ghi TMC Rack TM126GN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 12U D600 cửa lưới ghi TMC Rack TM126GN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0066",
+      "model": "TM126GM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-rack-d600-mau-trang-cua-mica/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "weight_kg": "25"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-ghi-dat-mika.jpg"
+      ],
+      "short_description": "Tủ rack 12U D600 cửa mica ghi TMC Rack TM126GM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 12U D600 cửa mica ghi TMC Rack TM126GM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0067",
+      "model": "TM105BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-sau-d500-mau-den-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "19"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-den.jpg"
+      ],
+      "short_description": "Tủ rack 10U D500 cửa lưới đen TMC Rack TM105BN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D500 cửa lưới đen TMC Rack TM105BN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0068",
+      "model": "TM105BM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-10u-sau-d500-den-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/03/10-12u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack 10U D500 cửa mica đen TMC Rack TM105BM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D500 cửa mica đen TMC Rack TM105BM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0069",
+      "model": "TM105GN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-10u-sau-d500-trang-luoi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-ghi-dat.jpg"
+      ],
+      "short_description": "Tủ rack 10U D500 cửa lưới ghi TMC Rack TM105GN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D500 cửa lưới ghi TMC Rack TM105GN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0070",
+      "model": "TM105GM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-sau-d500-mau-trang-cua-mica/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "19"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-ghi-dat-mika.jpg"
+      ],
+      "short_description": "Tủ rack 10U D500 cửa mica ghi TMC Rack TM105GM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D500 cửa mica ghi TMC Rack TM105GM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0071",
+      "model": "TM106BN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-10u-sau-d600-den-luoi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-den.jpg"
+      ],
+      "short_description": "Tủ rack 10U D600 cửa lưới đen TMC Rack TM106BN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D600 cửa lưới đen TMC Rack TM106BN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0072",
+      "model": "TM106BM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-10u-sau-d600-den-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/03/10-12u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack 10U D600 cửa mica đen TMC Rack TM106BM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D600 cửa mica đen TMC Rack TM106BM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0073",
+      "model": "TM106GN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-10u-sau-d600-trang-luoi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-ghi-dat.jpg"
+      ],
+      "short_description": "Tủ rack 10U D600 cửa lưới ghi TMC Rack TM106GN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D600 cửa lưới ghi TMC Rack TM106GN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0074",
+      "model": "TM106GM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-10u-sau-d600-trang-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack đứng",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/10-12u-ghi-dat-mika.jpg"
+      ],
+      "short_description": "Tủ rack 10U D600 cửa mica ghi TMC Rack TM106GM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+      "full_description": [
+        "Tủ rack 10U D600 cửa mica ghi TMC Rack TM106GM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho phòng mạng, phòng server.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm (chưa gồm bánh xe).",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ bánh xe."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp phòng máy nhỏ, văn phòng chi nhánh, cửa hàng: đặt switch, patch panel, router, đầu ghi camera và UPS nhỏ.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0075",
+      "model": "TM640WBN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-6u-treo-tuong-d400-cua-luoi-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "6",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "400",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 400 × 350 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "12"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/6U400-%C4%90EN-L%C6%AF%E1%BB%9AI-B-22-1.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 6U D400 cửa lưới đen TMC Rack TM640WBN-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 6U D400 cửa lưới đen TMC Rack TM640WBN-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 6U, kích thước ngoài rộng 550 × sâu 400 × cao 350 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "8 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0076",
+      "model": "TM640WGN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-6u-treo-tuong-d400-cua-luoi-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "6",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "400",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 400 × 350 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "weight_kg": "12"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/6U-GHI-LUOI-B-1.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 6U D400 cửa lưới ghi TMC Rack TM640WGN-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 6U D400 cửa lưới ghi TMC Rack TM640WGN-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 6U, kích thước ngoài rộng 550 × sâu 400 × cao 350 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "8 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0077",
+      "model": "TM640WBM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-6u-treo-tuong-d400-cua-kinh-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "6",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "400",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 400 × 350 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "12"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/6U400-%C4%90EN-L%C6%AF%E1%BB%9AI-B-MIKA.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 6U D400 cửa mica đen TMC Rack TM640WBM-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 6U D400 cửa mica đen TMC Rack TM640WBM-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 6U, kích thước ngoài rộng 550 × sâu 400 × cao 350 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "8 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0078",
+      "model": "TM640WGM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-6u-treo-tuong-d400-cua-kinh-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "6",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "400",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 400 × 350 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "12"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/6U-GHI-LUOI-B-w.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 6U D400 cửa mica ghi TMC Rack TM640WGM-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 6U D400 cửa mica ghi TMC Rack TM640WGM-B: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 6U, kích thước ngoài rộng 550 × sâu 400 × cao 350 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "8 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0079",
+      "model": "TM945WBN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-9u-treo-tuong-d450-cua-luoi-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "9",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "450",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 450 × 480 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "16"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-den.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 9U D450 cửa lưới đen TMC Rack TM945WBN-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 9U D450 cửa lưới đen TMC Rack TM945WBN-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 9U, kích thước ngoài rộng 550 × sâu 450 × cao 480 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0080",
+      "model": "TM945WGN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-9u-treo-tuong-d450-cua-luoi-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "9",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "450",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 450 × 480 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "16"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-ghi.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 9U D450 cửa lưới ghi TMC Rack TM945WGN-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 9U D450 cửa lưới ghi TMC Rack TM945WGN-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 9U, kích thước ngoài rộng 550 × sâu 450 × cao 480 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0081",
+      "model": "TM945WBM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-9u-treo-tuong-d450-cua-mica-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "9",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "450",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 450 × 480 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "16"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 9U D450 cửa mica đen TMC Rack TM945WBM-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 9U D450 cửa mica đen TMC Rack TM945WBM-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 9U, kích thước ngoài rộng 550 × sâu 450 × cao 480 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0082",
+      "model": "TM945WGM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-9u-treo-tuong-d450-cua-kieng-mau-trang-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "9",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "450",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 450 × 480 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "16"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-ghi-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 9U D450 cửa mica ghi TMC Rack TM945WGM-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 9U D450 cửa mica ghi TMC Rack TM945WGM-B: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 9U, kích thước ngoài rộng 550 × sâu 450 × cao 480 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0083",
+      "model": "TM105WBN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d500-cua-luoi-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "19"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-den.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D500 cửa lưới đen TMC Rack TM105WBN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D500 cửa lưới đen TMC Rack TM105WBN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0084",
+      "model": "TM105WGN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d500-cua-luoi-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "weight_kg": "19"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-ghi.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D500 cửa lưới ghi TMC Rack TM105WGN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D500 cửa lưới ghi TMC Rack TM105WGN-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0085",
+      "model": "TM105WGM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d500-cua-kinh-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "19"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-ghi-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D500 cửa mica ghi TMC Rack TM105WGM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D500 cửa mica ghi TMC Rack TM105WGM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0086",
+      "model": "TM105WBM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d500-cua-mica-mau-den-2/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 500 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D500 cửa mica đen TMC Rack TM105WBM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D500 cửa mica đen TMC Rack TM105WBM-B: rộng 550 × sâu 500 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 500 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0087",
+      "model": "TM106WBN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d600-cua-luoi-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-den.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D600 cửa lưới đen TMC Rack TM106WBN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D600 cửa lưới đen TMC Rack TM106WBN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0088",
+      "model": "TM106WGM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d600-cua-mica-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-ghi-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D600 cửa mica ghi TMC Rack TM106WGM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D600 cửa mica ghi TMC Rack TM106WGM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0089",
+      "model": "TM106WBM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-treo-tuong-d600-cua-mica-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D600 cửa mica đen TMC Rack TM106WBM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D600 cửa mica đen TMC Rack TM106WBM-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0090",
+      "model": "TM106WGN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-sau-d500-mau-trang-cua-luoi/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 530 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "19"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/9u-10u-ghi.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 10U D600 cửa lưới ghi TMC Rack TM106WGN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 10U D600 cửa lưới ghi TMC Rack TM106WGN-B: rộng 550 × sâu 600 × cao 530 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 530 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ ốc treo tường."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0091",
+      "model": "TM125WBN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-treo-tuong-d500-cua-luoi-mau-den/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 500 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "25"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/12u-treo-den.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D500 cửa lưới đen TMC Rack TM125WBN-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D500 cửa lưới đen TMC Rack TM125WBN-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 500 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0092",
+      "model": "TM125WGN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-treo-tuong-d500-cua-luoi-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 500 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,8 mm",
+        "weight_kg": "25"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/tu-12u-ghi-treo.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D500 cửa lưới ghi TMC Rack TM125WGN-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D500 cửa lưới ghi TMC Rack TM125WGN-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 500 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,8 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (EIA-310-D)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0093",
+      "model": "TM125WGM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-treo-tuong-d500-cua-mica-mau-trang/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 500 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm",
+        "weight_kg": "25"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/12u-mika-ghi.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D500 cửa mica ghi TMC Rack TM125WGM-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D500 cửa mica ghi TMC Rack TM125WGM-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 500 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0094",
+      "model": "TM125WBM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-treo-tuong-12u-sau-500-den-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "500",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 500 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/12u-treo-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D500 cửa mica đen TMC Rack TM125WBM-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D500 cửa mica đen TMC Rack TM125WBM-B: rộng 550 × sâu 500 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 500 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ ốc treo tường."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0095",
+      "model": "TM126WGM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-treo-tuong-12u-sau-600-trang-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/12u-mika-ghi.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D600 cửa mica ghi TMC Rack TM126WGM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D600 cửa mica ghi TMC Rack TM126WGM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ ốc treo tường."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0096",
+      "model": "TM126WBM-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-treo-tuong-12u-sau-600-den-mica-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa mica",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/12u-treo-den-mika.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D600 cửa mica đen TMC Rack TM126WBM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D600 cửa mica đen TMC Rack TM126WBM-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước mica, dễ quan sát đèn trạng thái và thiết bị bên trong.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ ốc treo tường."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0097",
+      "model": "TM126WBN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu%cc%89-ma%cc%a3ng-treo-tuong-12u-sau-d500-den-luoi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Đen",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/12u-treo-den.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D600 cửa lưới đen TMC Rack TM126WBN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D600 cửa lưới đen TMC Rack TM126WBN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 3 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ ốc treo tường."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0098",
+      "model": "TM126WGN-B",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-treo-tuong-12u-rack-d500-trang-luoi-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack treo tường",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa lưới",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 620 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2017/07/tu-12u-ghi-treo.jpg"
+      ],
+      "short_description": "Tủ rack treo tường 12U D600 cửa lưới ghi TMC Rack TM126WGN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+      "full_description": [
+        "Tủ rack treo tường 12U D600 cửa lưới ghi TMC Rack TM126WGN-B: rộng 550 × sâu 600 × cao 620 mm, 1 quạt tản nhiệt, chuẩn 19 inch, cho tủ tầng, văn phòng.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 620 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1–1,5 mm.",
+            "Cửa trước dạng lưới, thông thoáng, hỗ trợ lưu thông không khí làm mát thiết bị.",
+            "Có 2 lỗ đi dây trên nóc và 2 lỗ dưới đáy.",
+            "Lắp thiết bị chuẩn 19 inch (IEC 60297-3-100)."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 bộ khóa.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 chấu.",
+            "12 bộ ốc lắp thiết bị.",
+            "1 bộ ốc treo tường."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp treo tường tại văn phòng, tầng kỹ thuật, cửa hàng, trường học: gom switch, patch panel, router, đầu ghi camera khi không có chỗ đặt tủ đứng.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0099",
+      "model": "TMC-6U400OD",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-6u-outdoor-mau-trang-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack ngoài trời",
+        "rack_units": "6",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "400",
+        "rack_door": "Cửa kín",
+        "color": "Trắng ghi",
+        "dimensions_mm": "550 × 400 × 350 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2018/10/6u-outdoor.jpg"
+      ],
+      "short_description": "Tủ rack ngoài trời 6U D400 trắng ghi TMC Rack TMC-6U400OD: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+      "full_description": [
+        "Tủ rack ngoài trời 6U D400 trắng ghi TMC Rack TMC-6U400OD: rộng 550 × sâu 400 × cao 350 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 6U, kích thước ngoài rộng 550 × sâu 400 × cao 350 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–2 mm.",
+            "Cửa trước dạng tấm kín, có gioăng cao su, khóa tam giác chuyên dụng ngoài trời.",
+            "Sơn tĩnh điện ngoài trời, chống gỉ.",
+            "Lắp thiết bị chuẩn 19 inch."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 khóa tam giác.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 ổ.",
+            "8 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp ngoài trời tại cổng, bãi xe, nhà xưởng, trụ camera: bảo vệ switch, converter quang, nguồn và đầu nối cáp.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0100",
+      "model": "TM945OD",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-9u-outdoor-ngoai-troi-tmc-rack-19-ma-san-pham-tm945od/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack ngoài trời",
+        "rack_units": "9",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "450",
+        "rack_door": "Cửa kín",
+        "color": "Trắng ghi",
+        "dimensions_mm": "550 × 450 × 480 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2025/07/6u-outdoor.jpg"
+      ],
+      "short_description": "Tủ rack ngoài trời 9U D450 trắng ghi TMC Rack TM945OD: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+      "full_description": [
+        "Tủ rack ngoài trời 9U D450 trắng ghi TMC Rack TM945OD: rộng 550 × sâu 450 × cao 480 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 9U, kích thước ngoài rộng 550 × sâu 450 × cao 480 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–1,5 mm.",
+            "Cửa trước dạng tấm kín, khóa tam giác chuyên dụng ngoài trời.",
+            "Mái dốc chống mưa.",
+            "Sơn tĩnh điện ngoài trời, chống gỉ.",
+            "Lắp thiết bị chuẩn 19 inch."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 khóa tam giác.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 ổ.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp ngoài trời tại cổng, bãi xe, nhà xưởng, trụ camera: bảo vệ switch, converter quang, nguồn và đầu nối cáp.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0101",
+      "model": "Outdoor 10U D600",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-10u-outdoor-sau-d600-mau-trang-tmc-rack-19/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack ngoài trời",
+        "rack_units": "10",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa kín",
+        "color": "Ghi",
+        "dimensions_mm": "550 × 600 × 600 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–2 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/03/10u600-outdoor-3.jpg",
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2020/03/DSC00611.jpg"
+      ],
+      "short_description": "Tủ rack ngoài trời 10U D600 ghi TMC Rack: rộng 550 × sâu 600 × cao 600 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+      "full_description": [
+        "Tủ rack ngoài trời 10U D600 ghi TMC Rack: rộng 550 × sâu 600 × cao 600 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 10U, kích thước ngoài rộng 550 × sâu 600 × cao 600 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–2 mm.",
+            "Cửa trước dạng tấm kín, có gioăng cao su, khóa tam giác chuyên dụng ngoài trời.",
+            "Sơn tĩnh điện ngoài trời, chống gỉ.",
+            "Lắp thiết bị chuẩn 19 inch."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 khóa tam giác.",
+            "1 quạt tản nhiệt.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp ngoài trời tại cổng, bãi xe, nhà xưởng, trụ camera: bảo vệ switch, converter quang, nguồn và đầu nối cáp.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    },
+    {
+      "code": "SATI-DCR-0102",
+      "model": "TM126OD",
+      "official_url": "https://www.tmcrack.vn/vn/tu-mang/tu-mang-12u-outdoor-ngoai-troi-tmc-rack-19-ma-san-pham-tm126od/",
+      "specs": {
+        "rack_equipment_type": "Tủ rack ngoài trời",
+        "rack_units": "12",
+        "rack_width_mm": "550",
+        "rack_depth_mm": "600",
+        "rack_door": "Cửa kín",
+        "color": "Trắng ghi",
+        "dimensions_mm": "550 × 600 × 710 (rộng × sâu × cao)",
+        "material": "Thép sơn tĩnh điện, dày 1,2–1,5 mm"
+      },
+      "images": [
+        "https://www.tmcrack.vn/vn/wp-content/uploads/2025/07/10u600-outdoor-3.jpg"
+      ],
+      "short_description": "Tủ rack ngoài trời 12U D600 trắng ghi TMC Rack TM126OD: rộng 550 × sâu 600 × cao 710 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+      "full_description": [
+        "Tủ rack ngoài trời 12U D600 trắng ghi TMC Rack TM126OD: rộng 550 × sâu 600 × cao 710 mm, 1 quạt tản nhiệt, chuẩn 19 inch, dùng ngoài trời.",
+        {
+          "h3": "Tính năng nổi bật"
+        },
+        {
+          "ul": [
+            "Chiều cao 12U, kích thước ngoài rộng 550 × sâu 600 × cao 710 mm.",
+            "Thân tủ bằng thép sơn tĩnh điện, dày 1,2–1,5 mm.",
+            "Cửa trước dạng tấm kín, khóa tam giác chuyên dụng ngoài trời.",
+            "Mái dốc chống mưa.",
+            "Sơn tĩnh điện ngoài trời, chống gỉ.",
+            "Lắp thiết bị chuẩn 19 inch."
+          ]
+        },
+        {
+          "h3": "Phụ kiện đi kèm"
+        },
+        {
+          "ul": [
+            "1 khóa tam giác.",
+            "1 quạt tản nhiệt.",
+            "1 thanh nguồn đa năng 4 ổ.",
+            "12 bộ ốc lắp thiết bị."
+          ]
+        },
+        {
+          "h3": "Ứng dụng phù hợp"
+        },
+        "Phù hợp lắp ngoài trời tại cổng, bãi xe, nhà xưởng, trụ camera: bảo vệ switch, converter quang, nguồn và đầu nối cáp.",
+        "SatiGroup tư vấn chọn kích thước tủ, thanh nguồn, khay và phụ kiện theo danh sách thiết bị và mặt bằng phòng máy. Gửi yêu cầu báo giá để nhận cấu hình đề xuất."
+      ]
+    }
+  ]
+}
