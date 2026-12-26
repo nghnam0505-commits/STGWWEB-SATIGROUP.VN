@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { isSafeImageUrl, normalizeSpecValue } from '@/lib/catalog/enrich'
+import { isProductImageUrl, isSafeImageUrl, normalizeSpecValue } from '@/lib/catalog/enrich'
 
 const def = (key: string, dataType: string, options: string[] = []) => ({ key, dataType, options: options.map((value) => ({ value })) }) as never
 
@@ -33,5 +33,16 @@ describe('isSafeImageUrl', () => {
     expect(isSafeImageUrl('file:///etc/passwd')).toBe(false)
     expect(isSafeImageUrl('http://127.0.0.1/x.png')).toBe(false)
     expect(isSafeImageUrl('http://192.168.1.2/x.png')).toBe(false)
+  })
+})
+
+describe('isProductImageUrl', () => {
+  it('bỏ logo, banner, icon nhưng giữ ảnh có chữ "silicon", "semiconductor"', () => {
+    expect(isProductImageUrl('https://a.vn/media/may_huy_tai_lieu_silicon_ps_2800c_1.png')).toBe(true)
+    expect(isProductImageUrl('https://toshiba.semicon-storage.com/product/mg09aca.jpg')).toBe(true)
+    expect(isProductImageUrl('https://a.vn/semiconductor/ddr4.png')).toBe(true)
+    expect(isProductImageUrl('https://a.vn/img/icon-cart.png')).toBe(false)
+    expect(isProductImageUrl('https://a.vn/favicon.png')).toBe(false)
+    expect(isProductImageUrl('https://a.vn/logo.png')).toBe(false)
   })
 })

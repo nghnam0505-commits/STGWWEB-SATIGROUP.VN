@@ -1,0 +1,1868 @@
+{
+ "products": [
+  {
+   "code": "SATI-OFF-0137",
+   "model": "LaserJet Pro 3003dn 3G653A",
+   "official_url": "https://www.anphatpc.com.vn/may-in-hp-laserjet-pro-3003dn-printer-3g653a-in-dao-mat-a4-a5-usb-lan.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "33",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45",
+    "dimensions_mm": "367 x 398,2 x 216,2",
+    "weight_kg": "7.5"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/53216_3g653a.jpg",
+    "https://anphat.com.vn/media/product/53216_3g653a_2.jpg",
+    "https://anphat.com.vn/media/product/53216_3g653a_1.jpg"
+   ],
+   "short_description": "Máy in laser HP LaserJet Pro 3003dn 3G653A: 33 trang/phút, in hai mặt tự động, kết nối USB, LAN, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "HP LaserJet Pro 3003dn 3G653A là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng HP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 33 trang/phút, độ phân giải đến 1200 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ, khay ra 150 tờ.",
+      "Dùng hộp mực HP 145A (khoảng 1.700 trang) hoặc 145X (khoảng 3.800 trang).",
+      "Công suất tối đa 50.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp in hợp đồng, hóa đơn, chứng từ đen trắng số lượng đều hằng ngày cho cá nhân hoặc nhóm nhỏ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0138",
+   "model": "LaserJet M211d 9YF82A",
+   "official_url": "https://www.anphatpc.com.vn/may-in-hp-laserjet-m211d-9yf82a.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "30",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB",
+    "memory": "64MB"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/38877_hp_laserjet_m211d_9yf82a_anphatpc55.jpg"
+   ],
+   "short_description": "Máy in laser HP LaserJet M211d 9YF82A: 30 trang/phút, in hai mặt tự động, kết nối USB, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "HP LaserJet M211d 9YF82A là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng HP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 30 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, cắm trực tiếp vào máy tính.",
+      "Khay giấy 150 tờ, khay ra 100 tờ.",
+      "Dùng hộp mực HP 136A (khoảng 1.150 trang) hoặc 136X (khoảng 2.600 trang).",
+      "Công suất tối đa 20.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp in hợp đồng, hóa đơn, chứng từ đen trắng số lượng đều hằng ngày cho cá nhân hoặc nhóm nhỏ.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0139",
+   "model": "LaserJet MFP M236dw 9YF95A",
+   "official_url": "https://www.anphatpc.com.vn/may-in-hp-laserjet-mfp-m236dw-9yf95a-da-nang-print-copy-scan.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "29",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "scan_speed_ppm": "19",
+    "memory": "64MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "weight_kg": "7.6"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/38884_hp_laserjet_mfp_m236dw_9yf95a_anphatpc55.jpg",
+    "https://anphat.com.vn/media/product/38884_c07059662.png",
+    "https://anphat.com.vn/media/product/38884_c07059635.png"
+   ],
+   "short_description": "Máy in laser đa năng HP LaserJet MFP M236dw 9YF95A: 29 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "HP LaserJet MFP M236dw 9YF95A là máy in laser đen trắng đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng HP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 29 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Công suất tối đa 20.000 trang/tháng.",
+      "In từ điện thoại qua Wi-Fi băng tần kép 2,4 GHz và 5 GHz."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng kế toán, hành chính, nhân sự cần một máy vừa in, vừa sao chụp và quét chứng từ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0140",
+   "model": "Color LaserJet Pro 3203dw 499N4A",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-mau-hp-color-laserjet-pro-3203dw-499n4a.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Màu",
+    "print_functions": "In",
+    "print_speed_ppm": "25",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "390 x 419,1 x 254,2",
+    "weight_kg": "13.8"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/52201_5.jpg",
+    "https://anphat.com.vn/media/product/52201_4.jpg",
+    "https://anphat.com.vn/media/product/52201_3.jpg"
+   ],
+   "short_description": "Máy in laser màu HP Color LaserJet Pro 3203dw 499N4A: 25 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "HP Color LaserJet Pro 3203dw 499N4A là máy in laser màu khổ A4 dành cho văn phòng, chính hãng HP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 25 trang/phút đen trắng, 25 trang/phút màu, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Dùng bộ mực HP 222A gồm bốn màu đen, xanh, vàng, hồng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng ban in tài liệu màu, báo giá, hồ sơ năng lực với số lượng vừa phải.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0141",
+   "model": "LaserJet Pro MFP 4103fdw 2Z629A",
+   "official_url": "https://www.anphatpc.com.vn/may-in-da-nang-hp-laserjet-pro-mfp-4103fdw-2z629a-co-wifi.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In, Scan, Copy, Fax",
+    "print_speed_ppm": "40",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "scan_speed_ppm": "29",
+    "memory": "512MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "420 x 390 x 323",
+    "weight_kg": "12.6"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/43081_hp_laserjet_pro_mfp_4103fdw_anphatpc55.jpg",
+    "https://anphat.com.vn/media/product/43081_43081_m__y_in_hp_laserjet_pro_mfp_4103fdw__2z629a___1_anphatpc.jpg"
+   ],
+   "short_description": "Máy in laser đa năng HP LaserJet Pro MFP 4103fdw 2Z629A: 40 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "HP LaserJet Pro MFP 4103fdw 2Z629A là máy in laser đen trắng đa năng (in, scan, copy, fax) khổ A4 dành cho văn phòng, chính hãng HP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 40 trang/phút, độ phân giải đến 1200 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy, fax trong một máy; khay ADF 50 tờ quét hai mặt trong một lần.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 100 tờ và 250 tờ, mở rộng đến 900 tờ.",
+      "Công suất tối đa 80.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhóm làm việc đông người, khối lượng in chứng từ, hợp đồng lớn và cần tốc độ cao.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0142",
+   "model": "Smart Tank 750 6UU47A",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-hp-smart-tank-750-6uu47a-all-in-one.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "15",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "427,5 x 364 x 240,3",
+    "weight_kg": "7.7"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55165_m__y_in_phun_m__u_hp_smart_tank_750_6uu47a_all_in_one___1_.jpg",
+    "https://anphat.com.vn/media/product/55165_m__y_in_phun_m__u_hp_smart_tank_750_6uu47a_all_in_one___4_.jpg",
+    "https://anphat.com.vn/media/product/55165_m__y_in_phun_m__u_hp_smart_tank_750_6uu47a_all_in_one___3_.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng HP Smart Tank 750 6UU47A: 15 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "HP Smart Tank 750 6UU47A là máy in phun mực màu đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng HP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 15 trang/phút đen trắng, 9 trang/phút màu, độ phân giải đến 4800 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy; khay ADF 35 tờ.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ, khay ra 100 tờ.",
+      "Công suất tối đa 5.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, trường học, cửa hàng in màu thường xuyên và cần chi phí mực mỗi trang thấp nhờ bình mực rời.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0143",
+   "model": "LBP121dn II",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-canon-lbp121dn-ii.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "29",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45",
+    "dimensions_mm": "356 x 298 x 213",
+    "weight_kg": "5.8"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/56652_lbp121dn_ii.jpg",
+    "https://anphat.com.vn/media/product/56652_lbp121dn_ii_1.jpg",
+    "https://anphat.com.vn/media/product/56652_lbp121dn_ii_3.jpg"
+   ],
+   "short_description": "Máy in laser Canon LBP121dn II: 29 trang/phút, in hai mặt tự động, kết nối USB, LAN, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon LBP121dn II là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 29 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 150 tờ, khay ra 100 tờ.",
+      "Dùng hộp mực Canon 071 (khoảng 1.200 trang).",
+      "Công suất tối đa 20.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp in hợp đồng, hóa đơn, chứng từ đen trắng số lượng đều hằng ngày cho cá nhân hoặc nhóm nhỏ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0144",
+   "model": "LBP122dw II",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-canon-lbp122dw-ii.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "29",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "356 x 298 x 213",
+    "weight_kg": "5.8"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/56653_lbp122dw_ii.jpg",
+    "https://anphat.com.vn/media/product/56653_lbp122dw_ii_1.jpg",
+    "https://anphat.com.vn/media/product/56653_lbp122dw_ii_3.jpg"
+   ],
+   "short_description": "Máy in laser Canon LBP122dw II: 29 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon LBP122dw II là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 29 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 150 tờ, khay ra 100 tờ.",
+      "Dùng hộp mực Canon 071 (khoảng 1.200 trang).",
+      "Công suất tối đa 20.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp in hợp đồng, hóa đơn, chứng từ đen trắng số lượng đều hằng ngày cho cá nhân hoặc nhóm nhỏ.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0145",
+   "model": "LBP243dw II",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-canon-lbp-243dw-ii.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "36",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "1GB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "399 x 373 x 249",
+    "weight_kg": "8.7"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55120_m__y_in_laser___en_tr___ng_canon_lbp_243dw_ii__1_.jpg",
+    "https://anphat.com.vn/media/product/55120_m__y_in_laser___en_tr___ng_canon_lbp_243dw_ii__4_.jpg",
+    "https://anphat.com.vn/media/product/55120_m__y_in_laser___en_tr___ng_canon_lbp_243dw_ii__3_.jpg"
+   ],
+   "short_description": "Máy in laser Canon LBP243dw II: 36 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon LBP243dw II là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 36 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy đa năng 100 tờ bên cạnh khay chính, có thể gắn thêm khay 550 tờ.",
+      "Công suất tối đa 80.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhóm làm việc đông người, khối lượng in chứng từ, hợp đồng lớn và cần tốc độ cao.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0146",
+   "model": "LBP246dw II",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-canon-lbp246dw-ii.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "40",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "1GB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "weight_kg": "8.7"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55116_m__y_in_laser___en_tr___ng_canon_lbp246dw_ii__1_.jpg",
+    "https://anphat.com.vn/media/product/55116_m__y_in_laser___en_tr___ng_canon_lbp246dw_ii__3_.jpg",
+    "https://anphat.com.vn/media/product/55116_m__y_in_laser___en_tr___ng_canon_lbp246dw_ii__2_.jpg"
+   ],
+   "short_description": "Máy in laser Canon LBP246dw II: 40 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon LBP246dw II là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 40 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ và khay tay 100 tờ, mở rộng đến 900 tờ.",
+      "Dùng hộp mực Canon 070 (khoảng 3.000 trang) hoặc 070H (khoảng 10.200 trang)."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhóm làm việc đông người, khối lượng in chứng từ, hợp đồng lớn và cần tốc độ cao.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0147",
+   "model": "MF275dw",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-da-nang-canon-mf275dw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In, Scan, Copy, Fax",
+    "print_speed_ppm": "29",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "scan_speed_ppm": "20",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "390 x 374 x 368",
+    "weight_kg": "11"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/49450_m__y_in_laser___en_tr___ng___a_n__ng_canon_mf275dw__2_.jpg",
+    "https://anphat.com.vn/media/product/49450_m__y_in_laser___en_tr___ng___a_n__ng_canon_mf275dw__3_.jpg"
+   ],
+   "short_description": "Máy in laser đa năng Canon MF275dw: 29 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon MF275dw là máy in laser đen trắng đa năng (in, scan, copy, fax) khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 29 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy, fax trong một máy; khay ADF 35 tờ.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 150 tờ.",
+      "Dùng hộp mực Canon 071 (khoảng 1.200 trang) hoặc 071H (khoảng 2.500 trang).",
+      "Công suất tối đa 20.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng kế toán, hành chính, nhân sự cần một máy vừa in, vừa sao chụp và quét chứng từ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0148",
+   "model": "MF441dw",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-da-nang-canon-mf441dw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "33",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "1GB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "weight_kg": "16.2"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/49330_m__y_in_laser___en_tr___ng___a_n__ng_canon_mf441dw__2_.jpg",
+    "https://anphat.com.vn/media/product/49330_m__y_in_laser___en_tr___ng___a_n__ng_canon_mf441dw__1_.jpg"
+   ],
+   "short_description": "Máy in laser đa năng Canon MF441dw: 33 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon MF441dw là máy in laser đen trắng đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 33 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy; khay ADF 50 tờ hỗ trợ hai mặt.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ và khay đa năng 100 tờ, mở rộng đến 900 tờ.",
+      "Dùng hộp mực Canon 057 (khoảng 3.100 trang) hoặc 057H (khoảng 10.000 trang).",
+      "Công suất tối đa 80.000 trang/tháng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng kế toán, hành chính, nhân sự cần một máy vừa in, vừa sao chụp và quét chứng từ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0149",
+   "model": "HL-B2180DW",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-brother-hl-b2180dw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "34",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "128MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "356 x 360 x 183",
+    "weight_kg": "7.5"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/47110_m__y_in_laser___en_tr___ng_brother_hl_b2180dw__2_.jpg",
+    "https://anphat.com.vn/media/product/47110_m__y_in_laser___en_tr___ng_brother_hl_b2180dw__1_.jpg",
+    "https://anphat.com.vn/media/product/47110_m__y_in_laser___en_tr___ng_brother_hl_b2180dw__3_.jpg"
+   ],
+   "short_description": "Máy in laser Brother HL-B2180DW: 34 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Brother HL-B2180DW là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng Brother.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 34 trang/phút, độ phân giải đến 1200 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ, khay ra 150 tờ.",
+      "Hỗ trợ Wi-Fi Direct, in trực tiếp từ điện thoại."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp in hợp đồng, hóa đơn, chứng từ đen trắng số lượng đều hằng ngày cho cá nhân hoặc nhóm nhỏ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0150",
+   "model": "DCP-B7640DW",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-da-nang-brother-dcp-b7640dw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "34",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "weight_kg": "11.8"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/47115_m__y_in_laser___en_tr___ng___a_n__ng_brother_dcp_b7640dw__1_.jpg",
+    "https://anphat.com.vn/media/product/47115_m__y_in_laser___en_tr___ng___a_n__ng_brother_dcp_b7640dw__3_.jpg",
+    "https://anphat.com.vn/media/product/47115_m__y_in_laser___en_tr___ng___a_n__ng_brother_dcp_b7640dw__2_.jpg"
+   ],
+   "short_description": "Máy in laser đa năng Brother DCP-B7640DW: 34 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Brother DCP-B7640DW là máy in laser đen trắng đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng Brother.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 34 trang/phút, độ phân giải đến 1200 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy; có khay nạp giấy tự động ADF.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ, khay ra 120 tờ.",
+      "Hỗ trợ Wi-Fi Direct, in trực tiếp từ điện thoại."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng kế toán, hành chính, nhân sự cần một máy vừa in, vừa sao chụp và quét chứng từ.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0151",
+   "model": "MFC-B7810DW",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-den-trang-da-nang-brother-mfc-b7810dw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In, Scan, Copy, Fax",
+    "print_speed_ppm": "34",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "410 x 399 x 319",
+    "weight_kg": "12"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/47118_m__y_in_laser___en_tr___ng___a_n__ng_brother_mfc_b7810dw__2_.jpg",
+    "https://anphat.com.vn/media/product/47118_m__y_in_laser___en_tr___ng___a_n__ng_brother_mfc_b7810dw__1_.jpg",
+    "https://anphat.com.vn/media/product/47118_m__y_in_laser___en_tr___ng___a_n__ng_brother_mfc_b7810dw__3_.jpg"
+   ],
+   "short_description": "Máy in laser đa năng Brother MFC-B7810DW: 34 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Brother MFC-B7810DW là máy in laser đen trắng đa năng (in, scan, copy, fax) khổ A4 dành cho văn phòng, chính hãng Brother.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 34 trang/phút, độ phân giải đến 1200 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy, fax trong một máy; có khay nạp giấy tự động ADF.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ, khay ra 120 tờ.",
+      "Hỗ trợ Wi-Fi Direct, in trực tiếp từ điện thoại."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng kế toán, hành chính, nhân sự cần một máy vừa in, vừa sao chụp và quét chứng từ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0152",
+   "model": "DCP-T730DW",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-da-nang-brother-dcp-t730dw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "16",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, Wi-Fi",
+    "network_interface": "Wi-Fi",
+    "dimensions_mm": "390 x 343 x 182,5",
+    "weight_kg": "8.6"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/51616_m__y_in_phun_m__u___a_n__ng_brother_dcp_t730dw__2_.jpg",
+    "https://anphat.com.vn/media/product/51616_m__y_in_phun_m__u___a_n__ng_brother_dcp_t730dw__1_.jpg",
+    "https://anphat.com.vn/media/product/51616_m__y_in_phun_m__u___a_n__ng_brother_dcp_t730dw__3_.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng Brother DCP-T730DW: 16 trang/phút, in hai mặt tự động, kết nối USB, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Brother DCP-T730DW là máy in phun mực màu đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng Brother.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 16 trang/phút đen trắng, 15,5 trang/phút màu, độ phân giải đến 1200 x 6000 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy; khay ADF 20 tờ.",
+      "Kết nối USB, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 150 tờ, khay ra 50 tờ."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, trường học, cửa hàng in màu thường xuyên và cần chi phí mực mỗi trang thấp nhờ bình mực rời.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0153",
+   "model": "MFC-L3760CDW",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-mau-da-nang-brother-mfc-l3760cdw.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy, Fax",
+    "print_speed_ppm": "26",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45; Wi-Fi"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/47860_m__y_in_laser_m__u___a_n__ng_brother_mfc_l3760cdw__3_.jpg",
+    "https://anphat.com.vn/media/product/47860_m__y_in_laser_m__u___a_n__ng_brother_mfc_l3760cdw__2_.jpg",
+    "https://anphat.com.vn/media/product/47860_m__y_in_laser_m__u___a_n__ng_brother_mfc_l3760cdw__1_.jpg"
+   ],
+   "short_description": "Máy in laser màu đa năng Brother MFC-L3760CDW: 26 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Brother MFC-L3760CDW là máy in laser màu đa năng (in, scan, copy, fax) khổ A4 dành cho văn phòng, chính hãng Brother.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 26 trang/phút đen trắng, 26 trang/phút màu, độ phân giải đến 2400 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy, fax trong một máy; có khay nạp giấy tự động ADF.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Dùng bộ mực Brother TN269 bốn màu, có loại dung lượng cao XL và XXL."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng ban in tài liệu màu, báo giá, hồ sơ năng lực với số lượng vừa phải.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0154",
+   "model": "EcoTank L5390",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-epson-ecotank-l5390.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy, Fax",
+    "print_speed_ppm": "11",
+    "auto_duplex": "không",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "network_interface": "LAN RJ45; Wi-Fi"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/56400_m__y_in_phun_m__u_epson_ecotank_l5390___1_.jpg",
+    "https://anphat.com.vn/media/product/56400_m__y_in_phun_m__u_epson_ecotank_l5390___3_.jpg",
+    "https://anphat.com.vn/media/product/56400_m__y_in_phun_m__u_epson_ecotank_l5390___2_.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng Epson EcoTank L5390: 11 trang/phút, khổ A4, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Epson EcoTank L5390 là máy in phun mực màu đa năng (in, scan, copy, fax) khổ A4 dành cho văn phòng, chính hãng Epson.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 11 trang/phút đen trắng, 6 trang/phút màu, độ phân giải đến 5760 x 1440 dpi.",
+      "In một mặt tự động, in hai mặt bằng cách lật giấy thủ công.",
+      "Tích hợp in, scan, copy, fax trong một máy; khay ADF 30 tờ.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 100 tờ, khay ra 30 tờ.",
+      "Màn hình màu LCD 1,44 inch, thao tác trực tiếp trên máy."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, trường học, cửa hàng in màu thường xuyên và cần chi phí mực mỗi trang thấp nhờ bình mực rời.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0155",
+   "model": "EcoTank L3350",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-epson-ecotank-l3350.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "11",
+    "auto_duplex": "không",
+    "max_paper_size": "A4",
+    "connectivity": "USB, Wi-Fi",
+    "network_interface": "Wi-Fi"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/56397_m__y_in_phun_m__u_epson_ecotank_l3350.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng Epson EcoTank L3350: 11 trang/phút, khổ A4, kết nối USB, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Epson EcoTank L3350 là máy in phun mực màu đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng Epson.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 11 trang/phút đen trắng, 6 trang/phút màu, độ phân giải đến 5760 x 1440 dpi.",
+      "In một mặt tự động, in hai mặt bằng cách lật giấy thủ công.",
+      "Tích hợp in, scan, copy trong một máy.",
+      "Kết nối USB, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 100 tờ.",
+      "Hỗ trợ Wi-Fi Direct cho tối đa 8 thiết bị."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, trường học, cửa hàng in màu thường xuyên và cần chi phí mực mỗi trang thấp nhờ bình mực rời.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0156",
+   "model": "EcoTank L4360",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-da-nang-epson-ecotank-l4360-in-dao-mat-copy-scan-a4-a5-usb-wifi.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "15",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, Wi-Fi",
+    "network_interface": "Wi-Fi"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55020_epson_ecotank_l4360.jpg",
+    "https://anphat.com.vn/media/product/55020_epson_ecotank_l4360_3.jpg",
+    "https://anphat.com.vn/media/product/55020_epson_ecotank_l4360_1.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng Epson EcoTank L4360: 15 trang/phút, in hai mặt tự động, kết nối USB, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Epson EcoTank L4360 là máy in phun mực màu đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng Epson.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 15 trang/phút, độ phân giải đến 4800 x 2400 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy.",
+      "Kết nối USB, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 100 tờ, khay ra 30 tờ.",
+      "Đầu in PrecisionCore, trang đầu ra sau khoảng 9 giây."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, trường học, cửa hàng in màu thường xuyên và cần chi phí mực mỗi trang thấp nhờ bình mực rời.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0157",
+   "model": "EcoTank L6370",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-da-nang-epson-ecotank-l6370.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy",
+    "print_speed_ppm": "18",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "375 x 347 x 240",
+    "weight_kg": "7.2"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55002_m__y_in_phun_m__u___a_n__ng_epson_ecotank_l6370__1_.jpg",
+    "https://anphat.com.vn/media/product/55002_m__y_in_phun_m__u___a_n__ng_epson_ecotank_l6370__3_.jpg",
+    "https://anphat.com.vn/media/product/55002_m__y_in_phun_m__u___a_n__ng_epson_ecotank_l6370__2_.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng Epson EcoTank L6370: 18 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Epson EcoTank L6370 là máy in phun mực màu đa năng (in, scan, copy) khổ A4 dành cho văn phòng, chính hãng Epson.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 18 trang/phút đen trắng, 9 trang/phút màu, độ phân giải đến 4800 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy trong một máy; khay ADF hỗ trợ quét hai mặt.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ.",
+      "Mực đen in khoảng 8.500 trang, mực màu khoảng 6.500 trang."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhỏ, trường học, cửa hàng in màu thường xuyên và cần chi phí mực mỗi trang thấp nhờ bình mực rời.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0158",
+   "model": "EcoTank L14150",
+   "official_url": "https://www.anphatpc.com.vn/may-in-phun-mau-epson-l14150-a3-in-scan-copy-fax-duplex_id40038.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Phun mực (ink tank)",
+    "print_color": "Màu",
+    "print_functions": "In, Scan, Copy, Fax",
+    "print_speed_ppm": "17",
+    "auto_duplex": "có",
+    "max_paper_size": "A3",
+    "connectivity": "USB, LAN, Wi-Fi",
+    "network_interface": "LAN RJ45; Wi-Fi",
+    "dimensions_mm": "498 x 358 x 245",
+    "weight_kg": "9.7"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/40038_epson_l14150_a3__anphatpc55.jpg"
+   ],
+   "short_description": "Máy in phun mực đa năng Epson EcoTank L14150: 17 trang/phút, in hai mặt tự động, kết nối USB, LAN, Wi-Fi, in khổ A3, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Epson EcoTank L14150 là máy in phun mực màu đa năng (in, scan, copy, fax) khổ A3 dành cho văn phòng, chính hãng Epson.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 17 trang/phút đen trắng, 9 trang/phút màu, độ phân giải đến 4800 x 1200 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Tích hợp in, scan, copy, fax trong một máy; khay ADF 35 tờ.",
+      "Kết nối USB, LAN, Wi-Fi, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy trước 250 tờ A4, khay sau 20 tờ khổ A3+.",
+      "In khổ A3, phù hợp bản vẽ và bảng biểu lớn.",
+      "Mực đen in khoảng 7.500 trang, mực màu khoảng 6.000 trang."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng thiết kế, xây dựng, kế hoạch cần in A3 màu và sao chụp, quét hồ sơ trên cùng một máy.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0159",
+   "model": "LBP171dn",
+   "official_url": "https://www.anphatpc.com.vn/may-in-laser-canon-lbp171dn.html",
+   "specs": {
+    "office_device_type": "Máy in",
+    "print_technology": "Laser",
+    "print_color": "Đen trắng",
+    "print_functions": "In",
+    "print_speed_ppm": "33",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, LAN",
+    "memory": "256MB",
+    "network_interface": "LAN RJ45",
+    "dimensions_mm": "365 x 399 x 222",
+    "weight_kg": "6.9"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/53468_ma__y_in_laser_canon_lbp171dn__in___a__o_ma____t__a4__a5__usb__lan__3.jpg",
+    "https://anphat.com.vn/media/product/53468_ma__y_in_laser_canon_lbp171dn__in___a__o_ma____t__a4__a5__usb__lan__1.jpg",
+    "https://anphat.com.vn/media/product/53468_ma__y_in_laser_canon_lbp171dn__in___a__o_ma____t__a4__a5__usb__lan__2.jpg"
+   ],
+   "short_description": "Máy in laser Canon LBP171dn: 33 trang/phút, in hai mặt tự động, kết nối USB, LAN, cho văn phòng doanh nghiệp.",
+   "full_description": [
+    "Canon LBP171dn là máy in laser đen trắng khổ A4 dành cho văn phòng, chính hãng Canon.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ in A4 đến 33 trang/phút, độ phân giải đến 600 x 600 dpi.",
+      "Tự động in hai mặt, giảm lượng giấy sử dụng.",
+      "Kết nối USB, LAN, nhiều người dùng chung trong mạng nội bộ.",
+      "Khay giấy 250 tờ.",
+      "Dùng hộp mực Canon 072 (khoảng 1.400 trang) hoặc 072H (khoảng 4.100 trang)."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp in hợp đồng, hóa đơn, chứng từ đen trắng số lượng đều hằng ngày cho cá nhân hoặc nhóm nhỏ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0160",
+   "model": "ADS-1800W",
+   "official_url": "https://www.anphatpc.com.vn/may-scan-brother-ads-1800w.html",
+   "specs": {
+    "office_device_type": "Máy scan",
+    "print_functions": "Scan",
+    "scan_speed_ppm": "30",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB, Wi-Fi",
+    "io_ports": "USB-C 3.2 Gen 1",
+    "memory": "512MB",
+    "network_interface": "Wi-Fi 802.11b/g/n",
+    "dimensions_mm": "288 x 101 x 85",
+    "weight_kg": "1.42"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/49009_m__y_scan_brother_ads_1800w___1_.jpg",
+    "https://anphat.com.vn/media/product/49009_m__y_scan_brother_ads_1800w___3_.jpg",
+    "https://anphat.com.vn/media/product/49009_m__y_scan_brother_ads_1800w___2_.jpg"
+   ],
+   "short_description": "Máy scan Brother ADS-1800W: 30 trang/phút, quét hai mặt tự động, khay ADF 20 tờ, kết nối USB, Wi-Fi, số hóa hồ sơ văn phòng.",
+   "full_description": [
+    "Brother ADS-1800W là máy quét tài liệu khổ A4 nạp giấy tự động, giúp số hóa hợp đồng, chứng từ và hồ sơ giấy nhanh chóng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ quét A4 đến 30 trang/phút.",
+      "Quét hai mặt tự động trong một lần nạp giấy.",
+      "Khay nạp tài liệu tự động ADF 20 tờ.",
+      "Độ phân giải đến 1200 x 1200 dpi, kết nối USB-C 3.2 Gen 1 và Wi-Fi.",
+      "Màn hình cảm ứng màu 7,1 cm, thao tác không cần máy tính.",
+      "Nhỏ gọn, nặng 1,42 kg, dễ mang theo."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hành chính, kế toán, văn thư, ngân hàng, phòng công chứng cần số hóa hồ sơ nhiều trang và lưu trữ điện tử.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0161",
+   "model": "ADS-3100",
+   "official_url": "https://www.anphatpc.com.vn/may-quet-brother-ads-3100.html",
+   "specs": {
+    "office_device_type": "Máy scan",
+    "print_functions": "Scan",
+    "scan_speed_ppm": "40",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB",
+    "io_ports": "USB 3.0",
+    "memory": "512MB",
+    "dimensions_mm": "299,5 x 190,5 x 215,9",
+    "weight_kg": "2.6"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/43524_brother_ads_3100_anphatpc55.jpg"
+   ],
+   "short_description": "Máy scan Brother ADS-3100: 40 trang/phút, quét hai mặt tự động, nạp giấy tự động ADF, kết nối USB, số hóa hồ sơ văn phòng.",
+   "full_description": [
+    "Brother ADS-3100 là máy quét tài liệu khổ A4 nạp giấy tự động, giúp số hóa hợp đồng, chứng từ và hồ sơ giấy nhanh chóng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ quét A4 đến 40 trang/phút.",
+      "Quét hai mặt tự động trong một lần nạp giấy.",
+      "Độ phân giải đến 600 x 600 dpi, kết nối USB 3.0."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hành chính, kế toán, văn thư, ngân hàng, phòng công chứng cần số hóa hồ sơ nhiều trang và lưu trữ điện tử.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0162",
+   "model": "DS-530II",
+   "official_url": "https://www.anphatpc.com.vn/may-quet-epson-ds-530ii.html",
+   "specs": {
+    "office_device_type": "Máy scan",
+    "print_functions": "Scan",
+    "scan_speed_ppm": "35",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB",
+    "io_ports": "USB 3.0",
+    "dimensions_mm": "296 x 169 x 176",
+    "weight_kg": "3.7"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/42752_epson_ds_530ii_anphatpc55.jpg"
+   ],
+   "short_description": "Máy scan Epson DS-530II: 35 trang/phút, quét hai mặt tự động, khay ADF 50 tờ, kết nối USB, số hóa hồ sơ văn phòng.",
+   "full_description": [
+    "Epson DS-530II là máy quét tài liệu khổ A4 nạp giấy tự động, giúp số hóa hợp đồng, chứng từ và hồ sơ giấy nhanh chóng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ quét A4 đến 35 trang/phút.",
+      "Quét hai mặt tự động trong một lần nạp giấy.",
+      "Khay nạp tài liệu tự động ADF 50 tờ.",
+      "Độ phân giải đến 600 x 600 dpi, kết nối USB 3.0.",
+      "Khối lượng quét khuyến nghị đến 7.000 tờ/ngày.",
+      "Cảm biến siêu âm phát hiện nạp nhiều tờ cùng lúc.",
+      "Lưu file PDF, JPEG, TIFF, BMP."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hành chính, kế toán, văn thư, ngân hàng, phòng công chứng cần số hóa hồ sơ nhiều trang và lưu trữ điện tử.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0163",
+   "model": "SP-2230 PA03880-B501",
+   "official_url": "https://www.anphatpc.com.vn/may-quet-ricoh-sp-2230-pa03880-b501.html",
+   "specs": {
+    "office_device_type": "Máy scan",
+    "print_functions": "Scan",
+    "scan_speed_ppm": "30",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB",
+    "io_ports": "USB 3.2 Type-C",
+    "dimensions_mm": "292 x 163 x 150",
+    "weight_kg": "3.3"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/57823_ricoh_scri0017_nen_trang_1.jpg",
+    "https://anphat.com.vn/media/product/57823_ricoh_scri0017_nen_trang_3.jpg",
+    "https://anphat.com.vn/media/product/57823_ricoh_scri0017_nen_trang_2.jpg"
+   ],
+   "short_description": "Máy scan Ricoh SP-2230 PA03880-B501: 30 trang/phút, quét hai mặt tự động, khay ADF 80 tờ, kết nối USB, số hóa hồ sơ văn phòng.",
+   "full_description": [
+    "Ricoh SP-2230 PA03880-B501 là máy quét tài liệu khổ A4 nạp giấy tự động, giúp số hóa hợp đồng, chứng từ và hồ sơ giấy nhanh chóng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ quét A4 đến 30 trang/phút, 60 ảnh/phút khi quét hai mặt.",
+      "Quét hai mặt tự động trong một lần nạp giấy.",
+      "Khay nạp tài liệu tự động ADF 80 tờ.",
+      "Độ phân giải đến 600 dpi, kết nối USB 3.2 Type-C.",
+      "Khối lượng quét khuyến nghị đến 4.500 tờ/ngày.",
+      "Kèm phần mềm PaperStream ClickScan, PaperStream IP và PaperStream Capture."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hành chính, kế toán, văn thư, ngân hàng, phòng công chứng cần số hóa hồ sơ nhiều trang và lưu trữ điện tử.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0164",
+   "model": "ScanJet Pro 4200 s1 8Q4W2A",
+   "official_url": "https://www.anphatpc.com.vn/may-scan-hp-scanjet-pro-4200-s1-8q4w2a.html",
+   "specs": {
+    "office_device_type": "Máy scan",
+    "print_functions": "Scan",
+    "scan_speed_ppm": "40",
+    "auto_duplex": "có",
+    "max_paper_size": "A4",
+    "connectivity": "USB",
+    "io_ports": "USB 3.0",
+    "memory": "512MB",
+    "weight_kg": "2"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/56864_8q4w2a.jpg",
+    "https://anphat.com.vn/media/product/56864_8q4w2a_1.jpg",
+    "https://anphat.com.vn/media/product/56864_8q4w2a_2.jpg"
+   ],
+   "short_description": "Máy scan HP ScanJet Pro 4200 s1 8Q4W2A: 40 trang/phút, quét hai mặt tự động, khay ADF 50 tờ, kết nối USB, số hóa hồ sơ văn phòng.",
+   "full_description": [
+    "HP ScanJet Pro 4200 s1 8Q4W2A là máy quét tài liệu khổ A4 nạp giấy tự động, giúp số hóa hợp đồng, chứng từ và hồ sơ giấy nhanh chóng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ quét A4 đến 40 trang/phút, 80 ảnh/phút khi quét hai mặt.",
+      "Quét hai mặt tự động trong một lần nạp giấy.",
+      "Khay nạp tài liệu tự động ADF 50 tờ.",
+      "Độ phân giải đến 600 x 600 dpi, kết nối USB 3.0.",
+      "Khối lượng quét khuyến nghị đến 4.500 tờ/ngày.",
+      "Phát hiện nạp nhiều giấy, xuất file PDF tìm kiếm được, Word, Excel."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hành chính, kế toán, văn thư, ngân hàng, phòng công chứng cần số hóa hồ sơ nhiều trang và lưu trữ điện tử.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0165",
+   "model": "Pro P2426H",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-dell-pro-p2426h.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "24",
+    "display": "24 inch, Full HD (1920 x 1080), IPS, 120 Hz, 300 nits",
+    "refresh_rate_hz": "120",
+    "connectivity": "HDMI, USB",
+    "io_ports": "HDMI, DisplayPort 1.4, USB-A, USB-C"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55638_man_hinh_dell_pro_p_p2426h__2_.jpg",
+    "https://anphat.com.vn/media/product/55638_man_hinh_dell_pro_p_p2426h__3_.jpg",
+    "https://anphat.com.vn/media/product/55638_man_hinh_dell_pro_p_p2426h__4_.jpg"
+   ],
+   "short_description": "Màn hình Dell Pro P2426H: 24 inch, Full HD IPS, 120 Hz, cổng HDMI, DisplayPort 1.4, USB-A, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "Dell Pro P2426H là màn hình 24 inch tấm nền IPS, tần số quét 120 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 24 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 120 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Độ sáng 300 nits, phủ 99% sRGB.",
+      "Cổng kết nối: HDMI, DisplayPort 1.4, USB-A, USB-C.",
+      "Chân đế nâng hạ, xoay dọc màn hình.",
+      "Tích hợp hub USB 5 Gbps cho thiết bị ngoại vi.",
+      "Hỗ trợ giá treo VESA 100 x 100 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0166",
+   "model": "Pro 24 E2426H",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-dell-e2426h.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "23.8",
+    "display": "23,8 inch, Full HD (1920 x 1080), IPS, 120 Hz, 300 nits",
+    "refresh_rate_hz": "120",
+    "connectivity": "HDMI",
+    "io_ports": "HDMI, DisplayPort 1.4, VGA",
+    "dimensions_mm": "412,3 x 538,6 x 315,6",
+    "weight_kg": "3.2"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/57100_man_hinh_dell_e2426h__2_.jpg",
+    "https://anphat.com.vn/media/product/57100_man_hinh_dell_e2426h__4_.jpg",
+    "https://anphat.com.vn/media/product/57100_man_hinh_dell_e2426h__7_.jpg"
+   ],
+   "short_description": "Màn hình Dell Pro 24 E2426H: 23,8 inch, Full HD IPS, 120 Hz, cổng HDMI, DisplayPort 1.4, VGA, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "Dell Pro 24 E2426H là màn hình 23,8 inch tấm nền IPS, tần số quét 120 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 23,8 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 120 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Độ sáng 300 nits, màu 72% NTSC.",
+      "Cổng kết nối: HDMI, DisplayPort 1.4, VGA.",
+      "Bề mặt chống chói, công nghệ bảo vệ mắt Eye Comfort."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0167",
+   "model": "Pro P2726H",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-dell-pro-p2726h.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "27",
+    "display": "27 inch, Full HD (1920 x 1080), IPS, 120 Hz, 300 nits",
+    "refresh_rate_hz": "120",
+    "connectivity": "HDMI, USB",
+    "io_ports": "HDMI, DisplayPort 1.4, USB-A, USB-C"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55639_man_hinh_dell_pro_p_p2726h__3_.jpg",
+    "https://anphat.com.vn/media/product/55639_man_hinh_dell_pro_p_p2726h__2_.jpg",
+    "https://anphat.com.vn/media/product/55639_man_hinh_dell_pro_p_p2726h__4_.jpg"
+   ],
+   "short_description": "Màn hình Dell Pro P2726H: 27 inch, Full HD IPS, 120 Hz, cổng HDMI, DisplayPort 1.4, USB-A, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "Dell Pro P2726H là màn hình 27 inch tấm nền IPS, tần số quét 120 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 27 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 120 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Độ sáng 300 nits, phủ 99% sRGB.",
+      "Cổng kết nối: HDMI, DisplayPort 1.4, USB-A, USB-C.",
+      "Chân đế nâng hạ, xoay dọc màn hình.",
+      "Tích hợp hub USB 5 Gbps cho thiết bị ngoại vi.",
+      "Hỗ trợ giá treo VESA 100 x 100 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0168",
+   "model": "UltraSharp U2424HE",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-dell-ultrasharp-u2424he.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "23.8",
+    "display": "23,8 inch, Full HD (1920 x 1080), IPS, 120 Hz, 250 nits",
+    "refresh_rate_hz": "120",
+    "connectivity": "HDMI, USB, LAN",
+    "io_ports": "HDMI, DisplayPort 1.4, USB-C, LAN RJ45",
+    "dimensions_mm": "538,7 x 181 x 363",
+    "weight_kg": "5.91"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/47248_dell_ultrasharp_u2424he_upweb_1.jpg",
+    "https://anphat.com.vn/media/product/47248_dell_ultrasharp_u2424he_upweb_6.jpg",
+    "https://anphat.com.vn/media/product/47248_dell_ultrasharp_u2424he_upweb_5.jpg"
+   ],
+   "short_description": "Màn hình Dell UltraSharp U2424HE: 23,8 inch, Full HD IPS, 120 Hz, cổng HDMI, DisplayPort 1.4, USB-C, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "Dell UltraSharp U2424HE là màn hình 23,8 inch tấm nền IPS, tần số quét 120 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 23,8 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 120 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Độ sáng 250 nits, phủ 100% sRGB, 85% DCI-P3.",
+      "Cổng kết nối: HDMI, DisplayPort 1.4, USB-C, LAN RJ45.",
+      "Cắm một dây USB-C để xuất hình và dùng mạng LAN qua cổng RJ45 của màn hình."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bàn làm việc dùng laptop: chỉ cần một cáp USB-C để nối màn hình, mạng LAN và thiết bị ngoại vi.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0169",
+   "model": "Series 3 Pro 324pf 9U5J5UT",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-hp-series-3-pro-324pf-9u5j5ut.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "23.8",
+    "display": "23,8 inch, Full HD (1920 x 1080), IPS, 100 Hz",
+    "refresh_rate_hz": "100",
+    "connectivity": "HDMI",
+    "io_ports": "HDMI 1.4, DisplayPort 1.2, VGA"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/50709_m__n_h__nh_hp_series_3_pro_324pf__9u5j5ut___3_.jpg",
+    "https://anphat.com.vn/media/product/50709_m__n_h__nh_hp_series_3_pro_324pf__9u5j5ut___2_.jpg",
+    "https://anphat.com.vn/media/product/50709_m__n_h__nh_hp_series_3_pro_324pf__9u5j5ut___4_.jpg"
+   ],
+   "short_description": "Màn hình HP Series 3 Pro 324pf 9U5J5UT: 23,8 inch, Full HD IPS, 100 Hz, cổng HDMI 1.4, DisplayPort 1.2, VGA, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "HP Series 3 Pro 324pf 9U5J5UT là màn hình 23,8 inch tấm nền IPS, tần số quét 100 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 23,8 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 100 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Màu 72% NTSC.",
+      "Cổng kết nối: HDMI 1.4, DisplayPort 1.2, VGA.",
+      "Viền mỏng ba cạnh, bề mặt chống chói, công nghệ HP Eye Ease giảm ánh sáng xanh.",
+      "Hỗ trợ giá treo VESA 100 x 100 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0170",
+   "model": "Series 5 Pro 524da B11W5AT",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-hp-series-5-pro-524da.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "23.8",
+    "display": "23,8 inch, Full HD (1920 x 1080), IPS, 100 Hz",
+    "refresh_rate_hz": "100",
+    "connectivity": "HDMI",
+    "io_ports": "HDMI 1.4, VGA, giắc âm thanh 3,5 mm"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/52719_6.jpg",
+    "https://anphat.com.vn/media/product/52719_3.jpg",
+    "https://anphat.com.vn/media/product/52719_2.jpg"
+   ],
+   "short_description": "Màn hình HP Series 5 Pro 524da B11W5AT: 23,8 inch, Full HD IPS, 100 Hz, cổng HDMI 1.4, VGA, giắc âm thanh 3,5 mm, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "HP Series 5 Pro 524da B11W5AT là màn hình 23,8 inch tấm nền IPS, tần số quét 100 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 23,8 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 100 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Phủ 99% sRGB.",
+      "Cổng kết nối: HDMI 1.4, VGA, giắc âm thanh 3,5 mm.",
+      "Loa tích hợp 2 x 2 W, bề mặt chống chói, HP Eye Ease.",
+      "Hỗ trợ giá treo VESA 100 x 100 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0171",
+   "model": "ThinkVision E24-40 64BAMAR1VN",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-lenovo-thinkvision-e24-40-64bamar1vn.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "23.8",
+    "display": "23,8 inch, Full HD (1920 x 1080), IPS, 100 Hz, 250 nits",
+    "refresh_rate_hz": "100",
+    "connectivity": "HDMI",
+    "io_ports": "HDMI 1.4, DisplayPort 1.2, VGA",
+    "dimensions_mm": "539,8 x 178,6 x 343,4",
+    "weight_kg": "4.5"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/54574_m__n_h__nh_lenovo_thinkvision_e24_40_64bamar1vn__2_.jpg",
+    "https://anphat.com.vn/media/product/54574_m__n_h__nh_lenovo_thinkvision_e24_40_64bamar1vn__1_.jpg",
+    "https://anphat.com.vn/media/product/54574_m__n_h__nh_lenovo_thinkvision_e24_40_64bamar1vn__4_.jpg"
+   ],
+   "short_description": "Màn hình Lenovo ThinkVision E24-40 64BAMAR1VN: 23,8 inch, Full HD IPS, 100 Hz, cổng HDMI 1.4, DisplayPort 1.2, VGA, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "Lenovo ThinkVision E24-40 64BAMAR1VN là màn hình 23,8 inch tấm nền IPS, tần số quét 100 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 23,8 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 100 Hz, thời gian đáp ứng 4 ms, cuộn văn bản và bảng tính mượt.",
+      "Độ sáng 250 nits, phủ 99% sRGB.",
+      "Cổng kết nối: HDMI 1.4, DisplayPort 1.2, VGA.",
+      "Loa tích hợp 2 x 2 W, chân đế nâng hạ độ cao.",
+      "Hỗ trợ giá treo VESA 100 x 100 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0172",
+   "model": "E2425HM",
+   "official_url": "https://www.anphatpc.com.vn/man-hinh-dell-pro-e2425hm.html",
+   "specs": {
+    "office_device_type": "Màn hình",
+    "screen_size_inch": "23.8",
+    "display": "23,8 inch, Full HD (1920 x 1080), IPS, 100 Hz, 250 nits",
+    "refresh_rate_hz": "100",
+    "connectivity": "HDMI",
+    "io_ports": "HDMI 1.4, DisplayPort 1.2, VGA",
+    "dimensions_mm": "538,6 x 412,4 x 171",
+    "weight_kg": "2.81"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/51820_man_hinh_dell_pro_e2425hm_1.jpg",
+    "https://anphat.com.vn/media/product/51820_man_hinh_dell_pro_e2425hm_2.jpg",
+    "https://anphat.com.vn/media/product/51820_man_hinh_dell_pro_e2425hm_5.jpg"
+   ],
+   "short_description": "Màn hình Dell E2425HM: 23,8 inch, Full HD IPS, 100 Hz, cổng HDMI 1.4, DisplayPort 1.2, VGA, cho bàn làm việc văn phòng.",
+   "full_description": [
+    "Dell E2425HM là màn hình 23,8 inch tấm nền IPS, tần số quét 100 Hz, dành cho công việc văn phòng cả ngày.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền IPS 23,8 inch độ phân giải Full HD (1920 x 1080), góc nhìn rộng.",
+      "Tần số quét 100 Hz, thời gian đáp ứng 5 ms, cuộn văn bản và bảng tính mượt.",
+      "Độ sáng 250 nits, màu 72% NTSC.",
+      "Cổng kết nối: HDMI 1.4, DisplayPort 1.2, VGA.",
+      "Bề mặt chống chói, công nghệ bảo vệ mắt Eye Comfort.",
+      "Hỗ trợ giá treo VESA 100 x 100 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp ghép cùng máy tính để bàn hoặc laptop cho kế toán, hành chính, kinh doanh; có thể lắp hai màn hình để mở nhiều cửa sổ.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0173",
+   "model": "W1508CC C251-B",
+   "official_url": "https://www.anphatpc.com.vn/may-huy-tai-lieu-hp-w1508cc-k1-c251-b.html",
+   "specs": {
+    "office_device_type": "Máy hủy tài liệu",
+    "shred_sheets": "8",
+    "waste_bin_l": "15",
+    "dimensions_mm": "320 x 190 x 416,5",
+    "weight_kg": "4.3"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/48201_123.jpg"
+   ],
+   "short_description": "Máy hủy tài liệu HP W1508CC C251-B: hủy vụn 8 tờ mỗi lần, mảnh 5 x 18 mm, bảo mật P-4, thùng 15 lít, hủy cả thẻ và ghim.",
+   "full_description": [
+    "HP W1508CC là máy hủy tài liệu cá nhân, hủy 8 tờ mỗi lần, độ bảo mật P-4.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Hủy 8 tờ mỗi lần, mảnh vụn 5 x 18 mm, bảo mật cấp P-4.",
+      "Hủy được giấy, ghim kẹp và thẻ tín dụng.",
+      "Thùng chứa 15 lít, cảm biến tự khởi động khi đưa giấy vào.",
+      "Tốc độ hủy 1,8 m/phút, chạy liên tục 4 phút.",
+      "Tự báo quá nhiệt và quá tải."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bàn làm việc cá nhân, phòng giám đốc, phòng nhân sự có lượng giấy mật cần hủy ít và đều.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0174",
+   "model": "W2010MC C252-C",
+   "official_url": "https://www.anphatpc.com.vn/may-huy-tai-lieu-hp-w2010mc-k2-c252-c.html",
+   "specs": {
+    "office_device_type": "Máy hủy tài liệu",
+    "shred_sheets": "10",
+    "waste_bin_l": "20",
+    "dimensions_mm": "355 x 240 x 535",
+    "weight_kg": "9.75"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/48202_m__y_h___y_t__i_li___u_hp_w2010mc_k2__c252_c_.jpg"
+   ],
+   "short_description": "Máy hủy tài liệu HP W2010MC C252-C: hủy vụn 10 tờ mỗi lần, mảnh siêu nhỏ 2 x 15 mm, thùng 20 lít, tự quay ngược khi kẹt giấy.",
+   "full_description": [
+    "HP W2010MC là máy hủy tài liệu văn phòng, hủy 10 tờ mỗi lần thành mảnh rất nhỏ 2 x 15 mm.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Hủy 10 tờ mỗi lần, mảnh vụn 2 x 15 mm khó ghép lại.",
+      "Hủy được giấy, ghim và thẻ tín dụng.",
+      "Thùng chứa 20 lít, có chức năng tự động quay ngược khi kẹt giấy.",
+      "Tốc độ hủy 1,6 m/phút, chạy liên tục 10 phút, độ ồn 65 dB."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng kế toán, nhân sự, pháp chế cần hủy tài liệu có thông tin nhạy cảm.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0175",
+   "model": "PS-2800C",
+   "official_url": "https://www.anphatpc.com.vn/may-huy-tai-lieu-silicon-ps-2800c.html",
+   "specs": {
+    "office_device_type": "Máy hủy tài liệu",
+    "shred_sheets": "17",
+    "waste_bin_l": "30"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/47214_m__y_h___y_t__i_li___u_silicon_ps_2800c_1.png",
+    "https://anphat.com.vn/media/product/47214_m__y_h___y_t__i_li___u_silicon_ps_2800c_4.png",
+    "https://anphat.com.vn/media/product/47214_m__y_h___y_t__i_li___u_silicon_ps_2800c_3.png"
+   ],
+   "short_description": "Máy hủy tài liệu Silicon PS-2800C: hủy vụn 17 tờ mỗi lần, mảnh 4 x 40 mm, thùng 30 lít, hủy được thẻ tín dụng và đĩa CD/DVD.",
+   "full_description": [
+    "Silicon PS-2800C là máy hủy tài liệu công suất lớn, hủy 17 tờ mỗi lần cho văn phòng nhiều người.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Hủy 17 tờ (giấy 70 g) mỗi lần, mảnh vụn 4 x 40 mm.",
+      "Hủy được thẻ tín dụng và đĩa CD/DVD.",
+      "Thùng giấy 30 lít.",
+      "Tự khởi động và dừng, trả ngược khi kẹt giấy, bảo vệ quá nhiệt và quá tải.",
+      "Có bánh xe, dễ di chuyển giữa các phòng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng ban đông người, văn thư, ngân hàng cần hủy giấy thường xuyên với khối lượng lớn.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0176",
+   "model": "W23120CC C233-B",
+   "official_url": "https://www.anphatpc.com.vn/may-huy-tai-lieu-hp-w23120cc-c233-b.html",
+   "specs": {
+    "office_device_type": "Máy hủy tài liệu",
+    "shred_sheets": "10",
+    "waste_bin_l": "23",
+    "power_supply": "275W",
+    "dimensions_mm": "367 x 263 x 506",
+    "weight_kg": "9"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/50308_m__y_h___y_t__i_li___u_hp_w23120cc_c233_bvv__1_.jpg",
+    "https://anphat.com.vn/media/product/50308_m__y_h___y_t__i_li___u_hp_w23120cc_c233_bvv__2_.jpg",
+    "https://anphat.com.vn/media/product/50308_m__y_h___y_t__i_li___u_hp_w23120cc_c233_bvv__3_.jpg"
+   ],
+   "short_description": "Máy hủy tài liệu HP W23120CC C233-B: tự nạp 120 tờ, hủy tay 10 tờ, mảnh 4 x 12 mm, bảo mật P-4, thùng 23 lít có báo đầy.",
+   "full_description": [
+    "HP W23120CC là máy hủy tài liệu nạp giấy tự động, đặt xấp 120 tờ vào khay rồi để máy tự hủy.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Nạp tự động 120 tờ mỗi lần, hủy thủ công 10 tờ mỗi lần.",
+      "Mảnh vụn 4 x 12 mm, bảo mật cấp P-4.",
+      "Hủy được giấy, ghim, thẻ tín dụng, đĩa CD/DVD.",
+      "Thùng kéo 23 lít, báo đầy thùng, có bánh xe.",
+      "Chạy liên tục 30 phút ở chế độ tự động, độ ồn 62 dB."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng cần hủy nhiều hồ sơ mà không muốn đứng nạp từng tờ: kế toán, nhân sự, văn thư.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0177",
+   "model": "EB-E12",
+   "official_url": "https://www.anphatpc.com.vn/may-chieu-epson-eb-e12.html",
+   "specs": {
+    "office_device_type": "Máy chiếu",
+    "brightness_lumens": "3600",
+    "display": "Công nghệ 3LCD, độ phân giải XGA (1024 x 768)",
+    "connectivity": "USB, HDMI",
+    "io_ports": "2 HDMI, USB-B"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/53300_1.jpg",
+    "https://anphat.com.vn/media/product/53300_5.jpg",
+    "https://anphat.com.vn/media/product/53300_4.jpg"
+   ],
+   "short_description": "Máy chiếu Epson EB-E12: độ sáng 3600 lumen, độ phân giải XGA, công nghệ 3LCD, 2 cổng HDMI, cho phòng họp, lớp học.",
+   "full_description": [
+    "Epson EB-E12 là máy chiếu 3LCD độ sáng 3600 ANSI lumen, độ phân giải XGA, dùng cho phòng họp và lớp học.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Độ sáng 3.600 ANSI lumen, công nghệ 3LCD cho màu trung thực.",
+      "Độ tương phản 15.000:1.",
+      "Bóng đèn 210W UHE, tuổi thọ đến 12.000 giờ.",
+      "Hai cổng HDMI và cổng USB-B."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa, lớp học, trung tâm đào tạo cần trình chiếu slide, bảng tính khi vẫn bật đèn.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0178",
+   "model": "EB-FH54",
+   "official_url": "https://www.anphatpc.com.vn/may-chieu-epson-eb-fh54.html",
+   "specs": {
+    "office_device_type": "Máy chiếu",
+    "brightness_lumens": "4100",
+    "display": "Công nghệ 3LCD, độ phân giải Full HD (1920 x 1080)",
+    "connectivity": "USB, HDMI, Wi-Fi",
+    "io_ports": "2 HDMI, USB-A, USB-B"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/52974_m__y_chi___u_epson_eb_fh54___2_.jpg",
+    "https://anphat.com.vn/media/product/52974_m__y_chi___u_epson_eb_fh54___1_.jpg",
+    "https://anphat.com.vn/media/product/52974_m__y_chi___u_epson_eb_fh54___5_.jpg"
+   ],
+   "short_description": "Máy chiếu Epson EB-FH54: độ sáng 4100 lumen, độ phân giải Full HD, công nghệ 3LCD, 2 cổng HDMI, cho phòng họp, lớp học.",
+   "full_description": [
+    "Epson EB-FH54 là máy chiếu 3LCD độ sáng 4100 ANSI lumen, độ phân giải Full HD, dùng cho phòng họp và lớp học.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Độ sáng 4.100 ANSI lumen, hình Full HD rõ chữ nhỏ và bảng số liệu.",
+      "Độ tương phản 16.000:1, chỉnh méo hình dọc và ngang ±30 độ.",
+      "Trình chiếu không dây Miracast và AirPlay 2.",
+      "Bóng đèn 210W UHE, tuổi thọ đến 12.000 giờ ở chế độ Eco.",
+      "Loa tích hợp 16W, hai cổng HDMI, USB-A và USB-B."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn, hội trường nhỏ, phòng đào tạo cần hình Full HD và trình chiếu không dây từ laptop, điện thoại.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0179",
+   "model": "EB-X52",
+   "official_url": "https://www.anphatpc.com.vn/may-chie-u-epson-eb-x52-3lcd-3.800-ansi-lumens-xga.html",
+   "specs": {
+    "office_device_type": "Máy chiếu",
+    "brightness_lumens": "3800",
+    "display": "Công nghệ 3LCD, độ phân giải XGA (1024 x 768)",
+    "connectivity": "USB, HDMI",
+    "io_ports": "2 HDMI, USB-A, USB-B",
+    "dimensions_mm": "302 x 77 x 234",
+    "weight_kg": "2.5"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/54617_3.jpg",
+    "https://anphat.com.vn/media/product/54617_4.jpg",
+    "https://anphat.com.vn/media/product/54617_2.jpg"
+   ],
+   "short_description": "Máy chiếu Epson EB-X52: độ sáng 3800 lumen, độ phân giải XGA, công nghệ 3LCD, 2 cổng HDMI, cho phòng họp, lớp học.",
+   "full_description": [
+    "Epson EB-X52 là máy chiếu 3LCD độ sáng 3800 ANSI lumen, độ phân giải XGA, dùng cho phòng họp và lớp học.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Độ sáng 3.800 ANSI lumen cho cả ánh sáng trắng và màu.",
+      "Độ tương phản 16.000:1, kích thước hình chiếu 30 đến 300 inch.",
+      "Chỉnh lệch góc ±30 độ, có thanh trượt chỉnh méo hình ngang.",
+      "Bóng đèn 210W UHE, tuổi thọ đến 12.000 giờ ở chế độ Eco.",
+      "Hai cổng HDMI, USB-A, USB-B; kết nối không dây là tùy chọn mua thêm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp, lớp học và đội ngũ đào tạo lưu động nhờ máy nhẹ 2,5 kg.",
+    "SatiGroup tư vấn, cung cấp vật tư đi kèm và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-OFF-0180",
+   "model": "MC-2400",
+   "official_url": "https://www.anphatpc.com.vn/may-dem-tien-silicon-mc-2400.html",
+   "specs": {
+    "office_device_type": "Máy đếm tiền",
+    "power_supply": "60W, 220-240V",
+    "dimensions_mm": "255 x 234 x 155",
+    "weight_kg": "3.4"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/53576_3.jpg",
+    "https://anphat.com.vn/media/product/53576_2.jpg",
+    "https://anphat.com.vn/media/product/53576_1.jpg"
+   ],
+   "short_description": "Máy đếm tiền Silicon MC-2400: từ 1.000 tờ/phút, phát hiện tiền giả bằng UV, MG, IR, chia mẻ, cộng dồn, màn hình TFT 2,8 inch, nặng 3,4 kg.",
+   "full_description": [
+    "Silicon MC-2400 là máy đếm tiền để bàn, đếm từ 1.000 tờ mỗi phút và hỗ trợ phát hiện tiền giả.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tốc độ đếm từ 1.000 tờ/phút, dùng cho tiền giấy và tiền polymer.",
+      "Phát hiện tiền giả bằng tia UV, từ tính MG và hồng ngoại IR.",
+      "Đếm tự động, đếm thủ công, chia mẻ, cộng dồn.",
+      "Màn hình chính TFT 2,8 inch và màn hình phụ cho khách xem.",
+      "Vỏ nhựa ABS, nặng 3,4 kg, gọn trên quầy."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp quầy thu ngân, cửa hàng, siêu thị mini, phòng kế toán và quỹ tiền mặt của doanh nghiệp.",
+    "SatiGroup tư vấn chọn thiết bị theo nhu cầu thực tế, giao hàng và cài đặt tận nơi cho doanh nghiệp. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  }
+ ]
+}

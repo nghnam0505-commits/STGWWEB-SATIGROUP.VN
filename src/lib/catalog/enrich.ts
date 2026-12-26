@@ -202,6 +202,11 @@ export function normalizeSpecValue(def: Def, raw: string): SpecValueRow | null {
 export const IMAGE_TYPES: Record<string, string> = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp' }
 export const MAX_IMAGE_BYTES = 8 * 1024 * 1024
 
+// Bìa datasheet, logo, banner không phải ảnh sản phẩm ("icon" phải là từ riêng, không khớp "silicon", "semiconductor")
+const NOT_PRODUCT = /cover-datasheet|logo|banner|favicon|(?<![a-z])icons?(?![a-z])|sprite|placeholder/i
+
+export const isProductImageUrl = (u: string): boolean => isSafeImageUrl(u) && !NOT_PRODUCT.test(u)
+
 export function isSafeImageUrl(u: string): boolean {
   try {
     const url = new URL(u)

@@ -13,7 +13,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { getPayload } from 'payload'
 
-import { IMAGE_TYPES, isSafeImageUrl, MAX_IMAGE_BYTES, normalizeSpecValue } from '@/lib/catalog/enrich'
+import { IMAGE_TYPES, isProductImageUrl, isSafeImageUrl, MAX_IMAGE_BYTES, normalizeSpecValue } from '@/lib/catalog/enrich'
 import { lexical, type SimpleBlock } from '@/lib/lexical'
 import type { SpecDefinition } from '@/payload-types'
 
@@ -34,11 +34,8 @@ payload.logger.info(`Dữ liệu tra cứu: ${items.size} sản phẩm`)
 const defs = await payload.find({ collection: 'spec-definitions', pagination: false, depth: 0, overrideAccess: true })
 const defByKey = new Map(defs.docs.map((d) => [d.key, d as SpecDefinition]))
 
-// Bỏ ảnh không phải ảnh sản phẩm (bìa datasheet, logo, banner)
-const NOT_PRODUCT = /cover-datasheet|logo|banner|icon|sprite|placeholder/i
-
 async function download(url: string, allowLogo = false): Promise<{ data: Buffer; mimetype: string; ext: string } | null> {
-  if (!isSafeImageUrl(url) || (!allowLogo && NOT_PRODUCT.test(url))) return null
+  if (!(allowLogo ? isSafeImageUrl(url) : isProductImageUrl(url))) return null
   try {
     const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SatiGroupCatalog/1.0)' } })
     if (!res.ok) return null
