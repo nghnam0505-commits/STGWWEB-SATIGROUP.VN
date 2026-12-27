@@ -103,6 +103,13 @@ export const SPEC_DEFINITIONS: SpecSeed[] = [
   { key: 'material', label: 'Chất liệu', dataType: 'text', group: 'Vật liệu' },
   { key: 'color', label: 'Màu sắc', dataType: 'text', group: 'Vật liệu', filterable: true },
   { key: 'adjustable', label: 'Điều chỉnh được', dataType: 'boolean', group: 'Tính năng', filterable: true },
+  { key: 'furniture_type', label: 'Loại nội thất', dataType: 'enum', options: ['Bàn họp', 'Bàn giám đốc', 'Bàn làm việc', 'Cụm bàn làm việc', 'Tủ giám đốc', 'Tủ hồ sơ', 'Tủ di động', 'Ghế làm việc', 'Ghế lãnh đạo', 'Ghế chân quỳ'], group: 'Tổng quan', filterable: true, showInCard: true },
+  { key: 'seat_count', label: 'Số chỗ ngồi', dataType: 'number', unit: 'chỗ', group: 'Tổng quan', filterable: true, showInCard: true },
+  { key: 'furniture_length_mm', label: 'Chiều dài', dataType: 'number', unit: 'mm', group: 'Kích thước', filterable: true, showInCard: true },
+  { key: 'furniture_width_mm', label: 'Chiều rộng (sâu)', dataType: 'number', unit: 'mm', group: 'Kích thước' },
+  { key: 'furniture_height_mm', label: 'Chiều cao sản phẩm', dataType: 'number', unit: 'mm', group: 'Kích thước' },
+  { key: 'frame_material', label: 'Khung, chân', dataType: 'text', group: 'Vật liệu' },
+  { key: 'custom_size', label: 'Đặt kích thước riêng', dataType: 'boolean', group: 'Tính năng' },
   // Máy tính / máy in
   { key: 'display', label: 'Màn hình', dataType: 'text', group: 'Hiển thị' },
   { key: 'print_technology', label: 'Công nghệ in', dataType: 'enum', options: ['Laser', 'Phun mực (ink tank)', 'In nhiệt'], group: 'In', filterable: true, showInCard: true },
@@ -210,7 +217,7 @@ export const CATEGORIES: CategorySeed[] = [
   {
     code: 'INT', slug: 'office-interior-furniture', name: 'Office Interior & Furniture',
     description: 'Bàn, ghế, tủ và nội thất văn phòng.',
-    specs: ['dimensions_mm', 'material', 'color', 'adjustable'],
+    specs: ['furniture_type', 'seat_count', 'furniture_length_mm', 'furniture_width_mm', 'furniture_height_mm', 'dimensions_mm', 'material', 'frame_material', 'color', 'custom_size', 'adjustable', 'max_load_kg', 'manufacturer_warranty'],
   },
   {
     code: 'OFF', slug: 'computer-printer-office-equipment', name: 'Computer, Printer & Office Equipment',

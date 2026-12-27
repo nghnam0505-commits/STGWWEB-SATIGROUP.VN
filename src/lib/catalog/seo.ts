@@ -35,3 +35,13 @@ export function buildProductSeoDescription({ name, model, brand, category, short
   ]
   return clip(parts.filter(Boolean).join(' '), SEO_DESCRIPTION_MAX)
 }
+
+/**
+ * Mô tả SEO đang lưu là câu tự sinh từ lúc sản phẩm chưa có mô tả ngắn, nay đã có mô tả ngắn tốt hơn.
+ * So khớp nguyên văn nên nội dung người quản trị tự nhập không bao giờ bị coi là lỗi thời.
+ */
+export function isStaleAutoSeoDescription(current: string | null | undefined, input: ProductSeoInput): boolean {
+  if (!current) return false
+  const fresh = buildProductSeoDescription(input)
+  return fresh !== current && current === buildProductSeoDescription({ ...input, shortDescription: null })
+}
