@@ -36,6 +36,7 @@ describe('Dữ liệu seed/catalog-*.csv', () => {
 })
 
 describe.each([
+  { batch: 'Hội nghị truyền hình, AV', csv: 'catalog-hoi-nghi-av-60.csv', files: ['avc-4-yealink-phong-hop', 'avc-4-yealink-am-thanh-phu-kien', 'avc-4-grandstream'], categoryCode: 'AVC' },
   { batch: 'Thiết bị lưu trữ', csv: 'catalog-luu-tru.csv', files: ['sto-hdd', 'sto-ssd', 'sto-ram'], categoryCode: 'STO' },
   { batch: 'Camera giám sát', csv: 'catalog-camera-200.csv', files: ['cam-3-hikvision', 'cam-3-dahua', 'cam-3-hanwha'], categoryCode: 'CAM' },
   { batch: 'Network & Wi-Fi', csv: 'catalog-network-150.csv', files: ['net-4-reyee', 'net-4-ruijie', 'net-4-cisco', 'net-4-aruba'], categoryCode: 'NET' },

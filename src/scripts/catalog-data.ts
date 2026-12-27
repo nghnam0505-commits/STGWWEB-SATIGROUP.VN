@@ -85,6 +85,10 @@ export const SPEC_DEFINITIONS: SpecSeed[] = [
   { key: 'zoom', label: 'Zoom', dataType: 'text', group: 'Hình ảnh' },
   { key: 'microphone_pickup_m', label: 'Tầm thu micro', dataType: 'number', unit: 'm', group: 'Âm thanh' },
   { key: 'connectivity', label: 'Kết nối', dataType: 'multi_enum', options: ['USB', 'HDMI', 'Wi-Fi', 'Bluetooth', 'LAN'], group: 'Kết nối', filterable: true },
+  { key: 'av_device_type', label: 'Loại thiết bị', dataType: 'enum', options: ['Video bar', 'Camera hội nghị', 'Webcam', 'Bộ phòng họp', 'Màn hình tương tác', 'Màn hình hội nghị', 'Bảng điều khiển', 'Màn hình đặt lịch phòng', 'Micro hội nghị', 'Loa hội nghị', 'Loa kèm micro', 'Điện thoại hội nghị', 'Điện thoại video', 'Tai nghe', 'Trình chiếu', 'Phụ kiện phòng họp'], group: 'Tổng quan', filterable: true, showInCard: true },
+  { key: 'speaker_power_w', label: 'Công suất loa', dataType: 'number', unit: 'W', group: 'Âm thanh' },
+  { key: 'wireless_range_m', label: 'Tầm kết nối không dây', dataType: 'number', unit: 'm', group: 'Kết nối' },
+  { key: 'talk_time_hours', label: 'Thời gian đàm thoại', dataType: 'number', unit: 'giờ', group: 'Nguồn' },
   { key: 'platform_certification', label: 'Chứng nhận nền tảng', dataType: 'multi_enum', options: ['Microsoft Teams', 'Zoom', 'Google Meet'], group: 'Tương thích', filterable: true },
   // M&E
   { key: 'rated_current_a', label: 'Dòng định mức', dataType: 'number', unit: 'A', group: 'Điện', filterable: true, showInCard: true },
@@ -202,7 +206,7 @@ export const CATEGORIES: CategorySeed[] = [
   {
     code: 'AVC', slug: 'video-conference-av', name: 'Video Conference & AV',
     description: 'Thiết bị hội nghị truyền hình, camera, micro và màn hình tương tác.',
-    specs: ['camera_resolution', 'field_of_view_deg', 'zoom', 'microphone_pickup_m', 'connectivity', 'platform_certification'],
+    specs: ['av_device_type', 'camera_resolution', 'field_of_view_deg', 'zoom', 'microphone_pickup_m', 'speaker_power_w', 'screen_size_inch', 'display', 'connectivity', 'platform_certification', 'operating_system', 'cpu', 'memory', 'storage', 'network_interface', 'io_ports', 'battery', 'talk_time_hours', 'wireless_range_m', 'power_supply', 'dimensions_mm', 'weight_kg'],
   },
   {
     code: 'MNE', slug: 'me-electrical-equipment', name: 'M&E & Electrical Equipment',
