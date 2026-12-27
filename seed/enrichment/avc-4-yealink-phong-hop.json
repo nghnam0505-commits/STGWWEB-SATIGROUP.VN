@@ -1,0 +1,836 @@
+{
+ "products": [
+  {
+   "code": "SATI-AVC-0021",
+   "model": "MeetingBar A10",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a10",
+   "specs": {
+    "av_device_type": "Video bar",
+    "camera_resolution": "Cảm biến 4K, video ra 1080p30",
+    "field_of_view_deg": "120",
+    "zoom": "4x ePTZ",
+    "microphone_pickup_m": "4.5",
+    "speaker_power_w": "5",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom",
+    "operating_system": "Android 13",
+    "dimensions_mm": "380 x 57 x 57"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20240625/202406250557314297679.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230131/20230131073416143f89aab3d491f9afa9ed56222e693.png"
+   ],
+   "short_description": "Yealink MeetingBar A10: video bar Android cho phòng họp nhỏ, camera góc rộng 120°, 8 micro thu 4,5 m, chứng nhận Microsoft Teams và Zoom.",
+   "full_description": [
+    "Yealink MeetingBar A10 gộp camera, micro, loa và bộ xử lý Android trong một thanh dài 380 mm, họp trực tuyến được ngay mà không cần máy tính đi kèm.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Camera cảm biến 4K, xuất hình 1080p 30 khung/giây, góc nhìn chéo 120° bao trọn người ngồi sát bàn.",
+      "Dãy 8 micro MEMS thu tiếng trong khoảng 4,5 m, kèm loa 5W.",
+      "Chạy Android 13, có sẵn ứng dụng phòng họp Microsoft Teams hoặc Zoom.",
+      "Chia sẻ màn hình qua cáp USB-C, nối mạng bằng LAN gigabit hoặc Wi-Fi băng tần kép.",
+      "Có hai cấu hình bán kèm: A10-010 với điều khiển VCR11 và A10-020 với bảng cảm ứng CTP18."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ 2 đến 4 người, góc họp nhanh và phòng làm việc riêng của quản lý.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0022",
+   "model": "MeetingBar A25",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a25",
+   "specs": {
+    "av_device_type": "Video bar",
+    "camera_resolution": "3 camera 8MP, video 4K30",
+    "field_of_view_deg": "151",
+    "zoom": "6x ePTZ",
+    "microphone_pickup_m": "5",
+    "speaker_power_w": "10",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "operating_system": "Android 13",
+    "dimensions_mm": "570 x 80 x 65",
+    "weight_kg": "3.019"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20251024/202510240254127501ae6.png",
+    "https://www.yealink.com/website-service/attachment/product/other/20251105/20251105091252806a3d8.webp"
+   ],
+   "short_description": "Yealink MeetingBar A25: video bar 3 camera 8MP góc ngang 151°, 8 micro thu 5 m, loa 10W, Android 13 cho phòng họp 2 đến 5 người.",
+   "full_description": [
+    "Yealink MeetingBar A25 dùng ba camera ghép hình để thấy trọn cả phòng dù mọi người ngồi rất gần màn hình.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Ba camera 8MP cho góc nhìn ngang 151°, hình 4K 30 khung/giây, zoom số 6x.",
+      "IntelliFocus tự cắt khung cận mặt người tham dự để đầu cầu bên kia nhìn rõ.",
+      "Dãy 8 micro thu trong 5 m và loa 10W, lọc tiếng ồn khi họp.",
+      "Android 13 trên nền tảng thiết bị của Microsoft (MDEP), quản trị từ xa qua Teams Admin Center.",
+      "Wi-Fi 6, Bluetooth 5.1, cổng HDMI, USB và LAN; dùng được chế độ cắm laptop (BYOD)."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ 2 đến 5 người, phòng kính và phòng có bàn đặt sát màn hình.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0023",
+   "model": "MeetingBar A50",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a50",
+   "specs": {
+    "av_device_type": "Video bar",
+    "camera_resolution": "3 camera 50MP, video 4K30",
+    "field_of_view_deg": "110",
+    "zoom": "8x ePTZ",
+    "microphone_pickup_m": "10",
+    "speaker_power_w": "20",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "operating_system": "Android 13",
+    "dimensions_mm": "910 x 102 x 88",
+    "weight_kg": "7.7"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260310/202603100855322831bcd.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250528/20250528054553922f715.jpg",
+    "https://www.yealink.com/website-service/attachment/product/other/20250114/20250114063802214d1ee.webp"
+   ],
+   "short_description": "Yealink MeetingBar A50: video bar cho phòng họp vừa và lớn, ba camera 50MP, 16 micro thu 10 m, bốn loa 5W, chạy Android 13.",
+   "full_description": [
+    "Yealink MeetingBar A50 là mẫu video bar cao cấp của dòng MeetingBar, thiết kế cho phòng họp dài mà thiết bị nhỏ khó bắt đủ hình và tiếng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Ba camera 50MP với ống kính rộng 110° và ống kính tele, hình 4K 30 khung/giây, zoom số 8x.",
+      "16 micro thu tiếng đến 10 m, chất lượng tốt nhất trong khoảng 8 m.",
+      "Bốn loa 5W cho âm thanh rõ đều trong phòng.",
+      "Hai cổng HDMI ra dùng hai màn hình: một cho người tham dự, một cho nội dung trình chiếu.",
+      "Gắn thêm tối đa 3 micro mở rộng qua cổng VCH; có Wi-Fi 6 và Bluetooth 5.0."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn, phòng họp ban giám đốc và phòng đào tạo.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0024",
+   "model": "SmartVision 40",
+   "official_url": "https://www.yealink.com/en/product-detail/smartvision40",
+   "specs": {
+    "av_device_type": "Video bar",
+    "camera_resolution": "2 camera 48MP, video 4K30",
+    "field_of_view_deg": "120",
+    "zoom": "6x digital",
+    "microphone_pickup_m": "6",
+    "speaker_power_w": "20",
+    "connectivity": "USB, HDMI, Wi-Fi, LAN",
+    "platform_certification": "Microsoft Teams",
+    "dimensions_mm": "650 x 62 x 80",
+    "weight_kg": "5.54"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260318/202603180204257901ddb.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20240409/202404090902446069bc9ee48451982ca8ade8a5600f9.jpg"
+   ],
+   "short_description": "Yealink SmartVision 40: camera hội nghị USB hai ống kính 48MP, góc 120°, 8 micro thu 6 m, loa 2 x 10W cho phòng họp nhỏ và vừa.",
+   "full_description": [
+    "Yealink SmartVision 40 là camera hội nghị dạng thanh cắm USB, gồm camera kép, dãy micro và loa stereo, dùng với máy tính phòng họp chạy Windows.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Hai camera 48MP, góc nhìn chéo 120°, hình 4K 30 khung/giây, zoom số 6x.",
+      "IntelliFrame nhiều luồng tách riêng khung hình từng người ngay trên thiết bị.",
+      "8 micro MEMS thu trong 6 m, chất lượng tốt trong 4 m; gắn thêm được 2 micro mở rộng.",
+      "Loa stereo 2 x 10W, khử vang và khử ồn khi nói đồng thời hai chiều.",
+      "Nắp che ống kính tự động, bảo vệ riêng tư khi không họp."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa dùng Microsoft Teams Rooms hoặc máy tính mang theo.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0025",
+   "model": "SmartVision 60",
+   "official_url": "https://www.yealink.com/en/product-detail/smartvision60",
+   "specs": {
+    "av_device_type": "Camera hội nghị",
+    "camera_resolution": "Toàn cảnh 10K",
+    "field_of_view_deg": "360",
+    "zoom": "Zoom số thích ứng",
+    "speaker_power_w": "5",
+    "connectivity": "USB",
+    "platform_certification": "Microsoft Teams",
+    "power_supply": "Bộ nguồn DC 15V/2.4A",
+    "weight_kg": "3.246"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260318/20260318013608989fd1d.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250320/20250320065145959e4b7.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20230915/202309150935208550d3f42784ad19586900571c9dc9a.jpg"
+   ],
+   "short_description": "Yealink SmartVision 60: camera hội nghị 360° toàn cảnh 10K đặt giữa bàn, nhận diện người nói, chứng nhận Microsoft Teams.",
+   "full_description": [
+    "Yealink SmartVision 60 đặt giữa bàn họp và quay trọn 360°, giúp người họp từ xa nhìn thẳng mặt từng người thay vì nhìn từ xa phía màn hình.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Camera toàn cảnh 10K, góc ngang 360° và góc dọc 60°.",
+      "IntelliFrame nhiều luồng hiển thị mỗi người trong một khung riêng.",
+      "Hai cụm micro: 6 micro thu âm cuộc họp và cụm 6+1 micro cho nhận dạng giọng nói, chép lời.",
+      "Loa công suất tối đa 5W, nút tắt micro và nút tắt camera trên thân máy.",
+      "Nắp che camera chạy điện, nối máy tính bằng một cáp USB-C."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bàn họp tròn hoặc bàn vuông, khoảng cách người ngồi tới camera nên trong 0,5 đến 2 m.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0026",
+   "model": "SmartVision 80",
+   "official_url": "https://www.yealink.com/en/product-detail/smartvision80",
+   "specs": {
+    "av_device_type": "Camera hội nghị",
+    "camera_resolution": "4K, bốn ống kính",
+    "field_of_view_deg": "110",
+    "zoom": "20x optical",
+    "connectivity": "USB, HDMI, LAN",
+    "platform_certification": "Microsoft Teams",
+    "dimensions_mm": "230 x 135 x 171.5",
+    "weight_kg": "1.716"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260318/202603180120075017e88.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250630/202506300344127601598.jpg"
+   ],
+   "short_description": "Yealink SmartVision 80: camera PTZ 4K bốn ống kính, zoom quang 20x, tự bám người thuyết trình cho phòng họp lớn và phòng đào tạo.",
+   "full_description": [
+    "Yealink SmartVision 80 kết hợp ống kính toàn cảnh, hai ống kính tele và một ống kính PTZ trong cùng một thân máy, tự chọn góc hình phù hợp theo diễn biến cuộc họp.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Ống kính PTZ zoom quang 20x, xoay ngang ±96°, nghiêng từ -90° đến +50°.",
+      "Ống kính toàn cảnh góc chéo 110° luôn nắm bao quát phòng.",
+      "Tự bám người thuyết trình trong phạm vi đến 15 m.",
+      "IntelliFocus và IntelliFrame nhiều luồng cho cuộc họp Microsoft Teams khi dùng trong bộ MVC.",
+      "Cổng USB 3.0, HDMI ra, LAN, hai cổng VCH; kèm điều khiển VCR20."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp lớn, hội trường nhỏ, phòng đào tạo có người đứng giảng.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0027",
+   "model": "DeskVision A24",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-deskvision-a24",
+   "specs": {
+    "av_device_type": "Màn hình hội nghị",
+    "camera_resolution": "Camera 4K, video 1080p30",
+    "field_of_view_deg": "83",
+    "speaker_power_w": "3",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom",
+    "screen_size_inch": "23.8",
+    "display": "1920 x 1080, 60 Hz, cảm ứng 10 điểm",
+    "operating_system": "Android 13",
+    "dimensions_mm": "540 x 219 x 478"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260302/20260302023144175a93a.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230306/202303060717574ae9543134e9e88ccbc6c0e02d19b.png",
+    "https://www.yealink.com/website-service/attachment/product/other/20240620/20240620073835386d62b.webp"
+   ],
+   "short_description": "Yealink DeskVision A24: màn hình 23,8 inch cảm ứng tích hợp camera 4K, micro, loa và Android, họp Teams hoặc Zoom ngay tại bàn.",
+   "full_description": [
+    "Yealink DeskVision A24 là màn hình để bàn kiêm thiết bị họp độc lập: vừa làm màn hình phụ cho laptop, vừa tự họp Teams hoặc Zoom không cần máy tính.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Màn hình 23,8 inch Full HD, cảm ứng 10 điểm.",
+      "Camera 4K góc 83°, hai micro và loa stereo.",
+      "Nối laptop bằng một dây USB-C, vừa truyền hình vừa sạc 45W.",
+      "Đế có sạc không dây Qi cho điện thoại.",
+      "Chạy Android 13, đăng nhập tài khoản Teams hoặc Zoom là dùng được."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bàn làm việc của quản lý, phòng gọi điện, chỗ ngồi dùng chung và làm việc tại nhà.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0028",
+   "model": "UVC34",
+   "official_url": "https://www.yealink.com/en/product-detail/compatible-usb-videobar-uvc34",
+   "specs": {
+    "av_device_type": "Video bar",
+    "camera_resolution": "8MP, video 4K30",
+    "field_of_view_deg": "120",
+    "zoom": "5x ePTZ",
+    "microphone_pickup_m": "5",
+    "speaker_power_w": "5",
+    "connectivity": "USB, Wi-Fi, Bluetooth",
+    "dimensions_mm": "380 x 55 x 55",
+    "weight_kg": "1.28"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260318/202603180238046224f72.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220523/20220523022516473e74c453e490c8cc275ccacfa0158.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220419/20220419104449657b7d5db0141fb928f5e7d64e025b7.png"
+   ],
+   "short_description": "Yealink UVC34: video bar USB 4K góc rộng 120°, 8 micro thu 5 m và loa 5W, cắm laptop là họp cho phòng nhỏ.",
+   "full_description": [
+    "Yealink UVC34 gộp camera 4K, micro và loa trong một thanh gọn, chỉ cần cắm một cáp USB vào máy tính là họp được.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Camera 8MP quay 4K 30 khung/giây, góc chéo 120°, zoom số 5x.",
+      "8 micro thu trong 5 m, loa 5W tích hợp.",
+      "Cắm là chạy, không cần cài trình điều khiển.",
+      "Làm việc với Microsoft Teams, Zoom, Google Meet, Webex và phần mềm họp thông dụng.",
+      "Kèm cáp USB 7 m, thuận tiện khi máy tính đặt xa màn hình."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ, phòng họp nhanh và nhóm dùng laptop riêng để họp.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0029",
+   "model": "UVC40 E2",
+   "official_url": "https://www.yealink.com/en/product-detail/uvc40-e2",
+   "specs": {
+    "av_device_type": "Video bar",
+    "camera_resolution": "8MP Sony 1/1.8 inch, video 4K30",
+    "field_of_view_deg": "120",
+    "zoom": "5x ePTZ",
+    "microphone_pickup_m": "6",
+    "speaker_power_w": "5",
+    "connectivity": "USB, Wi-Fi, LAN",
+    "dimensions_mm": "600 x 68 x 82",
+    "weight_kg": "1.37"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/other/20250320/202503200616017484370.webp",
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260318/20260318023059100f04.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20240729/20240729021926703582.png"
+   ],
+   "short_description": "Yealink UVC40 E2: video bar USB 4K cảm biến Sony 1/1.8 inch, góc 120°, 8 micro thu 6 m, loa 5W cho phòng họp nhỏ và vừa.",
+   "full_description": [
+    "Yealink UVC40 E2 là video bar cắm USB, dùng cảm biến lớn hơn UVC34 để hình rõ hơn khi phòng thiếu sáng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Cảm biến Sony 8MP cỡ 1/1.8 inch, quay 4K 30 khung/giây, góc chéo 120°.",
+      "Tự căn khung theo số người trong phòng và bám người đang nói.",
+      "8 micro thu trong 6 m, loa 5W.",
+      "Nối máy tính qua USB 3.0, có cổng mạng và Wi-Fi để quản trị từ xa.",
+      "Dùng chung với máy tính phòng họp hoặc laptop mang theo."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa cần nâng cấp từ webcam lên thiết bị phòng họp.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0030",
+   "model": "UVC85-BYOD",
+   "official_url": "https://www.yealink.com/en/product-detail/uvc85-byod",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "8MP, video 4K",
+    "field_of_view_deg": "90",
+    "zoom": "12x optical",
+    "microphone_pickup_m": "6",
+    "speaker_power_w": "4",
+    "connectivity": "USB, HDMI, Bluetooth, LAN",
+    "power_supply": "DC 48V/0.7A hoặc PoE 802.3at (camera)",
+    "dimensions_mm": "200 x 125 x 172.6"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260318/20260318022207385f08e.webp",
+    "https://www.yealink.com/website-service/attachment/product/other/20250320/202503200232176431859.webp",
+    "https://www.yealink.com/website-service/attachment/product/other/20250320/2025032002203411f155.webp"
+   ],
+   "short_description": "Bộ Yealink UVC85-BYOD gồm camera PTZ 4K zoom quang 12x và loa mic CP50 thu 6 m, nối laptop bằng một cáp USB-C cho phòng vừa và lớn.",
+   "full_description": [
+    "Bộ Yealink UVC85-BYOD (mã UVC85-BYOD-200) gồm camera PTZ UVC85 và loa kèm micro CP50, dành cho nơi người dùng tự mang laptop đến họp.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Camera 4K góc chéo 90°, zoom quang 12x, kết hợp zoom số đạt 36x.",
+      "Xoay ngang ±100°, nghiêng từ -90° đến +30°, lưu 9 vị trí đặt sẵn.",
+      "CP50 có 8 micro thu 360° trong 6 m và loa 4W.",
+      "Một cáp USB-C nối laptop với cả camera và âm thanh, cắm là chạy.",
+      "Phòng dài có thể nối thêm loa mic CPE40 để phủ hết bàn."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn, nơi khách và nhân viên họp bằng laptop của mình trên Teams, Zoom hay Google Meet.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0031",
+   "model": "MeetingBoard 65 Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingboardpro",
+   "specs": {
+    "av_device_type": "Màn hình tương tác",
+    "screen_size_inch": "65",
+    "display": "3840 x 2160, 400 cd/m², chống chói, cảm ứng 20 điểm",
+    "camera_resolution": "3 camera 50MP, video 4K",
+    "field_of_view_deg": "98.2",
+    "zoom": "8x digital",
+    "microphone_pickup_m": "12",
+    "speaker_power_w": "30",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom",
+    "operating_system": "Android 13",
+    "memory": "8GB",
+    "storage": "64GB",
+    "dimensions_mm": "1484 x 91 x 955",
+    "weight_kg": "40"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260302/202603020640168697293.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250429/2025042907583976203fb.jpg",
+    "https://www.yealink.com/website-service/attachment/product/other/20250521/20250521031142410f4e0.webp"
+   ],
+   "short_description": "Yealink MeetingBoard 65 Pro: màn hình tương tác 65 inch 4K tích hợp ba camera 50MP, 16 micro thu 12 m, họp Teams và Zoom cho phòng họp nhỏ.",
+   "full_description": [
+    "Yealink MeetingBoard 65 Pro là màn hình tương tác 65 inch kiêm thiết bị hội nghị truyền hình và bảng viết điện tử, cỡ gọn nhất dòng Pro, dễ di chuyển giữa các phòng bằng chân đế có bánh xe.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền 65 inch 4K độ sáng 400 cd/m², phủ chống chói, cảm ứng 20 điểm.",
+      "Ba camera 50MP góc ngang 98,2°, zoom số 8x, tự căn khung người tham dự.",
+      "16 micro thu trong 12 m và loa 30W, không cần mua thêm thiết bị âm thanh cho phòng tiêu chuẩn.",
+      "Android 13, RAM 8GB, bộ nhớ 64GB; có khe OPS để gắn máy tính Windows.",
+      "HDMI vào và ra, ba cổng USB-A, hai cổng LAN, Wi-Fi 6 và Bluetooth 5.1.",
+      "Kích thước 1484 x 91 x 955 mm, nặng 40 kg, công suất tiêu thụ điển hình 141W."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa, nơi cần vừa họp từ xa vừa viết bảng và trình chiếu trên một thiết bị.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0032",
+   "model": "MeetingBoard 75 Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingboardpro",
+   "specs": {
+    "av_device_type": "Màn hình tương tác",
+    "screen_size_inch": "75",
+    "display": "3840 x 2160, 400 cd/m², chống chói, cảm ứng 20 điểm",
+    "camera_resolution": "3 camera 50MP, video 4K",
+    "field_of_view_deg": "98.2",
+    "zoom": "8x digital",
+    "microphone_pickup_m": "12",
+    "speaker_power_w": "30",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom",
+    "operating_system": "Android 13",
+    "memory": "8GB",
+    "storage": "64GB",
+    "dimensions_mm": "1705 x 91 x 1080",
+    "weight_kg": "52.2"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260302/202603020640168697293.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250429/2025042907583976203fb.jpg",
+    "https://www.yealink.com/website-service/attachment/product/other/20250521/20250521031142410f4e0.webp"
+   ],
+   "short_description": "Yealink MeetingBoard 75 Pro: màn hình tương tác 75 inch 4K tích hợp ba camera 50MP, 16 micro thu 12 m, họp Teams và Zoom cho phòng họp vừa.",
+   "full_description": [
+    "Yealink MeetingBoard 75 Pro là màn hình tương tác 75 inch kiêm thiết bị hội nghị truyền hình và bảng viết điện tử, cỡ cân bằng giữa diện tích hiển thị và không gian lắp đặt.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền 75 inch 4K độ sáng 400 cd/m², phủ chống chói, cảm ứng 20 điểm.",
+      "Ba camera 50MP góc ngang 98,2°, zoom số 8x, tự căn khung người tham dự.",
+      "16 micro thu trong 12 m và loa 30W, không cần mua thêm thiết bị âm thanh cho phòng tiêu chuẩn.",
+      "Android 13, RAM 8GB, bộ nhớ 64GB; có khe OPS để gắn máy tính Windows.",
+      "HDMI vào và ra, ba cổng USB-A, hai cổng LAN, Wi-Fi 6 và Bluetooth 5.1.",
+      "Kích thước 1705 x 91 x 1080 mm, nặng 52,2 kg, công suất tiêu thụ điển hình 164W."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa, nơi cần vừa họp từ xa vừa viết bảng và trình chiếu trên một thiết bị.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0033",
+   "model": "MeetingBoard 86 Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingboardpro",
+   "specs": {
+    "av_device_type": "Màn hình tương tác",
+    "screen_size_inch": "86",
+    "display": "3840 x 2160, 400 cd/m², chống chói, cảm ứng 20 điểm",
+    "camera_resolution": "3 camera 50MP, video 4K",
+    "field_of_view_deg": "98.2",
+    "zoom": "8x digital",
+    "microphone_pickup_m": "12",
+    "speaker_power_w": "30",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom",
+    "operating_system": "Android 13",
+    "memory": "8GB",
+    "storage": "64GB",
+    "dimensions_mm": "1950 x 91 x 1218",
+    "weight_kg": "65.6"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260302/202603020640168697293.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250429/2025042907583976203fb.jpg",
+    "https://www.yealink.com/website-service/attachment/product/other/20250521/20250521031142410f4e0.webp"
+   ],
+   "short_description": "Yealink MeetingBoard 86 Pro: màn hình tương tác 86 inch 4K tích hợp ba camera 50MP, 16 micro thu 12 m, họp Teams và Zoom cho phòng họp lớn.",
+   "full_description": [
+    "Yealink MeetingBoard 86 Pro là màn hình tương tác 86 inch kiêm thiết bị hội nghị truyền hình và bảng viết điện tử, cỡ lớn nhất dòng Pro, người ngồi cuối phòng vẫn đọc rõ nội dung.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Tấm nền 86 inch 4K độ sáng 400 cd/m², phủ chống chói, cảm ứng 20 điểm.",
+      "Ba camera 50MP góc ngang 98,2°, zoom số 8x, tự căn khung người tham dự.",
+      "16 micro thu trong 12 m và loa 30W, không cần mua thêm thiết bị âm thanh cho phòng tiêu chuẩn.",
+      "Android 13, RAM 8GB, bộ nhớ 64GB; có khe OPS để gắn máy tính Windows.",
+      "HDMI vào và ra, ba cổng USB-A, hai cổng LAN, Wi-Fi 6 và Bluetooth 5.1.",
+      "Kích thước 1950 x 91 x 1218 mm, nặng 65,6 kg, công suất tiêu thụ điển hình 199W."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp lớn và phòng đào tạo, nơi cần vừa họp từ xa vừa viết bảng và trình chiếu trên một thiết bị.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0034",
+   "model": "MeetingBoard 65C",
+   "official_url": "https://www.yealink.com/en/product-detail/meetingboardc",
+   "specs": {
+    "av_device_type": "Màn hình tương tác",
+    "screen_size_inch": "65",
+    "display": "3840 x 2160, 350 cd/m², cảm ứng 20 điểm",
+    "camera_resolution": "50MP",
+    "field_of_view_deg": "98.2",
+    "zoom": "4x digital",
+    "microphone_pickup_m": "8",
+    "speaker_power_w": "20",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "operating_system": "Android 15 (Google EDLA)",
+    "memory": "8GB",
+    "storage": "64GB",
+    "dimensions_mm": "1484.4 x 83.4 x 957.7",
+    "weight_kg": "38.5"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20251124/20251124084444589fcb9.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250818/202508180808391474b9f.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20260609/202606090714449634f29.png"
+   ],
+   "short_description": "Yealink MeetingBoard 65C: màn hình tương tác 65 inch 4K chạy Android 15 chuẩn Google EDLA, camera 50MP, 8 micro thu 8 m, loa 20W.",
+   "full_description": [
+    "Yealink MeetingBoard 65C (mã MB65C-EDLA) là màn hình tương tác 65 inch được Google cấp chứng nhận EDLA, cài trực tiếp ứng dụng từ Google Play.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Màn hình 65 inch 4K, độ sáng 350 cd/m², cảm ứng 20 điểm.",
+      "Android 15 có Google Play và bộ ứng dụng Google, RAM 8GB, bộ nhớ 64GB.",
+      "Camera 50MP góc ngang 98,2°, 8 micro thu trong 8 m, loa 20W.",
+      "Viết bảng, trình chiếu không dây và họp trực tuyến trên cùng màn hình.",
+      "HDMI vào và ra, ba cổng USB-A, LAN, Wi-Fi 6, khe OPS cho máy tính Windows."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp, lớp học và trung tâm đào tạo muốn dùng ứng dụng Google hoặc phần mềm Android tùy chọn.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0035",
+   "model": "MVC S50",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-mvcs50",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "3 camera 50MP, video 4K30",
+    "field_of_view_deg": "110",
+    "zoom": "8x ePTZ",
+    "microphone_pickup_m": "10",
+    "speaker_power_w": "20",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "cpu": "Intel Core Ultra 5 125H",
+    "memory": "16GB DDR5",
+    "storage": "256GB SSD",
+    "operating_system": "Windows 11 IoT"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260224/20260224031456887ec77.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20251208/20251208063155380d9b5.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20251208/202512080631555961ee2.png"
+   ],
+   "short_description": "Bộ Yealink MVC S50 cho Microsoft Teams Rooms trên Windows: máy tính MCore 4, MeetingBar A50, bảng MTouch Plus và cảm biến phòng.",
+   "full_description": [
+    "Yealink MVC S50 là bộ thiết bị trọn gói cho phòng họp Microsoft Teams Rooms trên Windows, dùng MeetingBar A50 làm camera, micro và loa.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Máy tính MCore 4 với Intel Core Ultra 5 125H, RAM 16GB, SSD 256GB, Windows 11 IoT.",
+      "MeetingBar A50: ba camera 50MP, 16 micro thu đến 10 m, bốn loa 5W.",
+      "Bảng cảm ứng MTouch Plus 11,6 inch: chạm một lần để vào họp, cắm laptop trình chiếu.",
+      "Cảm biến RoomSensor đo người, nhiệt độ và độ ẩm để tự động hóa phòng.",
+      "Số dây ít, lắp gọn quanh màn hình và bàn họp."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn của doanh nghiệp đã dùng Microsoft 365.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0036",
+   "model": "MVC S60",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-mvcs60",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "Toàn cảnh 10K",
+    "field_of_view_deg": "360",
+    "speaker_power_w": "5",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "cpu": "Intel Core i5 thế hệ 11",
+    "memory": "8GB",
+    "storage": "128GB SSD"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260224/20260224062909642500a.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20231212/20231212122507642a6b5a01c414ebd19d76fced9b716.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20230915/20230915084216804a7ccfaf9461a832faa013937d4b0.jpg"
+   ],
+   "short_description": "Bộ Yealink MVC S60 cho Microsoft Teams Rooms: camera 360° SmartVision 60 đặt giữa bàn, máy tính MCore Pro và bảng MTouch Plus.",
+   "full_description": [
+    "Yealink MVC S60 là bộ phòng họp Microsoft Teams Rooms dùng camera 360° SmartVision 60, đưa góc nhìn vào giữa bàn họp.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "SmartVision 60 toàn cảnh 10K, mỗi người một khung hình riêng trong Teams.",
+      "Hỗ trợ nhận diện người nói và chép lời cuộc họp của Microsoft Teams.",
+      "Máy tính MCore Pro với Intel Core i5 thế hệ 11, RAM 8GB, SSD 128GB.",
+      "Bảng cảm ứng MTouch Plus 11,6 inch để vào họp và trình chiếu.",
+      "Cảm biến RoomSensor nhận biết có người trong phòng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa có bàn tròn hoặc bàn vuông, họp trao đổi nhiều chiều.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0037",
+   "model": "MVC S80",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-mvcs80",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "4K, bốn ống kính",
+    "field_of_view_deg": "110",
+    "zoom": "20x optical",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "cpu": "Intel Core Ultra 5 125H",
+    "memory": "16GB DDR5",
+    "storage": "256GB SSD",
+    "operating_system": "Windows 11 IoT"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260224/20260224031556866499c.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20251208/20251208063155380d9b5.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20251208/202512080631555961ee2.png"
+   ],
+   "short_description": "Bộ Yealink MVC S80 cho Microsoft Teams Rooms: camera PTZ SmartVision 80 zoom quang 20x, máy tính MCore 4 và bảng MTouch Plus.",
+   "full_description": [
+    "Yealink MVC S80 là bộ Microsoft Teams Rooms cho phòng dài, dùng camera SmartVision 80 zoom quang 20x để lấy nét người ngồi xa.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "SmartVision 80 bốn ống kính 4K, zoom quang 20x, tự bám người thuyết trình.",
+      "Máy tính MCore 4 với Intel Core Ultra 5 125H, RAM 16GB, SSD 256GB.",
+      "Bảng cảm ứng MTouch Plus 11,6 inch, có HDMI và USB-C để trình chiếu.",
+      "Cảm biến RoomSensor tự bật thiết bị khi có người vào phòng.",
+      "Âm thanh chọn theo phòng: micro VCM, micro trần CM20 và loa MSpeaker hoặc loa trần CS10."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa đến lớn, phòng đào tạo có bục giảng.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0038",
+   "model": "MVC S90",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-mvcs90",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "2 camera UVC86, video 4K",
+    "field_of_view_deg": "120",
+    "zoom": "12x optical",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "cpu": "Intel Core Ultra 5 125H",
+    "memory": "16GB DDR5",
+    "storage": "256GB SSD",
+    "operating_system": "Windows 11 IoT"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/single_page/image/20260224/20260224024013714d240.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20251209/2025120907425175290d6.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20251209/20251209074251642d2f2.png"
+   ],
+   "short_description": "Bộ Yealink MVC S90 cho phòng họp lớn Microsoft Teams Rooms: hai camera UVC86, bộ xử lý AVHub, máy tính MCore 4 và MTouch Plus.",
+   "full_description": [
+    "Yealink MVC S90 là bộ nhiều camera cho phòng họp lớn, dùng AVHub để tự chọn góc quay tốt nhất theo người đang nói.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Hai camera UVC86 hai ống kính, zoom quang 12x, nhìn rõ cả hai phía bàn dài.",
+      "AVHub trộn âm thanh và chuyển camera tự động, mở rộng được đến 9 camera.",
+      "Máy tính MCore 4 với Intel Core Ultra 5 125H, RAM 16GB, SSD 256GB.",
+      "Hộp VCH51 Pro trên bàn: một cáp USB-C để trình chiếu, họp bằng laptop và sạc 65W.",
+      "MTouch Plus 11,6 inch và cảm biến RoomSensor đi kèm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp lớn, phòng hội đồng và phòng đa năng cần nhiều góc quay.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0039",
+   "model": "MVC S98",
+   "official_url": "https://www.yealink.com/en/product-detail/microsoft-teams-rooms-mvcs98",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "3 camera SmartVision 80, video 4K",
+    "field_of_view_deg": "110",
+    "zoom": "20x optical",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams",
+    "cpu": "Intel Core Ultra 5 125H",
+    "memory": "16GB DDR5",
+    "storage": "256GB SSD",
+    "operating_system": "Windows 11 IoT"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250704/202507040541308006f8a.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20251208/20251208063155380d9b5.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20251208/202512080631555961ee2.png"
+   ],
+   "short_description": "Bộ Yealink MVC S98 cho phòng họp rất lớn: ba camera SmartVision 80 zoom quang 20x, AVHub, máy tính MCore 4, chuẩn Microsoft Teams Rooms.",
+   "full_description": [
+    "Yealink MVC S98 là cấu hình cao nhất của dòng MVC, dùng ba camera SmartVision 80 phối hợp để không bỏ sót người nói ở phòng rất lớn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Ba camera SmartVision 80, mỗi camera bốn ống kính và zoom quang 20x.",
+      "AVHub điều phối camera và âm thanh, tự chuyển sang góc nhìn chính diện của người nói.",
+      "Máy tính MCore 4 với Intel Core Ultra 5 125H, RAM 16GB, SSD 256GB.",
+      "RCH40 E2 cấp nguồn PoE cho micro trần, loa trần; VCH51 Pro nối laptop bằng một cáp.",
+      "Kèm bảng MTouch Plus 11,6 inch và cảm biến RoomSensor."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hội đồng, hội trường, phòng có vách ngăn di động và phòng đào tạo trên 20 chỗ.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  }
+ ]
+}

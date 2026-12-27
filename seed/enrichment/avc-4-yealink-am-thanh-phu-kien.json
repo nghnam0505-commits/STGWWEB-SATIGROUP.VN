@@ -1,0 +1,1044 @@
+{
+ "products": [
+  {
+   "code": "SATI-AVC-0040",
+   "model": "AVHub",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-avhub",
+   "specs": {
+    "av_device_type": "Phụ kiện phòng họp",
+    "connectivity": "USB, LAN",
+    "io_ports": "2x USB-A 2.0, 1x USB-B 3.0, 7x VCH RJ45, RCA vào/ra, 6.3 mm vào/ra",
+    "power_supply": "DC 48V/2A",
+    "weight_kg": "2.31"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20220510/2022051003163254603a5b3b44189beabd9074ea1c1d0.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20240606/20240606062316754045e07df4d019349fcbab72443c1.jpg"
+   ],
+   "short_description": "Yealink AVHub: bộ xử lý trung tâm nối nhiều camera, micro và loa cho phòng họp lớn, tự chuyển góc quay theo người đang nói.",
+   "full_description": [
+    "Yealink AVHub là thiết bị trung tâm cho phòng họp nhiều camera, gom tín hiệu hình và tiếng rồi đưa về máy tính phòng họp qua một cáp USB.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Nối tối đa 9 camera UVC84 hoặc UVC86 và tự chọn góc quay theo người nói.",
+      "Hỗ trợ đến 8 micro VCM, 4 thiết bị trần CM20/CS10 và 4 loa MSpeaker II.",
+      "7 cổng VCH dạng RJ45, dùng cáp mạng để cấp nguồn và truyền tín hiệu.",
+      "Ngõ vào và ra RCA, 6,3 mm để ghép với hệ thống âm thanh có sẵn."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hội đồng, hội trường, phòng đào tạo cần nhiều camera và nhiều micro.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0041",
+   "model": "AVBridge",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-av-bridge",
+   "specs": {
+    "av_device_type": "Phụ kiện phòng họp",
+    "connectivity": "USB, LAN",
+    "platform_certification": "Zoom",
+    "io_ports": "Dante 4 vào/4 ra, USB audio, Phoenix 3 chân và 5 chân",
+    "power_supply": "PoE",
+    "dimensions_mm": "150 x 100 x 28",
+    "weight_kg": "0.315"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20260603/20260603061739988bb19.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20250905/20250905082904793646d.png"
+   ],
+   "short_description": "Yealink AVBridge: bộ chuyển đổi âm thanh Dante, USB và analog cho phòng họp, đưa micro trần CM50 và loa trần vào máy tính.",
+   "full_description": [
+    "Yealink AVBridge nối thế giới âm thanh Dante với máy tính phòng họp và thiết bị analog, giúp ghép micro trần, loa trần và amply trong cùng một hệ thống.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Dante 4 kênh vào và 4 kênh ra.",
+      "Cổng USB đưa âm thanh vào máy tính như một thiết bị âm thanh thông thường.",
+      "Cổng Phoenix 3 chân và 5 chân cho loa, amply, micro analog.",
+      "Cấp nguồn qua cáp mạng PoE, thân máy nhỏ 150 x 100 mm dễ giấu trong tủ hoặc trên trần.",
+      "Hỗ trợ mã hóa âm thanh AES-256 khi dùng cùng micro trần CM50."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp dự án phòng họp dùng âm thanh trần chuyên nghiệp và phòng nâng cấp từ hệ thống âm thanh cũ.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0042",
+   "model": "CP50",
+   "official_url": "https://www.yealink.com/en/product-detail/cp50",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "6",
+    "speaker_power_w": "4",
+    "connectivity": "USB, Bluetooth",
+    "power_supply": "DC 48V/0.7A (tùy chọn 48V/2A)",
+    "dimensions_mm": "151.8 x 151.8 x 75.3"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/other/20250324/20250324084157500a80e.webp",
+    "https://www.yealink.com/website-service/attachment/product/other/20250324/202503240841473828633.webp",
+    "https://www.yealink.com/website-service/attachment/product/other/20250324/20250324084238304be7.webp"
+   ],
+   "short_description": "Yealink CP50: loa hội nghị tích hợp 8 micro thu 6 m, loa 4W, kết nối USB-C và Bluetooth, nối thêm đến 3 loa CPE40.",
+   "full_description": [
+    "Yealink CP50 là loa kèm micro đặt bàn cho phòng họp, vừa nối trực tiếp laptop bằng USB-C vừa ghép với camera Yealink thành bộ hoàn chỉnh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "8 micro thu đều 360° trong 6 m.",
+      "Loa 4W, nói nghe đồng thời hai chiều, lọc ồn, khử vọng và khử vang bằng AI.",
+      "Nối tiếp đến 3 loa CPE40 với bộ nguồn chuẩn, đến 7 loa khi dùng nguồn 48V/2A.",
+      "Có cổng Codec ghép với camera UVC85 hoặc MeetingEye 500.",
+      "Bluetooth 5.0 để dùng với điện thoại."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn, bàn dài cần nhiều điểm thu tiếng.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0043",
+   "model": "CPE40",
+   "official_url": "https://www.yealink.com/en/product-detail/cpe40",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "6",
+    "speaker_power_w": "4",
+    "power_supply": "Cấp từ CP50",
+    "dimensions_mm": "151.8 x 151.8 x 75.3"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20241029/20241029033402640e470.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20241029/2024102903340263439a6.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20241029/202410290334026377332.png"
+   ],
+   "short_description": "Yealink CPE40: loa mic mở rộng cho CP50, thêm 8 micro thu 6 m và loa 4W, lấy nguồn từ CP50 cho bàn họp dài.",
+   "full_description": [
+    "Yealink CPE40 là loa kèm micro mở rộng, nối vào CP50 để phủ tiếng cho bàn họp dài hoặc phòng rộng. Thiết bị không hoạt động độc lập.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "8 micro thu trong 6 m và loa 4W, chất lượng tương đương CP50.",
+      "Lấy nguồn và tín hiệu từ CP50 qua một cáp, không cần ổ cắm riêng.",
+      "Ghép tối đa 3 chiếc với nguồn chuẩn của CP50, đến 7 chiếc với nguồn 48V/2A.",
+      "Nút tắt micro và chỉnh âm lượng ngay trên mặt thiết bị."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp đã có CP50 hoặc bộ UVC85-BYOD cần mở rộng vùng thu tiếng.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0044",
+   "model": "CP700",
+   "official_url": "https://www.yealink.com/en/product-detail/speakerphone-cp700",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "1.5",
+    "speaker_power_w": "3",
+    "connectivity": "USB, Bluetooth",
+    "battery": "1420 mAh, đàm thoại 9 giờ",
+    "talk_time_hours": "9",
+    "wireless_range_m": "30",
+    "dimensions_mm": "120 x 120 x 28",
+    "weight_kg": "0.22"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20220420/20220420103738118b061ca2f48c2b1a973ebc8d25d47.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220420/202204201037379050fab1b1b460e93fb0b1af878a65f.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220420/202204201037376877cc5cc5344748c18adaa00a2dc22.png"
+   ],
+   "short_description": "Yealink CP700: loa hội nghị Bluetooth nhỏ gọn 220 g, pin đàm thoại 9 giờ, thu tiếng 1,5 m, dùng với laptop và điện thoại.",
+   "full_description": [
+    "Yealink CP700 là loa họp cá nhân cầm tay, mang theo khi đi công tác và biến bàn làm việc thành chỗ họp nhanh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Nối laptop qua USB hoặc nối điện thoại qua Bluetooth 4.2, khoảng cách đến 30 m.",
+      "Pin 1.420 mAh cho 9 giờ đàm thoại, sạc đầy khoảng 3 giờ.",
+      "Micro thu trong 1,5 m, khử vọng và giảm ồn.",
+      "Phím cảm ứng nhận cuộc gọi, tắt micro, chỉnh âm lượng.",
+      "Nặng 220 g, đường kính 120 mm, kèm túi đựng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp làm việc tại nhà, đi công tác và họp nhóm 1 đến 3 người.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0045",
+   "model": "SP92",
+   "official_url": "https://www.yealink.com/en/product-detail/speakerphone-sp92",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "4",
+    "speaker_power_w": "2",
+    "connectivity": "USB, Bluetooth",
+    "battery": "2500 mAh, đàm thoại 20 giờ",
+    "talk_time_hours": "20",
+    "wireless_range_m": "30",
+    "weight_kg": "0.276"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250530/20250530023511153ace4.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250530/2025053002343667833a6.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250804/20250804101650433c003.jpg"
+   ],
+   "short_description": "Yealink SP92: loa hội nghị Bluetooth 5.3 và USB, thu tiếng 4 m, pin 20 giờ, lọc ồn bằng AI cho nhóm họp nhỏ.",
+   "full_description": [
+    "Yealink SP92 là loa họp không dây cho nhóm nhỏ, thu tiếng xa hơn loa cá nhân mà vẫn gọn để mang theo.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thu tiếng trong 4 m, lọc ồn AI, khử vọng và khử vang.",
+      "Loa đường kính 50 mm, nói nghe đồng thời hai chiều.",
+      "Bluetooth 5.3 xa đến 30 m, nối cùng lúc hai thiết bị.",
+      "Pin 2.500 mAh dùng đến 20 giờ, sạc khoảng 2,5 giờ.",
+      "Nối máy tính qua cáp USB hoặc đầu thu BT51C (tùy phiên bản)."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhóm họp 2 đến 6 người, phòng họp nhỏ chưa có thiết bị cố định.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0046",
+   "model": "SP96",
+   "official_url": "https://www.yealink.com/en/product-detail/speakerphone-sp96",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "5",
+    "speaker_power_w": "2",
+    "connectivity": "USB, Bluetooth",
+    "battery": "6000 mAh, đàm thoại 26 giờ",
+    "talk_time_hours": "26",
+    "wireless_range_m": "30",
+    "weight_kg": "0.4"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250804/20250804101634166f898.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20251017/2025101709351285306ef.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250730/202507300920558435c4e.png"
+   ],
+   "short_description": "Yealink SP96: loa hội nghị Bluetooth 6 micro thu 5 m, màn hình LCD, pin 26 giờ, ghép không dây 2 loa cho phòng đến 20 người.",
+   "full_description": [
+    "Yealink SP96 là mẫu cao nhất trong dòng loa họp di động SP, có màn hình LCD báo trạng thái và ghép được hai loa cho phòng lớn hơn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "6 micro định hướng thu trong 5 m, lọc ồn AI.",
+      "Loa đường kính 65 mm có tăng âm trầm, nghe rõ cả cuộc họp và nhạc.",
+      "Ghép không dây hai SP96, phục vụ nhóm đến 20 người.",
+      "Pin 6.000 mAh: 26 giờ đàm thoại hoặc 35 giờ nghe nhạc.",
+      "Màn hình LCD hiển thị cuộc gọi, trạng thái Bluetooth và chế độ ghép loa."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa, sự kiện và đội nhóm hay đổi chỗ họp.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0047",
+   "model": "MSpeaker Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/mspeaker-pro",
+   "specs": {
+    "av_device_type": "Loa hội nghị",
+    "speaker_power_w": "24",
+    "connectivity": "LAN",
+    "power_supply": "PoE 802.3af (12W) hoặc PoE+ 802.3at (24W)",
+    "dimensions_mm": "650 x 82 x 65.2"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250711/20250711051719857e14e.png",
+    "https://www.yealink.com/website-service/attachment/single_page/other/20260318/20260318081811832dfed.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20250711/202507110557551575ac3.jpg"
+   ],
+   "short_description": "Yealink MSpeaker Pro: loa thanh phòng họp 4 củ loa, công suất đến 24W, cấp nguồn PoE+ qua một cáp mạng cho bộ MVC Yealink.",
+   "full_description": [
+    "Yealink MSpeaker Pro là loa thanh dành cho phòng họp dùng thiết bị Yealink, đặt cùng màn hình họp.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Bốn củ loa trong thân dài 650 mm.",
+      "Đạt 95 dB ở 1 m với nguồn PoE+ 24W, hoặc 93 dB với nguồn PoE 12W.",
+      "Một cáp mạng vừa cấp nguồn vừa truyền âm thanh qua cổng VCH.",
+      "Vỏ bọc vải cùng kiểu với video bar Yealink, lắp cạnh màn hình gọn gàng."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn dùng bộ MVC hoặc AVHub cần thêm loa.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0048",
+   "model": "VCM35 Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-vcm35pro",
+   "specs": {
+    "av_device_type": "Micro hội nghị",
+    "microphone_pickup_m": "3",
+    "connectivity": "LAN",
+    "dimensions_mm": "110 x 110 x 18",
+    "weight_kg": "0.261"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20260818/20260818020629274187b.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20260818/202608180206292092e88.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20260818/202608180206291366969.png"
+   ],
+   "short_description": "Yealink VCM35 Pro: micro đặt bàn có dây, thu 360° trong 3 m, dải tần 100 Hz đến 20 kHz, mở rộng cho thiết bị phòng họp Yealink.",
+   "full_description": [
+    "Yealink VCM35 Pro là micro mở rộng có dây đặt giữa bàn, giúp người ngồi xa màn hình vẫn được thu tiếng rõ.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thu tiếng xung quanh trong bán kính 3 m.",
+      "Dải tần 100 Hz đến 20 kHz, giọng nói tự nhiên.",
+      "Nối qua cáp mạng cổng VCH, không cần nguồn riêng và không phải sạc pin.",
+      "Thân mỏng 18 mm, chạm nhẹ để tắt micro."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn, bàn dài dùng MeetingBar, SmartVision hoặc bộ MVC.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0049",
+   "model": "VCM36-W Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-vcm36-wpro",
+   "specs": {
+    "av_device_type": "Micro hội nghị",
+    "microphone_pickup_m": "3",
+    "connectivity": "Wi-Fi",
+    "battery": "3840 mAh, dùng liên tục 24 giờ",
+    "talk_time_hours": "24",
+    "dimensions_mm": "100 x 100 x 17"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20260819/2026081903201038c639.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20260819/20260819032010119cf09.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20260819/2026081903200991675cc.png"
+   ],
+   "short_description": "Yealink VCM36-W Pro: micro không dây đặt bàn, thu 3 m, pin 24 giờ, kèm đế sạc, mở rộng cho phòng họp không muốn đi dây.",
+   "full_description": [
+    "Yealink VCM36-W Pro là micro mở rộng không dây, đặt đâu cũng được trên bàn họp mà không phải khoan bàn đi dây.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Thu tiếng xung quanh trong bán kính 3 m.",
+      "Pin 3.840 mAh dùng liên tục 24 giờ, chờ đến 14 ngày.",
+      "Đế sạc đi kèm, đặt micro lên là sạc.",
+      "Thân mỏng 17 mm, chạm nhẹ để tắt micro."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng đa năng hay xếp lại bàn và phòng đã hoàn thiện không muốn đi thêm dây.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0050",
+   "model": "CM20",
+   "official_url": "https://www.yealink.com/en/product-detail/accessories-cm20",
+   "specs": {
+    "av_device_type": "Micro hội nghị",
+    "connectivity": "LAN",
+    "power_supply": "PoE 802.3af",
+    "dimensions_mm": "223 x 223 x 83",
+    "weight_kg": "0.615"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20241030/2024103007303973857a6.png",
+    "https://www.yealink.com/website-service/attachment/product/other/20250507/20250507095910193f37.webp",
+    "https://www.yealink.com/website-service/attachment/product/other/20250507/202505070959262335d6.webp"
+   ],
+   "short_description": "Yealink CM20: micro âm trần 16 micro thu theo hướng người nói, cấp nguồn PoE một cáp mạng, giữ mặt bàn họp gọn gàng.",
+   "full_description": [
+    "Yealink CM20 là micro lắp âm trần, thu tiếng cả phòng mà không đặt thiết bị nào trên bàn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "16 micro đa hướng, tự hướng vùng thu về phía người đang nói.",
+      "Dải tần 120 Hz đến 16 kHz, tỷ số tín hiệu trên nhiễu 86 dB.",
+      "Một cáp mạng PoE 802.3af vừa cấp nguồn vừa truyền âm thanh.",
+      "Đường kính 223 mm, kèm mặt lưới trắng và đen để hợp màu trần.",
+      "Vật liệu đạt UL 2043, lắp được trong khoang trần có lưu thông khí."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn, phòng ban giám đốc cần mặt bàn trống.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0051",
+   "model": "CM50",
+   "official_url": "https://www.yealink.com/en/product-detail/cm50",
+   "specs": {
+    "av_device_type": "Micro hội nghị",
+    "connectivity": "LAN",
+    "platform_certification": "Microsoft Teams",
+    "power_supply": "PoE+ (19.3W)",
+    "dimensions_mm": "592 x 592 x 56",
+    "weight_kg": "5.15"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20241120/2024112003023695730ff.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20241120/20241120030236928563f.png",
+    "https://www.yealink.com/website-service/attachment/product/other/20250324/20250324031558853afee.webp"
+   ],
+   "short_description": "Yealink CM50: micro trần dạng tấm 127 micro MEMS, hỗ trợ Dante và AES67, PoE+, cho phòng họp lớn và phòng đào tạo.",
+   "full_description": [
+    "Yealink CM50 là micro trần chuyên nghiệp cỡ 592 x 592 mm, vừa ô trần thả 60 x 60 cm, thu tiếng cho cả phòng lớn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "127 micro MEMS, nhiều búp thu bám đồng thời nhiều người nói.",
+      "Âm thanh mạng Dante và AES67, 8 kênh búp thu và 2 kênh trộn.",
+      "Lắp âm trần, áp trần hoặc treo dây.",
+      "Cấp nguồn PoE+ qua cáp mạng.",
+      "Mã hóa âm thanh AES-256 khi dùng cùng AVBridge; vật liệu đạt UL 2043."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng hội đồng, phòng đào tạo, phòng có vách ngăn di động.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0052",
+   "model": "CS10",
+   "official_url": "https://www.yealink.com/en/product-detail/accessories-cs10-cs10-d",
+   "specs": {
+    "av_device_type": "Loa hội nghị",
+    "connectivity": "LAN",
+    "power_supply": "PoE"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20240606/20240606095937128283c0ca448f09c6138e252bd085d.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20240130/2024013007073877150dd232f4c2ca19c4defb8f2eea6.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20240130/2024013007073878244994ae44a45ba03ffe62403e93a.png"
+   ],
+   "short_description": "Yealink CS10: loa âm trần 2 đường tiếng đồng trục cho phòng họp, sâu 120 mm, cấp nguồn PoE, có phiên bản CS10-D chuẩn Dante.",
+   "full_description": [
+    "Yealink CS10 là loa âm trần tích hợp mạch khuếch đại, được cân chỉnh cho giọng nói trong phòng họp.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Loa đồng trục 2 đường tiếng, nghe rõ ở nhiều vị trí ngồi.",
+      "Chiều sâu chỉ 120 mm, hợp trần thạch cao có khoang thấp.",
+      "Một cáp mạng PoE cấp nguồn và truyền âm thanh, không cần amply rời.",
+      "Mặt lưới nam châm tháo lắp nhanh.",
+      "Phiên bản CS10-D hỗ trợ Dante và có chứng nhận Zoom."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa và lớn dùng cùng micro trần CM20 và bộ MVC.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0053",
+   "model": "CTP25",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-ctp25",
+   "specs": {
+    "av_device_type": "Bảng điều khiển",
+    "screen_size_inch": "10.1",
+    "display": "IPS 1280 x 800, 350 cd/m²",
+    "connectivity": "USB, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Microsoft Teams, Zoom",
+    "operating_system": "Android 13",
+    "power_supply": "PoE 802.3af hoặc USB-C PD 65W",
+    "dimensions_mm": "242.95 x 27.5 x 161.95",
+    "weight_kg": "0.683"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/other/20250325/202503250628474121cae.webp",
+    "https://www.yealink.com/website-service/attachment/product/image/20240829/2024082906140685402e0.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20240830/2024083003244963a68.jpg"
+   ],
+   "short_description": "Yealink CTP25: bảng cảm ứng 10,1 inch điều khiển phòng họp MeetingBar, chia sẻ nội dung và sạc laptop qua một cáp USB-C.",
+   "full_description": [
+    "Yealink CTP25 là bảng điều khiển đặt bàn cho phòng họp Yealink: chạm để vào họp, chỉnh camera, đổi bố cục và chia sẻ nội dung.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Màn hình IPS 10,1 inch, phủ chống bám vân tay.",
+      "Một cáp USB-C nối laptop để chia sẻ hình 4K, họp bằng laptop (BYOD) và sạc.",
+      "Một cáp mạng PoE từ video bar cấp nguồn và kết nối.",
+      "Android 13 trên nền tảng MDEP của Microsoft, Wi-Fi 6 và Bluetooth 5.0.",
+      "Để bàn, gắn bàn hoặc treo tường."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp dùng MeetingBar A25, A40, A50 hoặc MeetingBoard.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0054",
+   "model": "RoomPanel E2",
+   "official_url": "https://www.yealink.com/en/product-detail/roompanel-e2",
+   "specs": {
+    "av_device_type": "Màn hình đặt lịch phòng",
+    "screen_size_inch": "8",
+    "display": "LCD 1280 x 800, 320 nit",
+    "connectivity": "USB, Wi-Fi, Bluetooth, LAN",
+    "operating_system": "Android 13",
+    "power_supply": "PoE 802.3af hoặc DC 12V",
+    "weight_kg": "0.53"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250627/20250627082952818e3c4.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20250331/2025033107450679724bc.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250213/2025021309454131bca3.png"
+   ],
+   "short_description": "Yealink RoomPanel E2: màn hình 8 inch gắn cửa phòng họp, xem lịch và đặt phòng tại chỗ, đèn báo trống bận, nguồn PoE.",
+   "full_description": [
+    "Yealink RoomPanel E2 gắn cạnh cửa phòng họp, cho biết phòng trống hay bận và đặt phòng ngay tại chỗ.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Màn hình cảm ứng 8 inch, chống bám vân tay, có cảm biến ánh sáng và cảm biến người lại gần.",
+      "Dải đèn hai bên đổi màu theo trạng thái phòng, nhìn thấy từ xa.",
+      "Làm việc với Microsoft Teams, Zoom, RingCentral, GoBright, Appspace và nền tảng đặt phòng khác.",
+      "Đọc thẻ RFID/NFC 13,56 MHz.",
+      "Cấp nguồn PoE; bộ gắn tường, gắn kính và gắn nghiêng 20°."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng nhiều phòng họp, hay trùng lịch hoặc đặt phòng mà không dùng.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0055",
+   "model": "RoomPanel Plus E2",
+   "official_url": "https://www.yealink.com/en/product-detail/roompanel-plus-e2",
+   "specs": {
+    "av_device_type": "Màn hình đặt lịch phòng",
+    "screen_size_inch": "10.1",
+    "display": "LCD 1280 x 800",
+    "connectivity": "USB, Wi-Fi, Bluetooth, LAN",
+    "operating_system": "Android 13",
+    "power_supply": "PoE 802.3af hoặc DC 12V/1.25A",
+    "dimensions_mm": "247.6 x 166.36",
+    "weight_kg": "0.627"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250627/2025062708290644874c3.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20250626/202506260721576432bdc.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250627/2025062705545812555cf.png"
+   ],
+   "short_description": "Yealink RoomPanel Plus E2: màn hình 10,1 inch gắn cửa phòng họp, xem lịch, đặt phòng tại chỗ, đọc thẻ NFC, nguồn PoE.",
+   "full_description": [
+    "Yealink RoomPanel Plus E2 là bản màn hình lớn của dòng RoomPanel, dễ đọc lịch họp ở hành lang rộng và sảnh.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Màn hình cảm ứng 10,1 inch, góc nhìn rộng, chống bám vân tay.",
+      "Cảm biến ánh sáng tự chỉnh độ sáng, cảm biến khoảng cách tự bật màn hình.",
+      "Đèn hai bên báo phòng trống hoặc bận.",
+      "Đồng bộ lịch với Microsoft Teams, Zoom, GoBright, Appspace và nền tảng khác.",
+      "Đọc thẻ RFID/NFC, cấp nguồn PoE, gắn tường, kính hoặc khung cửa."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp trụ sở, tòa nhà văn phòng và không gian làm việc chung có nhiều phòng họp.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0056",
+   "model": "RoomCast E2",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-roomcast-e2",
+   "specs": {
+    "av_device_type": "Trình chiếu",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "io_ports": "1x HDMI ra 4K60, 1x LAN gigabit, 3x USB-A",
+    "power_supply": "PoE 802.3af hoặc DC 12V",
+    "dimensions_mm": "145 x 72.5 x 23.5",
+    "weight_kg": "0.2"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250620/20250620093626177fd.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20260407/20260407064601483c197.jpg",
+    "https://www.yealink.com/website-service/attachment/product/image/20260408/202604080115034289613.png"
+   ],
+   "short_description": "Yealink RoomCast E2: thiết bị trình chiếu không dây ra HDMI 4K, nhận Miracast, AirPlay và nút bấm WPP30, chiếu cùng lúc 4 nguồn.",
+   "full_description": [
+    "Yealink RoomCast E2 biến màn hình hoặc máy chiếu bất kỳ thành màn hình trình chiếu không dây.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Ngõ ra HDMI 4K 60 khung/giây, giải mã nội dung 4K 30 khung/giây.",
+      "Nhận Miracast, AirPlay, YeaCast và nút trình chiếu Yealink.",
+      "Hiển thị đồng thời 4 nguồn trên một màn hình.",
+      "Mã PIN và mạng nội bộ riêng, tránh chiếu nhầm phòng.",
+      "LAN gigabit có PoE, Wi-Fi 6, Bluetooth 5.0."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp, lớp học và phòng tiếp khách cần trình chiếu nhanh không dây.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0057",
+   "model": "WPP30",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-wpp30",
+   "specs": {
+    "av_device_type": "Trình chiếu",
+    "connectivity": "USB, Wi-Fi",
+    "dimensions_mm": "220 x 38 x 16",
+    "weight_kg": "0.075"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20220801/202208010615489320df14a124e2fb9151624cc4aafe1.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220801/2022080105533533874ec1eb146e7a5fb40e2f225667c.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20220831/20220831025835116ba3c1df04be8b23cece1c2ec444b.png"
+   ],
+   "short_description": "Yealink WPP30: nút trình chiếu không dây USB-C, hình 4K 30 khung/giây, cắm laptop và bấm một nút là chiếu lên màn hình họp.",
+   "full_description": [
+    "Yealink WPP30 cắm vào laptop, bấm nút là đưa màn hình lên thiết bị phòng họp Yealink, không cần cáp HDMI.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chiếu hình đến 4K 30 khung/giây qua Wi-Fi chuẩn ax.",
+      "Cổng USB-C đầy đủ tính năng, kèm đầu chuyển USB-A.",
+      "Nhân đôi hoặc mở rộng màn hình; điều khiển ngược laptop từ màn hình cảm ứng.",
+      "Nhiều người chiếu cùng lúc với MeetingBoard và RoomCast.",
+      "Dùng với Windows và macOS, nặng 75 g."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp có khách mang laptop đến trình bày.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0058",
+   "model": "MTouch Plus",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-mtouchplus",
+   "specs": {
+    "av_device_type": "Bảng điều khiển",
+    "screen_size_inch": "11.6",
+    "display": "IPS 1920 x 1080, 290 cd/m²",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth",
+    "platform_certification": "Microsoft Teams",
+    "power_supply": "VCH hoặc USB-C PD 65W (tùy chọn)",
+    "weight_kg": "0.967"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20230904/20230904060844879be1cf4bc4cf890a220835521a9a3.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230904/20230904060841211c02423d34a83b7dbe6b391bd8b72.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230904/2023090406083253825a4093a4a2f929e00f2825af70e.png"
+   ],
+   "short_description": "Yealink MTouch Plus: bảng cảm ứng 11,6 inch Full HD cho phòng họp Teams Rooms, trình chiếu qua HDMI hoặc USB-C.",
+   "full_description": [
+    "Yealink MTouch Plus là bảng điều khiển đặt bàn của các bộ MVC, dùng để vào họp, chỉnh camera và cắm laptop trình chiếu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Màn hình IPS 11,6 inch Full HD.",
+      "Cắm laptop bằng USB-C hoặc HDMI để chiếu nội dung.",
+      "Một cáp mạng nối máy tính MCore, gọn mặt bàn.",
+      "Khe USB cho nút trình chiếu không dây WPP30 (tùy chọn).",
+      "Có Wi-Fi và Bluetooth 5.2."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nâng cấp hoặc thay thế bảng điều khiển của phòng họp Yealink MVC.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0059",
+   "model": "VCH51 Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-vch51pro",
+   "specs": {
+    "av_device_type": "Phụ kiện phòng họp",
+    "connectivity": "USB, LAN",
+    "io_ports": "1x RJ45 gigabit, 1x USB-C (hình DP), 1x nguồn PD",
+    "power_supply": "PoE 802.3af hoặc nguồn USB-C PD",
+    "dimensions_mm": "144 x 65 x 18",
+    "weight_kg": "0.602"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20250801/20250801095604963362b.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250903/20250903101323237817d.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250903/202509030908454008d3a.png"
+   ],
+   "short_description": "Yealink VCH51 Pro: hộp kết nối đặt bàn, một cáp USB-C để trình chiếu 4K 60 khung/giây, họp bằng laptop và sạc 65W.",
+   "full_description": [
+    "Yealink VCH51 Pro đưa một đầu cáp USB-C ra bàn họp: cắm laptop là chiếu nội dung, dùng camera và micro của phòng, đồng thời sạc máy.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Trình chiếu có dây đến 4K 60 khung/giây, độ trễ thấp.",
+      "Họp trên phần mềm bất kỳ bằng laptop nhưng vẫn dùng camera, micro, loa của phòng.",
+      "Sạc laptop đến 65W khi nối bộ nguồn PD.",
+      "Cắm là chạy trên Windows và macOS, không cần cài phần mềm.",
+      "Tương thích MeetingBar A10, A25, A40, A50, MeetingBoard Pro, 65C và bộ MVC S40, S50, S80, S90, S98."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp Teams Rooms muốn khách họp được bằng nền tảng khác.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0060",
+   "model": "RCH40",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-rch40",
+   "specs": {
+    "av_device_type": "Phụ kiện phòng họp",
+    "connectivity": "LAN",
+    "network_interface": "4x gigabit PoE+ và 1x gigabit uplink",
+    "io_ports": "5x RJ45 10/100/1000 Mbps",
+    "power_supply": "Ngân sách PoE 90W, tối đa 30W mỗi cổng",
+    "dimensions_mm": "100 x 100 x 23"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20240514/20240514031509847fdfcdf094cd898392508e50211dd.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20221118/20221118102241229d8303dfd4f7d8421a3c753cfdfb1.png"
+   ],
+   "short_description": "Yealink RCH40: switch gigabit 4 cổng PoE+ tổng 90W, cỡ 100 x 100 mm, cấp nguồn cho micro, loa và camera phòng họp.",
+   "full_description": [
+    "Yealink RCH40 là switch PoE cỡ nhỏ dành riêng cho thiết bị phòng họp, giấu được sau màn hình hoặc trong hộc bàn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "4 cổng gigabit PoE+ và 1 cổng gigabit nối lên.",
+      "Tổng công suất PoE 90W, tối đa 30W mỗi cổng, chuẩn 802.3af/at.",
+      "Ưu tiên cấp nguồn theo cổng khi gần hết công suất.",
+      "Vỏ nhỏ 100 x 100 x 23 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp dùng nhiều micro, loa trần hoặc camera Yealink cần gom một chỗ cấp nguồn.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0061",
+   "model": "MVC-BYOD-Extender",
+   "official_url": "https://www.yealink.com/en/product-detail/room-system-mvc-byod-extender",
+   "specs": {
+    "av_device_type": "Phụ kiện phòng họp",
+    "connectivity": "USB, LAN",
+    "io_ports": "1x USB-A 2.0 (cáp 1,5 m), 1x VCH RJ45",
+    "dimensions_mm": "89 x 48 x 17"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20220406/2022040609041143303f58c2647809a3b531d9d10148d.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20250325/202503250828291040845.jpg"
+   ],
+   "short_description": "Yealink MVC-BYOD-Extender: bộ mở rộng giúp laptop dùng camera và âm thanh của phòng họp Yealink MVC, kéo dài đến 100 m.",
+   "full_description": [
+    "Yealink MVC-BYOD-Extender cho phép cắm laptop vào phòng họp Yealink MVC để họp bằng phần mềm khác Microsoft Teams mà vẫn dùng camera và micro của phòng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Đầu USB-A dài 1,5 m cắm trực tiếp vào laptop.",
+      "Truyền qua cáp mạng, khoảng cách đến 100 m.",
+      "Cắm vào là chuyển sang laptop, rút ra là về lại phòng họp Teams.",
+      "Nhỏ 89 x 48 x 17 mm, gắn dưới mặt bàn."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng đang dùng MVC400, MVC640 không dây, MVC840, MVC860, MVC940 (kèm AVHub) và MVC960.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0062",
+   "model": "BH71 Pro",
+   "official_url": "https://www.yealink.com/en/product-detail/headset-bh71",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "Bluetooth",
+    "battery": "160 mAh, đàm thoại 10 giờ, hộp sạc 420 mAh",
+    "talk_time_hours": "10",
+    "wireless_range_m": "40",
+    "weight_kg": "0.018"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20241218/202412180558452947115.png"
+   ],
+   "short_description": "Yealink BH71 Pro: tai nghe Bluetooth một bên nặng 18 g, 4 micro lọc ồn, đàm thoại 10 giờ, kèm hộp sạc và đầu thu USB.",
+   "full_description": [
+    "Yealink BH71 Pro là tai nghe móc tai cho người gọi nhiều và hay di chuyển, kèm hộp sạc và đầu thu BT51A cho máy tính.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "4 micro lọc ồn, giọng nói rõ khi ở ngoài đường hoặc chỗ đông.",
+      "Đàm thoại 10 giờ, thêm khoảng 20 giờ từ hộp sạc.",
+      "Bluetooth 5.3 xa đến 40 m, nối cùng lúc hai thiết bị.",
+      "Nặng 18 g, móc tai chỉnh được, đeo cả ngày không nặng tai.",
+      "Dùng với điện thoại, máy tính và điện thoại bàn Yealink."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhân viên kinh doanh, kỹ thuật và quản lý hay di chuyển.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0063",
+   "model": "BH76 Plus",
+   "official_url": "https://www.yealink.com/en/product-detail/headset-bh76plus",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB, Bluetooth",
+    "battery": "Đàm thoại 35 giờ, nghe nhạc 40 giờ",
+    "talk_time_hours": "35",
+    "wireless_range_m": "45",
+    "weight_kg": "0.285"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20240624/2024062403254884175f7.png",
+    "https://www.yealink.com/website-service/attachment/editor/upload/image/20240328/1711592068486047745.png",
+    "https://www.yealink.com/website-service/attachment/editor/upload/image/20241212/1733972165668023335.png"
+   ],
+   "short_description": "Yealink BH76 Plus: tai nghe Bluetooth hai bên chống ồn chủ động, 5 micro, đàm thoại 35 giờ, kèm đầu thu USB BT51C.",
+   "full_description": [
+    "Yealink BH76 Plus là tai nghe hai bên cho văn phòng mở, chống ồn cả chiều nghe lẫn chiều nói.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Chống ồn chủ động kết hợp, có chế độ nghe âm thanh xung quanh.",
+      "5 micro và công nghệ lọc ồn Acoustic Shield.",
+      "Đàm thoại đến 35 giờ khi tắt chống ồn, nghe nhạc đến 40 giờ.",
+      "Bluetooth 5.3 xa đến 45 m, nối cùng lúc hai thiết bị.",
+      "Gạt cần micro lên để tắt tiếng, đèn báo bận hai bên."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhân viên họp trực tuyến nhiều, văn phòng mở và làm việc tại nhà.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0064",
+   "model": "WH62",
+   "official_url": "https://www.yealink.com/en/product-detail/headset-wh62",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB",
+    "battery": "Đàm thoại 13 giờ (một bên), 14 giờ (hai bên)",
+    "talk_time_hours": "13",
+    "wireless_range_m": "160"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20231013/20231013065240302c7dbaefb4762a904f5d10c006e4a.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20231013/202310130652468943ea850264795be30433ef509295a.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20231013/20231013065317240bf2a6810402ca05b67a2b35bab76.png"
+   ],
+   "short_description": "Yealink WH62: tai nghe không dây DECT xa đến 160 m, đàm thoại 13 giờ, nối cùng lúc máy tính và điện thoại bàn, có đế sạc.",
+   "full_description": [
+    "Yealink WH62 là tai nghe không dây chuẩn DECT kèm đế sạc, dành cho người trực điện thoại cả ngày và cần đi lại trong văn phòng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Sóng DECT xa đến 160 m, không chung băng tần với Wi-Fi.",
+      "Hai cổng USB trên đế, nối đồng thời máy tính và điện thoại bàn IP.",
+      "Hai micro lọc ồn, đèn báo bận trên tai nghe.",
+      "Đàm thoại đến 13 giờ (bản một bên) hoặc 14 giờ (bản hai bên), sạc 2,5 giờ.",
+      "Có bản Mono và Dual, bản cho Microsoft Teams và bản UC."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp tổng đài, lễ tân, chăm sóc khách hàng và nhân viên văn phòng.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0065",
+   "model": "WH66",
+   "official_url": "https://www.yealink.com/en/product-detail/headset-wh66",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB, Bluetooth",
+    "battery": "Đàm thoại 13 giờ (một bên), 14 giờ (hai bên)",
+    "talk_time_hours": "13",
+    "wireless_range_m": "160",
+    "screen_size_inch": "4",
+    "display": "480 x 800, cảm ứng"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20231013/20231013070306676784568ba45cd92152990341686be.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20231013/2023101307025570845558c524d64a9630efb114acb3e.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20231013/20231013070300685318cb3764bd68c793f9166bf0954.png"
+   ],
+   "short_description": "Yealink WH66: tai nghe DECT xa 160 m, đế có màn hình cảm ứng 4 inch, loa ngoài, hub USB, quản lý cuộc gọi máy tính và điện thoại.",
+   "full_description": [
+    "Yealink WH66 vừa là tai nghe không dây DECT vừa là trạm làm việc trên bàn, với màn hình cảm ứng quản lý mọi cuộc gọi.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Đế có màn hình cảm ứng 4 inch, loa ngoài và micro riêng.",
+      "Nối máy tính, điện thoại bàn qua USB và điện thoại di động qua Bluetooth 4.2.",
+      "Hub USB 3.0 hai cổng cho chuột, bàn phím, ổ nhớ.",
+      "Sóng DECT xa đến 160 m, đàm thoại đến 13 giờ (một bên) hoặc 14 giờ (hai bên).",
+      "Có bản Mono và Dual, bản cho Microsoft Teams và bản UC; sạc không dây là tùy chọn."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp quản lý, trưởng nhóm và người dùng cùng lúc nhiều kênh gọi.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0066",
+   "model": "UH34",
+   "official_url": "https://www.yealink.com/en/product-detail/headset-uh34",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB",
+    "weight_kg": "0.118"
+   },
+   "images": [
+    "https://www.yealink.com/website-service/attachment/product/image/20220418/20220418082228156e1e309eb4d2ca5b9461e4d146f66.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230518/20230518104417453b103e316420a80f0662c2ee2fc75.png",
+    "https://www.yealink.com/website-service/attachment/product/image/20230518/202305181044094441442afb641a8b0665254c925ac4b.png"
+   ],
+   "short_description": "Yealink UH34: tai nghe USB có dây nhẹ, đệm tai giả da, micro lọc ồn, điều khiển trên dây, có bản một bên và hai bên.",
+   "full_description": [
+    "Yealink UH34 là tai nghe có dây phổ thông cho văn phòng và tổng đài, cắm USB là dùng.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Nhẹ: 82,5 g bản một bên, 118 g bản hai bên.",
+      "Đệm tai giả da thay được, đeo lâu không bí.",
+      "Bộ điều khiển trên dây: nhận cuộc gọi, tắt micro, chỉnh âm lượng.",
+      "Micro lọc ồn, thu giọng rõ trong phòng nhiều người gọi.",
+      "Có thêm phiên bản đầu cắm USB-C và jack 3,5 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp trang bị số lượng lớn cho tổng đài, lớp học trực tuyến và nhân viên văn phòng.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  }
+ ]
+}

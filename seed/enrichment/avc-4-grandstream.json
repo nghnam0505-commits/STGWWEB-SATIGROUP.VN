@@ -1,0 +1,580 @@
+{
+ "products": [
+  {
+   "code": "SATI-AVC-0067",
+   "model": "GVC3220",
+   "official_url": "https://www.grandstream.com/products/business-conferencing/full-hd-conferencing/product/gvc3220",
+   "specs": {
+    "av_device_type": "Bộ phòng họp",
+    "camera_resolution": "8MP, 4K30",
+    "field_of_view_deg": "69.5",
+    "zoom": "12x",
+    "microphone_pickup_m": "5",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "operating_system": "Android 9",
+    "io_ports": "2x HDMI ra, 1x HDMI vào, USB 3.0, USB 2.0, thẻ SD, Line in/out",
+    "power_supply": "48V/0.7A"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/GVC3220_right.png",
+    "https://www.grandstream.com/hubfs/GVC3220_front-1.png",
+    "https://www.grandstream.com/hubfs/GVC3220_back.png"
+   ],
+   "short_description": "Grandstream GVC3220: thiết bị hội nghị truyền hình SIP/H.323, camera 4K zoom 12x, họp 5 điểm 1080p, kèm micro không dây GMD1208.",
+   "full_description": [
+    "Grandstream GVC3220 là hệ thống hội nghị truyền hình độc lập chuẩn SIP và H.323, gọi trực tiếp giữa các chi nhánh hoặc nối tổng đài IP có sẵn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Camera PTZ 8MP hình 4K 30 khung/giây, góc nhìn 69,5°, zoom 12x.",
+      "Tự làm cầu họp 5 điểm 1080p, không cần máy chủ riêng.",
+      "Kèm micro không dây GMD1208 thu trong 5 m.",
+      "Hai ngõ HDMI ra cho hai màn hình, một ngõ HDMI vào để trình chiếu.",
+      "Wi-Fi băng tần kép, Bluetooth 5.0, điều khiển từ xa có bàn di cảm ứng.",
+      "Chạy Android 9, cài thêm ứng dụng họp khác khi cần."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp họp giao ban giữa trụ sở và chi nhánh, doanh nghiệp đang dùng tổng đài SIP.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0068",
+   "model": "GAC2500",
+   "official_url": "https://www.grandstream.com/products/business-conferencing/audio-conferencing/product/gac2500",
+   "specs": {
+    "av_device_type": "Điện thoại hội nghị",
+    "microphone_pickup_m": "3.6",
+    "connectivity": "USB, Wi-Fi, Bluetooth, LAN",
+    "operating_system": "Android 4.4",
+    "screen_size_inch": "4.3",
+    "display": "IPS 800 x 480, cảm ứng",
+    "power_supply": "PoE+ 802.3at hoặc 12V/2A",
+    "dimensions_mm": "280 x 285 x 60",
+    "weight_kg": "1.34"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GAC/gac2500_top-website.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GAC/gac2500_front-1-website.png"
+   ],
+   "short_description": "Grandstream GAC2500: điện thoại hội nghị SIP 6 tài khoản, họp thoại 7 bên, micro thu 360° xa 3,6 m, màn hình cảm ứng 4,3 inch.",
+   "full_description": [
+    "Grandstream GAC2500 là điện thoại đặt bàn họp chuẩn SIP, nối thẳng vào tổng đài IP để họp thoại nhiều bên.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "6 tài khoản SIP, cầu họp thoại 7 bên.",
+      "3 micro định hướng thu 360° trong khoảng 3,6 m, nói nghe đồng thời hai chiều.",
+      "Màn hình cảm ứng 4,3 inch, danh bạ và nhật ký cuộc gọi dễ dùng.",
+      "Nối tầng hai máy cho bàn dài.",
+      "PoE+, Wi-Fi và Bluetooth 4.0, đặt được ở phòng không có sẵn ổ điện."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp vừa cần họp thoại chất lượng tốt qua tổng đài IP.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0069",
+   "model": "GAC2570",
+   "official_url": "https://www.grandstream.com/products/business-conferencing/audio-conferencing/product/gac2570",
+   "specs": {
+    "av_device_type": "Điện thoại hội nghị",
+    "microphone_pickup_m": "5",
+    "speaker_power_w": "10",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "platform_certification": "Zoom",
+    "operating_system": "Android 10",
+    "screen_size_inch": "7",
+    "display": "IPS 1280 x 800, cảm ứng",
+    "battery": "3300 mAh, đàm thoại 4 giờ",
+    "talk_time_hours": "4",
+    "power_supply": "PoE+ 802.3at Class 4",
+    "dimensions_mm": "419.7 x 218.5 x 78.6",
+    "weight_kg": "1.38"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/gac2570%202%20website.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GAC/GAC2570_front_500.png",
+    "https://www.grandstream.com/hubfs/gac2570%205%20website.png"
+   ],
+   "short_description": "Grandstream GAC2570: điện thoại hội nghị 12 micro thu 5 m, họp thoại 12 bên, màn hình 7 inch, pin 4 giờ, chứng nhận Zoom.",
+   "full_description": [
+    "Grandstream GAC2570 là điện thoại hội nghị cao cấp có pin, đang họp vẫn mang được sang phòng khác mà không ngắt cuộc gọi.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "12 micro đa hướng thu trong 5 m, loa 10W.",
+      "Họp thoại đến 12 bên.",
+      "Ghép thêm hai micro không dây GMD1208 đặt xa đến 20 m.",
+      "Màn hình cảm ứng 7 inch, chạy Android 10.",
+      "Wi-Fi 6, Bluetooth 5.0, PoE+ và pin 3.300 mAh dùng đến 4 giờ."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng họp nhỏ và vừa, phòng ban giám đốc, nơi hay đổi phòng họp.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0070",
+   "model": "GMD1208",
+   "official_url": "https://www.grandstream.com/products/business-conferencing/audio-conferencing/product/gmd1208",
+   "specs": {
+    "av_device_type": "Micro hội nghị",
+    "microphone_pickup_m": "5",
+    "connectivity": "USB, Bluetooth",
+    "battery": "1500 mAh, đàm thoại 12 giờ",
+    "talk_time_hours": "12",
+    "wireless_range_m": "20",
+    "dimensions_mm": "105 x 105 x 16.9",
+    "weight_kg": "0.1314"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/gvc_gmd1208_pr_thumbnail.png",
+    "https://www.grandstream.com/hubfs/Grandstream_Feb_2021/Image/GMD1208_top.png"
+   ],
+   "short_description": "Grandstream GMD1208: micro không dây đặt bàn 8 micro thu 5 m, pin 12 giờ, mở rộng cho GVC3220 và GAC2570.",
+   "full_description": [
+    "Grandstream GMD1208 là micro không dây mở rộng cho hệ thống hội nghị GVC3220 và điện thoại hội nghị GAC2570.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "8 micro đa hướng, chọn hướng thu tốt nhất trong 24 búp, bán kính 5 m.",
+      "Nối bằng sóng 2.4 GHz riêng đến 20 m, hoặc Bluetooth đến 10 m.",
+      "Ghép đôi bằng sóng siêu âm, đặt gần là nhận.",
+      "Pin 1.500 mAh dùng 12 giờ.",
+      "Dùng tối đa 2 micro cho một hệ thống; phím chạm tắt tiếng có đèn báo."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bàn họp dài hoặc phòng mà người ngồi xa thiết bị chính.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0071",
+   "model": "GXV3380",
+   "official_url": "https://www.grandstream.com/products/ip-video-telephony/ip-video-phones-android/product/gxv3380",
+   "specs": {
+    "av_device_type": "Điện thoại video",
+    "camera_resolution": "2MP, 1080p30",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "screen_size_inch": "8",
+    "display": "IPS 1280 x 800, cảm ứng 10 điểm",
+    "operating_system": "Android 7",
+    "memory": "2GB",
+    "storage": "16GB",
+    "network_interface": "2x gigabit PoE/PoE+",
+    "io_ports": "HDMI vào, HDMI ra, USB 2.0, micro SD, tai nghe 3.5 mm, RJ9",
+    "power_supply": "PoE/PoE+ hoặc 12V/1.5A"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/gxv3380_left_web.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/gxv3380_side_web.png"
+   ],
+   "short_description": "Grandstream GXV3380: điện thoại IP video 8 inch, 16 tài khoản SIP, camera 2MP, HDMI vào ra, họp video 3 bên 1080p.",
+   "full_description": [
+    "Grandstream GXV3380 là điện thoại IP để bàn có camera và màn hình cảm ứng 8 inch, dùng với tổng đài SIP để gọi thoại, gọi video và chạy ứng dụng Android.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "16 đường gọi với 16 tài khoản SIP.",
+      "Họp thoại 7 bên, họp video 3 bên 1080p.",
+      "Camera 2MP chỉnh góc được, có nắp che riêng tư.",
+      "HDMI vào và ra để trình chiếu nội dung lên màn hình lớn.",
+      "Hai micro và loa ngoài, khử vọng tốt.",
+      "Hai cổng gigabit PoE/PoE+, Wi-Fi ac băng tần kép, Bluetooth 4.2."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp lễ tân, phòng giám đốc, quầy giao dịch và điểm trực cần gọi video.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0072",
+   "model": "GXV3450",
+   "official_url": "https://www.grandstream.com/products/ip-video-telephony/ip-video-phones-android/product/gxv3450",
+   "specs": {
+    "av_device_type": "Điện thoại video",
+    "camera_resolution": "2MP, 1080p30",
+    "connectivity": "USB, Wi-Fi, Bluetooth, LAN",
+    "screen_size_inch": "5",
+    "display": "IPS 1280 x 720, cảm ứng 5 điểm",
+    "operating_system": "Android 14",
+    "memory": "2GB",
+    "storage": "16GB",
+    "network_interface": "2x gigabit PoE/PoE+",
+    "io_ports": "USB 3.0, USB 2.0, RJ9",
+    "power_supply": "PoE/PoE+ hoặc 12V/1.5A"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/GXV3450%20-%202.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/GXV3450%20-%20Ext%201.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/GXV3450_6.png"
+   ],
+   "short_description": "Grandstream GXV3450: điện thoại IP video 5 inch Android 14, 16 tài khoản SIP, có phím số, gắn thêm bàn phím mở rộng GBX20.",
+   "full_description": [
+    "Grandstream GXV3450 là điện thoại IP để bàn có camera và màn hình cảm ứng 5 inch, dùng với tổng đài SIP để gọi thoại, gọi video và chạy ứng dụng Android.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "16 đường gọi với 16 tài khoản SIP.",
+      "Họp thoại 10 bên, họp video 3 bên 720p.",
+      "Có bàn phím số vật lý, quen tay người dùng điện thoại bàn.",
+      "Camera 2MP chỉnh góc được, có nắp che riêng tư.",
+      "Gắn thêm đến 4 bàn phím mở rộng GBX20 cho lễ tân, tổng đài.",
+      "Hai cổng gigabit PoE/PoE+, Wi-Fi 5 băng tần kép, Bluetooth 5.0."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhân viên văn phòng, thư ký và lễ tân cần gọi video lẫn phím bấm truyền thống.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0073",
+   "model": "GXV3470",
+   "official_url": "https://www.grandstream.com/products/ip-video-telephony/ip-video-phones-android/product/gxv3470",
+   "specs": {
+    "av_device_type": "Điện thoại video",
+    "camera_resolution": "2MP, 1080p30",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "screen_size_inch": "7",
+    "display": "IPS 800 x 1280, cảm ứng 5 điểm",
+    "operating_system": "Android 14",
+    "memory": "4GB",
+    "storage": "16GB",
+    "network_interface": "2x gigabit PoE/PoE+",
+    "io_ports": "HDMI ra, USB 3.0, USB 2.0, tai nghe 3.5 mm, RJ9",
+    "power_supply": "PoE/PoE+ hoặc 12V/1.5A"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/GXV3470.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/GXV3470-4.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GXV/GXV3470-7.png"
+   ],
+   "short_description": "Grandstream GXV3470: điện thoại IP video màn hình đứng 7 inch, Android 14, Wi-Fi 6, 16 tài khoản SIP, họp thoại 10 bên.",
+   "full_description": [
+    "Grandstream GXV3470 là điện thoại IP để bàn có camera và màn hình cảm ứng 7 inch, dùng với tổng đài SIP để gọi thoại, gọi video và chạy ứng dụng Android.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "16 đường gọi với 16 tài khoản SIP.",
+      "Họp thoại 10 bên, họp video 3 bên 720p.",
+      "Màn hình đứng, xem danh bạ và phím gọi nhanh thuận tiện.",
+      "Camera 2MP chỉnh góc được, có nắp che riêng tư.",
+      "HDMI ra và chiếu không dây (Wi-Fi Display, AirPlay).",
+      "Hai cổng gigabit PoE/PoE+, Wi-Fi 6 băng tần kép, Bluetooth 5.0."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp bàn quản lý, lễ tân khách sạn và quầy dịch vụ.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0074",
+   "model": "GXV3480",
+   "official_url": "https://www.grandstream.com/products/ip-video-telephony/ip-video-phones-android/product/gxv3480",
+   "specs": {
+    "av_device_type": "Điện thoại video",
+    "camera_resolution": "2MP, 1080p30",
+    "connectivity": "USB, HDMI, Wi-Fi, Bluetooth, LAN",
+    "screen_size_inch": "8",
+    "display": "IPS 1280 x 800, cảm ứng 10 điểm",
+    "operating_system": "Android 14",
+    "memory": "4GB",
+    "storage": "16GB",
+    "network_interface": "2x gigabit PoE/PoE+",
+    "io_ports": "HDMI vào, HDMI ra, USB 3.0, USB-C, tai nghe 3.5 mm, RJ9",
+    "power_supply": "PoE/PoE+ hoặc 12V/1.5A"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/GXV3480.png",
+    "https://www.grandstream.com/hubfs/GXV3480_Right.png",
+    "https://www.grandstream.com/hubfs/GXV3480_Side.png"
+   ],
+   "short_description": "Grandstream GXV3480: điện thoại IP video 8 inch Android 14, Wi-Fi 6, HDMI vào ra, họp video 3 bên 1080p, họp thoại 12 bên.",
+   "full_description": [
+    "Grandstream GXV3480 là điện thoại IP để bàn có camera và màn hình cảm ứng 8 inch, dùng với tổng đài SIP để gọi thoại, gọi video và chạy ứng dụng Android.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "16 đường gọi với 16 tài khoản SIP.",
+      "Họp thoại 12 bên, họp video 3 bên 1080p.",
+      "Camera 2MP quay 1080p, chỉnh góc được, có nắp che riêng tư.",
+      "HDMI vào và ra, nối màn hình lớn khi họp nhóm.",
+      "Hai micro lọc ồn Noise Shield 2.0.",
+      "Hai cổng gigabit PoE/PoE+, Wi-Fi 6 băng tần kép, Bluetooth 5.0."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng giám đốc, phòng họp nhỏ và điểm giao dịch cần hình lớn, rõ.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0075",
+   "model": "GUV3100",
+   "official_url": "https://www.grandstream.com/products/personal-collaboration-devices/webcams/product/guv3100",
+   "specs": {
+    "av_device_type": "Webcam",
+    "camera_resolution": "2MP, 1080p30",
+    "field_of_view_deg": "88",
+    "microphone_pickup_m": "1",
+    "connectivity": "USB",
+    "dimensions_mm": "102 x 46 x 30",
+    "weight_kg": "0.15"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3100_left_USB.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3100_front_500.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3100_right_profile.png"
+   ],
+   "short_description": "Grandstream GUV3100: webcam USB Full HD 1080p, góc nhìn 88°, tích hợp 2 micro lọc ồn, cắm là dùng với Teams, Zoom.",
+   "full_description": [
+    "Grandstream GUV3100 là webcam cá nhân cắm USB, đủ hình và tiếng cho họp trực tuyến tại bàn.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Hình 1080p 30 khung/giây, góc nhìn chéo 88°.",
+      "Hai micro đa hướng thu trong hơn 1 m, lọc tiếng ồn.",
+      "Cắm là chạy, không cần cài phần mềm.",
+      "Làm việc với Microsoft Teams, Zoom, Webex và phần mềm gọi SIP.",
+      "Dây USB dài 1,8 m, kẹp được lên màn hình."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhân viên làm việc từ xa, học trực tuyến và phỏng vấn trực tuyến.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0076",
+   "model": "GUV3000",
+   "official_url": "https://www.grandstream.com/products/personal-collaboration-devices/headsets/product/guv3000-guv3005",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB",
+    "weight_kg": "0.125"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3000-website.png"
+   ],
+   "short_description": "Grandstream GUV3000: tai nghe USB có dây nhẹ 125 g, micro lọc ồn xoay 310°, điều khiển trên dây, cho tổng đài và họp trực tuyến.",
+   "full_description": [
+    "Grandstream GUV3000 là tai nghe USB hai bên phổ thông cho nhân viên nghe gọi nhiều.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Nặng 125 g, đệm tai mềm, quai đầu chỉnh được.",
+      "Cần micro xoay 310°, đeo micro bên trái hoặc phải.",
+      "Micro lọc ồn, dải tần loa 100 Hz đến 7 kHz tối ưu cho giọng nói.",
+      "Nút điều khiển trên dây, dây dài 2 m.",
+      "Cắm máy tính hoặc điện thoại IP Grandstream có cổng USB."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp tổng đài, chăm sóc khách hàng và lớp học trực tuyến.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0077",
+   "model": "GUV3005",
+   "official_url": "https://www.grandstream.com/products/personal-collaboration-devices/headsets/product/guv3000-guv3005",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB",
+    "weight_kg": "0.192"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3005-website.png"
+   ],
+   "short_description": "Grandstream GUV3005: tai nghe USB có dây âm thanh dải rộng 20 Hz đến 20 kHz, micro lọc ồn, đèn báo bận khi đang gọi.",
+   "full_description": [
+    "Grandstream GUV3005 là bản cao hơn GUV3000, âm thanh dải rộng hơn và có đèn báo cho đồng nghiệp biết đang bận gọi.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Đèn báo bận tích hợp trên tai nghe.",
+      "Loa dải tần 20 Hz đến 20 kHz, nghe tốt cả thoại lẫn nhạc.",
+      "Micro lọc ồn, dải thu 100 Hz đến 10 kHz, cần micro xoay 235°.",
+      "Nút điều khiển trên dây, dây USB dài 2 m.",
+      "Nặng 192 g, đệm tai mềm, quai đầu chỉnh được."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp văn phòng mở, tổng đài và nhân viên họp trực tuyến nhiều.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0078",
+   "model": "GUV3050",
+   "official_url": "https://www.grandstream.com/products/personal-collaboration-devices/headsets/product/guv3050",
+   "specs": {
+    "av_device_type": "Tai nghe",
+    "connectivity": "USB, Bluetooth",
+    "battery": "Đàm thoại 8 giờ, sạc 3 giờ",
+    "talk_time_hours": "8",
+    "wireless_range_m": "12",
+    "dimensions_mm": "155 x 36 x 180",
+    "weight_kg": "0.158"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3050-2.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3050-3.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GUV/GUV3050_front_500.png"
+   ],
+   "short_description": "Grandstream GUV3050: tai nghe Bluetooth hai bên kèm đế sạc và đầu thu USB, đàm thoại 8 giờ, micro lọc ồn, đèn báo bận.",
+   "full_description": [
+    "Grandstream GUV3050 là tai nghe không dây trọn bộ gồm đế sạc và đầu thu USB, dùng ngay với máy tính và điện thoại.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Nối Bluetooth cùng lúc hai thiết bị, xa đến 12 m.",
+      "Đàm thoại đến 8 giờ, sạc đầy khoảng 3 giờ.",
+      "Micro cần lọc tiếng ồn xung quanh.",
+      "Đèn báo bận hai bên tự sáng khi có cuộc gọi.",
+      "Kèm đế sạc để bàn và đầu thu USB cho máy tính."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp nhân viên văn phòng và làm việc tại nhà cần tai nghe không dây dễ dùng.",
+    "SatiGroup khảo sát phòng, tư vấn cấu hình, lắp đặt và hướng dẫn sử dụng tại chỗ. Gửi yêu cầu báo giá để nhận phương án phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0079",
+   "model": "GSC3510",
+   "official_url": "https://www.grandstream.com/products/facility-management/intercoms-paging/product/gsc3510",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "4.2",
+    "speaker_power_w": "8",
+    "connectivity": "Wi-Fi, Bluetooth, LAN",
+    "power_supply": "PoE 802.3af hoặc PoE+ 802.3at",
+    "dimensions_mm": "215.32 x 215.32 x 68.7",
+    "weight_kg": "0.8"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GSC/GSC3505_10_front_web.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GSC/GSC3505_10_port_web.png"
+   ],
+   "short_description": "Grandstream GSC3510: loa SIP gắn trần hoặc tường có micro, đàm thoại hai chiều, loa 8W, thu 4,2 m, nguồn PoE, Wi-Fi.",
+   "full_description": [
+    "Grandstream GSC3510 là loa kèm micro chuẩn SIP, vừa phát thông báo vừa đàm thoại hai chiều với tổng đài IP.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Loa 8W và 3 micro định hướng thu trong 4,2 m.",
+      "Phát thông báo SIP và multicast đến nhiều phòng cùng lúc.",
+      "Danh sách cho phép và chặn cuộc gọi.",
+      "Một cáp mạng PoE, hoặc nối Wi-Fi băng tần kép.",
+      "Có ngõ vào 2 chân để nối nút bấm gọi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp trường học, bệnh viện, văn phòng và căn hộ cần liên lạc nội bộ rảnh tay.",
+    "SatiGroup tư vấn chọn thiết bị theo diện tích phòng và số người họp, giao hàng và cài đặt tận nơi. Gửi yêu cầu báo giá để được hỗ trợ."
+   ]
+  },
+  {
+   "code": "SATI-AVC-0080",
+   "model": "GSC3516",
+   "official_url": "https://www.grandstream.com/products/facility-management/intercoms-paging/product/gsc3516",
+   "specs": {
+    "av_device_type": "Loa kèm micro",
+    "microphone_pickup_m": "4.2",
+    "speaker_power_w": "15",
+    "connectivity": "Wi-Fi, Bluetooth, LAN",
+    "power_supply": "PoE 802.3af hoặc PoE+ 802.3at",
+    "dimensions_mm": "257 x 257 x 68.5",
+    "weight_kg": "0.92"
+   },
+   "images": [
+    "https://www.grandstream.com/hubfs/Product%20Images/GSC/GSC3516-thumbnail.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GSC/GSC3516-4.png",
+    "https://www.grandstream.com/hubfs/Product%20Images/GSC/GSC3516-6.png"
+   ],
+   "short_description": "Grandstream GSC3516: loa SIP 15W đàm thoại hai chiều, 4 micro thu 4,2 m, bề mặt dễ lau, PoE và Wi-Fi ac, phát thông báo nhóm.",
+   "full_description": [
+    "Grandstream GSC3516 là bản công suất lớn của dòng loa SIP có micro, bề mặt dễ vệ sinh, hợp môi trường y tế và trường học.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Loa 15W, âm thanh rõ ở phòng rộng.",
+      "3 micro định hướng và 1 micro phụ, thu trong 4,2 m.",
+      "Thông báo SIP, multicast, theo nhóm và bấm để nói.",
+      "PoE hoặc Wi-Fi ac băng tần kép, Bluetooth 5.0.",
+      "Khởi động bảo mật và danh sách lọc cuộc gọi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Phù hợp phòng bệnh, lớp học, nhà xưởng nhỏ và khu vực công cộng trong tòa nhà.",
+    "SatiGroup cung cấp kèm cáp, phụ kiện lắp đặt và kiểm tra hoạt động trước khi bàn giao. Gửi yêu cầu báo giá để nhận giá theo số lượng."
+   ]
+  }
+ ]
+}
