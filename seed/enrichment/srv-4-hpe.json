@@ -1,0 +1,459 @@
+{
+ "products": [
+  {
+   "code": "SATI-SRV-0093",
+   "model": "ProLiant DL320 Gen12",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004283enw.html",
+   "specs": {
+    "cpu": "1 x Intel Xeon 6, tối đa 144 nhân",
+    "cpu_sockets": "1",
+    "memory": "16 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "4096",
+    "storage_bays": "Tối đa 20 x EDSFF E3.S, 10 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch",
+    "drive_bays": "20",
+    "raid_controller": "HPE MR216i, MR408i, MR416i, MR932i, E208e-p, Intel VROC",
+    "network_interface": "Card OCP 3.0 tùy chọn",
+    "power_supply": "1000 W, 1500 W hoặc 2400 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/95/2e/952e2d1b-a241-42c7-98ae-e29a3552ca0d.jpg",
+    "https://cdn.cs.1worldsync.com/6e/3d/6e3d7624-6654-46cd-a524-ab8381f1b114.jpg",
+    "https://cdn.cs.1worldsync.com/ab/a6/aba664ff-7b04-4893-93d2-6af685995893.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U HPE ProLiant DL320 Gen12 một CPU Intel Xeon 6, RAM tối đa 4 TB, tối đa 20 x EDSFF E3.S, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL320 Gen12 là máy chủ rack 1U hỗ trợ một CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon 6, tối đa 144 nhân.",
+      "Bộ nhớ: 16 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 4 TB.",
+      "Khay ổ: tối đa 20 x EDSFF E3.S, 10 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch.",
+      "Điều khiển lưu trữ: HPE MR216i, MR408i, MR416i, MR932i, E208e-p, Intel VROC.",
+      "Mở rộng: 2 khe PCIe 5.0 x16, tối đa 4 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: card OCP 3.0 tùy chọn.",
+      "Nguồn: 1000 W, 1500 W hoặc 2400 W.",
+      "Quản trị từ xa qua HPE iLO 7, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với chi nhánh và hệ thống biên cần một CPU nhiều nhân, bảo mật phần cứng iLO 7 trong khung 1U.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0094",
+   "model": "ProLiant DL325 Gen12",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50009232enw.html",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9005, tối đa 192 nhân",
+    "cpu_sockets": "1",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 5200 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 20 x E3.S, 10 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch",
+    "drive_bays": "20",
+    "network_interface": "Card OCP 3.0 tùy chọn",
+    "power_supply": "800 W, 1000 W, 1500 W hoặc 2400 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/57/72/5772dfec-66d9-4763-a084-dc8de6796177.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U HPE ProLiant DL325 Gen12 một CPU AMD EPYC 9005, RAM tối đa 6 TB, tối đa 20 x E3.S, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL325 Gen12 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9005, tối đa 192 nhân.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 5200 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 20 x E3.S, 10 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch.",
+      "Mở rộng: 6 khe PCIe 5.0, tối đa 4 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: card OCP 3.0 tùy chọn.",
+      "Nguồn: 800 W, 1000 W, 1500 W hoặc 2400 W.",
+      "Quản trị từ xa qua HPE iLO 7, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với ảo hóa mật độ cao muốn dồn nhiều máy ảo lên một CPU duy nhất để giảm chi phí bản quyền.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0095",
+   "model": "ProLiant DL360 Gen12",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50006984enw.html",
+   "specs": {
+    "cpu": "2 x Intel Xeon 6, tối đa 144 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 20 x E3.S, 10 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch",
+    "drive_bays": "20",
+    "raid_controller": "HPE MR216i, MR408i, MR416i, MR932i, Intel VROC; khởi động NS204i-u v2",
+    "network_interface": "2 khe OCP 3.0",
+    "power_supply": "800 W đến 2200 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/89/cb/89cb2597-c87b-49a4-99f9-485a4922edc1.jpg",
+    "https://cdn.cs.1worldsync.com/5b/7c/5b7c5153-e4a6-448d-9e56-6196341243ee.jpg",
+    "https://cdn.cs.1worldsync.com/a2/b2/a2b24422-7195-4fe7-82b2-c7ba140f584d.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U HPE ProLiant DL360 Gen12 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 20 x E3.S, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL360 Gen12 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon 6, tối đa 144 nhân mỗi CPU.",
+      "Bộ nhớ: 32 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 20 x E3.S, 10 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch.",
+      "Điều khiển lưu trữ: HPE MR216i, MR408i, MR416i, MR932i, Intel VROC; khởi động NS204i-u v2.",
+      "Mở rộng: 3 khe PCIe 5.0, tối đa 3 GPU một khe.",
+      "Mạng: 2 khe OCP 3.0.",
+      "Nguồn: 800 W đến 2200 W.",
+      "Quản trị từ xa qua HPE iLO 7, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với trung tâm dữ liệu cần máy chủ hai CPU mật độ cao cho ảo hóa, container và cơ sở dữ liệu.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0096",
+   "model": "ProLiant DL380 Gen12",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a00073551enw.html",
+   "specs": {
+    "cpu": "2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 RDIMM",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 36 x EDSFF, 24 x SFF 2.5 inch kèm 6 SFF phía sau, hoặc 12 x LFF 3.5 inch",
+    "drive_bays": "36",
+    "raid_controller": "HPE dòng MR Gen11, MR932i-p, Intel VROC; khởi động NS204i-u v2",
+    "network_interface": "Card OCP 3.0 tùy chọn",
+    "power_supply": "800 W hoặc 1600 W tùy cấu hình",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/88/be/88bea7db-7c3e-44f9-b455-06d705374a1e.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U HPE ProLiant DL380 Gen12 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 36 x EDSFF, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL380 Gen12 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU.",
+      "Bộ nhớ: 32 khe DDR5 RDIMM, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 36 x EDSFF, 24 x SFF 2.5 inch kèm 6 SFF phía sau, hoặc 12 x LFF 3.5 inch.",
+      "Điều khiển lưu trữ: HPE dòng MR Gen11, MR932i-p, Intel VROC; khởi động NS204i-u v2.",
+      "Mở rộng: 8 khe PCIe 5.0.",
+      "Mạng: card OCP 3.0 tùy chọn.",
+      "Nguồn: 800 W hoặc 1600 W tùy cấu hình.",
+      "Quản trị từ xa qua HPE iLO 7, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp cần một dòng máy chủ 2U chuẩn cho hầu hết tác vụ, từ ảo hóa, cơ sở dữ liệu đến lưu trữ.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0097",
+   "model": "ProLiant DL325 Gen11",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004297enw.html",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân",
+    "cpu_sockets": "1",
+    "memory": "12 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005)",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 20 x E3.S, 8 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch",
+    "drive_bays": "20",
+    "raid_controller": "HPE E208e-p, dòng MR và SR Gen11; khởi động NS204i-u",
+    "network_interface": "2 khe OCP 3.0",
+    "power_supply": "500 W đến 2200 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/39/64/396446d0-6764-4906-9472-c48ac6f30268.jpg",
+    "https://cdn.cs.1worldsync.com/70/75/70750b07-5724-416f-a395-ea32e67bfdfc.jpg",
+    "https://cdn.cs.1worldsync.com/9b/c2/9bc216b7-e30e-4986-87af-4fec70af4487.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U HPE ProLiant DL325 Gen11 một CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 3 TB, tối đa 20 x E3.S, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL325 Gen11 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân.",
+      "Bộ nhớ: 12 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005), dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 20 x E3.S, 8 x SFF 2.5 inch hoặc 4 x LFF 3.5 inch.",
+      "Điều khiển lưu trữ: HPE E208e-p, dòng MR và SR Gen11; khởi động NS204i-u.",
+      "Mở rộng: tối đa 4 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: 2 khe OCP 3.0.",
+      "Nguồn: 500 W đến 2200 W.",
+      "Quản trị từ xa qua HPE iLO 6, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp vừa cần máy chủ một CPU EPYC cho ảo hóa và dịch vụ web với chi phí tối ưu.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0098",
+   "model": "ProLiant DL345 Gen11",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004298enw.html",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân",
+    "cpu_sockets": "1",
+    "memory": "12 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005)",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 36 x E3.S, 34 x SFF 2.5 inch hoặc 20 x LFF 3.5 inch",
+    "drive_bays": "36",
+    "raid_controller": "HPE MR216i, MR408i, MR416i, MR932i, SR932i-p; khởi động NS204i-u",
+    "network_interface": "Card OCP 3.0 tùy chọn",
+    "power_supply": "500 W đến 2200 W",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/eb/20/eb20cf22-c64a-4749-a42a-58cb6d0c03a9.jpg",
+    "https://cdn.cs.1worldsync.com/03/58/035841e7-f4c2-4445-947d-91b2b7c6e638.jpg",
+    "https://cdn.cs.1worldsync.com/6b/b9/6bb9881c-00c8-42ae-87d9-f1c3eb3afba2.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U HPE ProLiant DL345 Gen11 một CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 3 TB, tối đa 36 x E3.S, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL345 Gen11 là máy chủ rack 2U hỗ trợ một CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân.",
+      "Bộ nhớ: 12 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005), dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 36 x E3.S, 34 x SFF 2.5 inch hoặc 20 x LFF 3.5 inch.",
+      "Điều khiển lưu trữ: HPE MR216i, MR408i, MR416i, MR932i, SR932i-p; khởi động NS204i-u.",
+      "Mở rộng: tối đa 4 GPU một khe hoặc 2 GPU hai khe.",
+      "Mạng: card OCP 3.0 tùy chọn.",
+      "Nguồn: 500 W đến 2200 W.",
+      "Quản trị từ xa qua HPE iLO 6, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với kho lưu trữ dung lượng lớn, sao lưu và lưu hình camera cần nhiều ổ đĩa trên một CPU.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0099",
+   "model": "ProLiant DL365 Gen11",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004299enw.html",
+   "specs": {
+    "cpu": "2 x AMD EPYC 9004 (tối đa 128 nhân) hoặc 9005 (tối đa 160 nhân) mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005)",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 20 x E3.S hoặc 8 x SFF 2.5 inch, thêm 2 SFF tùy chọn",
+    "drive_bays": "20",
+    "raid_controller": "HPE MR216i, MR408i-o, MR416i, SR932i-p; khởi động NS204i-u",
+    "network_interface": "Card OCP 3.0 hoặc PCIe tùy chọn",
+    "power_supply": "800 W đến 2200 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/b8/b1/b8b19c18-412b-458f-b85f-fec47a4c0a39.jpg",
+    "https://cdn.cs.1worldsync.com/7b/cb/7bcb1a7f-b291-42ac-9f14-9299840e5a83.jpg",
+    "https://cdn.cs.1worldsync.com/68/1f/681fc454-ab14-403b-8f66-75cf83a2fc00.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U HPE ProLiant DL365 Gen11 hai CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 6 TB, tối đa 20 x E3.S, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL365 Gen11 là máy chủ rack 1U hỗ trợ tối đa hai CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x AMD EPYC 9004 (tối đa 128 nhân) hoặc 9005 (tối đa 160 nhân) mỗi CPU.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005), dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 20 x E3.S hoặc 8 x SFF 2.5 inch, thêm 2 SFF tùy chọn.",
+      "Điều khiển lưu trữ: HPE MR216i, MR408i-o, MR416i, SR932i-p; khởi động NS204i-u.",
+      "Mở rộng: 2 khe PCIe 5.0 x16.",
+      "Mạng: card OCP 3.0 hoặc PCIe tùy chọn.",
+      "Nguồn: 800 W đến 2200 W.",
+      "Quản trị từ xa qua HPE iLO 6, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với máy trạm ảo và cụm ảo hóa cần mật độ nhân cao nhất trong 1U với hai CPU EPYC.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0100",
+   "model": "ProLiant DL385 Gen11",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50004300enw.html",
+   "specs": {
+    "cpu": "2 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005)",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 36 x EDSFF, 24 x SFF 2.5 inch hoặc 12 x LFF 3.5 inch, có khay giữa và khay sau tùy chọn",
+    "drive_bays": "36",
+    "raid_controller": "HPE MR216i, MR408i-o, MR416i, MR932i-p, SR932i-p; khởi động NS204i-u",
+    "network_interface": "Card OCP 3.0 hoặc PCIe tùy chọn",
+    "power_supply": "800 W, 1000 W hoặc 1600 W",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/a2/b3/a2b3f1dc-e7c6-4e44-8767-1a6b9f12e800.jpg",
+    "https://cdn.cs.1worldsync.com/6c/96/6c968100-ce08-4ab1-965d-9eae17f2c927.jpg",
+    "https://cdn.cs.1worldsync.com/a1/85/a1850381-cbf2-4221-91cb-7220241894ef.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U HPE ProLiant DL385 Gen11 hai CPU AMD EPYC 9004 hoặc 9005, RAM tối đa 6 TB, tối đa 36 x EDSFF, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant DL385 Gen11 là máy chủ rack 2U hỗ trợ tối đa hai CPU AMD EPYC 9004 hoặc 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x AMD EPYC 9004 hoặc 9005, tối đa 160 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, đến 4800 MT/s (9004) hoặc 6400 MT/s (9005), dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 36 x EDSFF, 24 x SFF 2.5 inch hoặc 12 x LFF 3.5 inch, có khay giữa và khay sau tùy chọn.",
+      "Điều khiển lưu trữ: HPE MR216i, MR408i-o, MR416i, MR932i-p, SR932i-p; khởi động NS204i-u.",
+      "Mở rộng: tối đa 8 khe PCIe 5.0, 8 GPU một khe hoặc 4 GPU hai khe.",
+      "Mạng: card OCP 3.0 hoặc PCIe tùy chọn.",
+      "Nguồn: 800 W, 1000 W hoặc 1600 W.",
+      "Quản trị từ xa qua HPE iLO 6, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với AI suy luận, phân tích dữ liệu và ảo hóa đồ họa cần hai CPU EPYC cùng nhiều GPU.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0101",
+   "model": "ProLiant ML110 Gen11",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a00054055enw.html",
+   "specs": {
+    "cpu": "1 x Intel Xeon Scalable thế hệ 4 hoặc 5, tối đa 32 nhân",
+    "cpu_sockets": "1",
+    "memory": "16 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "1536",
+    "storage_bays": "4 x LFF 3.5 inch hoặc 8 x SFF 2.5 inch, thêm được lồng ổ mở rộng",
+    "drive_bays": "8",
+    "raid_controller": "Intel VROC SATA, HPE MR216i, MR408i, MR416i; khởi động NS204i-u",
+    "network_interface": "2 x 1GbE, card OCP 3.0 tùy chọn",
+    "power_supply": "500 W, 800 W, 1000 W hoặc 1600 W",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/53/bd/53bd95e3-4f0f-4825-8597-8dc5d8b3ea08.jpg",
+    "https://cdn.cs.1worldsync.com/7f/4a/7f4a6923-77ea-4ada-96bb-b75630dd56d7.jpg",
+    "https://cdn.cs.1worldsync.com/c1/4e/c14eb7bb-5069-4704-bde7-c6ef65937fcf.jpg"
+   ],
+   "short_description": "Máy chủ dạng tháp HPE ProLiant ML110 Gen11 một CPU Intel Xeon Scalable thế hệ 4 hoặc 5, RAM tối đa 1,5 TB, 4 x LFF 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant ML110 Gen11 là máy chủ dạng tháp hỗ trợ một CPU Intel Xeon Scalable thế hệ 4 hoặc 5, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon Scalable thế hệ 4 hoặc 5, tối đa 32 nhân.",
+      "Bộ nhớ: 16 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 1,5 TB.",
+      "Khay ổ: 4 x LFF 3.5 inch hoặc 8 x SFF 2.5 inch, thêm được lồng ổ mở rộng.",
+      "Điều khiển lưu trữ: Intel VROC SATA, HPE MR216i, MR408i, MR416i; khởi động NS204i-u.",
+      "Mở rộng: 2 đến 4 khe PCIe 5.0, tối đa 2 GPU NVIDIA L4.",
+      "Mạng: 2 x 1GbE, card OCP 3.0 tùy chọn.",
+      "Nguồn: 500 W, 800 W, 1000 W hoặc 1600 W.",
+      "Quản trị từ xa qua HPE iLO 6, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp vừa và chi nhánh cần máy chủ tháp một CPU mạnh, dễ nâng cấp, không cần tủ rack.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0102",
+   "model": "ProLiant MicroServer Gen11",
+   "official_url": "https://www.hpe.com/us/en/collaterals/collateral.a50007028enw.html",
+   "specs": {
+    "cpu": "1 x Intel Xeon 6300 (tối đa 12 nhân), Xeon E-2400 hoặc Pentium G7400",
+    "cpu_sockets": "1",
+    "memory": "4 khe DDR5 UDIMM ECC, tốc độ đến 4400 MT/s",
+    "max_memory_gb": "128",
+    "storage_bays": "4 x LFF 3.5 inch gắn cố định",
+    "drive_bays": "4",
+    "raid_controller": "Intel VROC SATA, tùy chọn HPE E208e-p, MR216i-p, MR408i-p",
+    "network_interface": "4 x 1GbE",
+    "power_supply": "Bộ nguồn ngoài 180 W hoặc 330 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/de/c4/dec4ae07-a9fb-4a6e-8374-6ec5ec0a08aa.jpg",
+    "https://cdn.cs.1worldsync.com/3f/e9/3fe9ea68-70d0-47d3-853b-ee23d9bf7c5b.jpg",
+    "https://cdn.cs.1worldsync.com/96/1a/961a0d83-4776-4acf-b2dc-4cd24bffd15d.jpg"
+   ],
+   "short_description": "Máy chủ mini để bàn HPE ProLiant MicroServer Gen11 một CPU Intel Xeon 6300 hoặc E-2400, RAM tối đa 128 GB, 4 x LFF 3.5 inch gắn cố định, cho doanh nghiệp.",
+   "full_description": [
+    "HPE ProLiant MicroServer Gen11 là máy chủ mini để bàn hỗ trợ một CPU Intel Xeon 6300 hoặc E-2400, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon 6300 (tối đa 12 nhân), Xeon E-2400 hoặc Pentium G7400.",
+      "Bộ nhớ: 4 khe DDR5 UDIMM ECC, tốc độ đến 4400 MT/s, dung lượng tối đa 128 GB.",
+      "Khay ổ: 4 x LFF 3.5 inch gắn cố định.",
+      "Điều khiển lưu trữ: Intel VROC SATA, tùy chọn HPE E208e-p, MR216i-p, MR408i-p.",
+      "Mở rộng: 1 khe PCIe 5.0 x16 và 1 khe PCIe 4.0 x4.",
+      "Mạng: 4 x 1GbE.",
+      "Nguồn: Bộ nguồn ngoài 180 W hoặc 330 W.",
+      "Quản trị từ xa qua HPE iLO 6, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 154 x 261 x 249 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng nhỏ, cửa hàng cần máy chủ rất gọn đặt trên bàn hoặc kệ cho chia sẻ tệp, sao lưu và phần mềm quản lý.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  }
+ ]
+}

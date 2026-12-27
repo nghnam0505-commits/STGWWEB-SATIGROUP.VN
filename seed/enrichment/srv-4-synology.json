@@ -1,0 +1,1859 @@
+{
+ "products": [
+  {
+   "code": "SATI-SRV-0026",
+   "model": "DS124",
+   "official_url": "https://www.synology.com/en-global/products/DS124",
+   "specs": {
+    "cpu": "Realtek RTD1619B, 4 nhân, 1,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "1 GB DDR4 non-ECC",
+    "storage_bays": "1 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch)",
+    "drive_bays": "1",
+    "network_interface": "1 x 1GbE RJ-45",
+    "power_supply": "36 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS124&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS124&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS124&type=img&sort=4"
+   ],
+   "short_description": "NAS 1 khay Synology DS124: CPU Realtek RTD1619B 4 nhân, RAM 1 GB, 1 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology DS124 là NAS 1 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Realtek RTD1619B 4 nhân, xung nhịp 1,7 GHz.",
+      "Bộ nhớ 1 GB DDR4 non-ECC.",
+      "1 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch).",
+      "Kết nối mạng 1 x 1GbE RJ-45.",
+      "Ghi hình đến 12 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 71 x 224 mm, nặng 0,7 kg, nguồn 36 W.",
+      "Bảo hành phần cứng 2 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cá nhân hoặc văn phòng rất nhỏ cần một nơi sao lưu máy tính, điện thoại và chia sẻ tệp nội bộ. Máy chỉ có một ổ nên không chống lỗi ổ đĩa, vì vậy cần có thêm bản sao lưu ở nơi khác.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0027",
+   "model": "DS223",
+   "official_url": "https://www.synology.com/en-global/products/DS223",
+   "specs": {
+    "cpu": "Realtek RTD1619B, 4 nhân, 1,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "2 GB DDR4 non-ECC",
+    "storage_bays": "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch)",
+    "drive_bays": "2",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1",
+    "network_interface": "1 x 1GbE RJ-45",
+    "power_supply": "60 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS223&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS223&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS223&type=img&sort=4"
+   ],
+   "short_description": "NAS 2 khay Synology DS223: CPU Realtek RTD1619B 4 nhân, RAM 2 GB, 1 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology DS223 là NAS 2 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Realtek RTD1619B 4 nhân, xung nhịp 1,7 GHz.",
+      "Bộ nhớ 2 GB DDR4 non-ECC.",
+      "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch).",
+      "Kết nối mạng 1 x 1GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1.",
+      "Ghi hình đến 20 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 165 x 108 x 232,7 mm, nặng 1,28 kg, nguồn 60 W.",
+      "Bảo hành phần cứng 2 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hộ kinh doanh và văn phòng dưới 10 người cần lưu tệp chung, sao lưu máy trạm và ghi hình vài camera, có hai ổ chạy RAID 1 để dữ liệu còn nguyên khi một ổ hỏng.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0028",
+   "model": "DS223j",
+   "official_url": "https://www.synology.com/en-global/products/DS223j",
+   "specs": {
+    "cpu": "Realtek RTD1619B, 4 nhân, 1,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "1 GB DDR4 non-ECC",
+    "storage_bays": "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch)",
+    "drive_bays": "2",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1",
+    "network_interface": "1 x 1GbE RJ-45",
+    "power_supply": "60 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS223j&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS223j&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS223j&type=img&sort=4"
+   ],
+   "short_description": "NAS 2 khay phổ thông Synology DS223j: CPU Realtek RTD1619B 4 nhân, RAM 1 GB, 1 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology DS223j là NAS 2 khay phổ thông thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Realtek RTD1619B 4 nhân, xung nhịp 1,7 GHz.",
+      "Bộ nhớ 1 GB DDR4 non-ECC.",
+      "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch).",
+      "Kết nối mạng 1 x 1GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1.",
+      "Ghi hình đến 12 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 165 x 100 x 225,5 mm, nặng 0,88 kg, nguồn 60 W.",
+      "Bảo hành phần cứng 2 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với gia đình và nhóm nhỏ muốn có đám mây riêng với chi phí thấp để sao lưu ảnh, tài liệu và chia sẻ tệp qua mạng.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0029",
+   "model": "DS225+",
+   "official_url": "https://www.synology.com/en-global/products/DS225+",
+   "specs": {
+    "cpu": "Intel Celeron J4125, 4 nhân, 2,0 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "2 GB DDR4 non-ECC, 1 khe",
+    "max_memory_gb": "6",
+    "storage_bays": "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch)",
+    "drive_bays": "2",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1",
+    "network_interface": "1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45",
+    "power_supply": "60 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS225%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS225%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS225%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 2 khay Synology DS225+: CPU Intel Celeron J4125 4 nhân, RAM 2 GB (tối đa 6 GB), 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology DS225+ là NAS 2 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Celeron J4125 4 nhân, xung nhịp 2,0 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 2 GB DDR4 non-ECC, nâng cấp tối đa 6 GB.",
+      "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch).",
+      "Kết nối mạng 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1.",
+      "Ghi hình đến 25 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 165 x 108 x 232,2 mm, nặng 1,3 kg, nguồn 60 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng nhỏ cần máy lưu trữ hai ổ có cổng 2.5GbE để truyền tệp nhanh hơn mạng gigabit thông thường, kết hợp sao lưu máy trạm và camera.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0030",
+   "model": "DVA1622",
+   "official_url": "https://www.synology.com/en-global/products/DVA1622",
+   "specs": {
+    "cpu": "Intel Celeron J4125, 4 nhân, 2,0 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "6 GB DDR4 non-ECC",
+    "storage_bays": "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch)",
+    "drive_bays": "2",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1",
+    "network_interface": "1 x 1GbE RJ-45",
+    "power_supply": "60 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DVA1622&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DVA1622&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DVA1622&type=img&sort=4"
+   ],
+   "short_description": "NAS kiêm đầu ghi hình 2 khay Synology DVA1622: CPU Intel Celeron J4125 4 nhân, RAM 6 GB, 1 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology DVA1622 là NAS kiêm đầu ghi hình 2 khay, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Celeron J4125 4 nhân, xung nhịp 2,0 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 6 GB DDR4 non-ECC.",
+      "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch).",
+      "Kết nối mạng 1 x 1GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1.",
+      "Ghi hình đến 16 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 106 x 223 mm, nặng 1,51 kg, nguồn 60 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cửa hàng, văn phòng và bãi xe cần ghi hình và phân tích hình ảnh bằng AI như nhận diện người, phương tiện, đếm lượt và cảnh báo xâm nhập. Máy có sẵn 8 giấy phép camera và cổng HDMI để xem trực tiếp trên màn hình.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0031",
+   "model": "DS425+",
+   "official_url": "https://www.synology.com/en-global/products/DS425+",
+   "specs": {
+    "cpu": "Intel Celeron J4125, 4 nhân, 2,0 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "2 GB DDR4 non-ECC, 1 khe",
+    "max_memory_gb": "6",
+    "storage_bays": "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280",
+    "drive_bays": "4",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45",
+    "power_supply": "90 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS425%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS425%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS425%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 4 khay Synology DS425+: CPU Intel Celeron J4125 4 nhân, RAM 2 GB (tối đa 6 GB), 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology DS425+ là NAS 4 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Celeron J4125 4 nhân, xung nhịp 2,0 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 2 GB DDR4 non-ECC, nâng cấp tối đa 6 GB.",
+      "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280.",
+      "Kết nối mạng 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 199 x 223 mm, nặng 2,18 kg, nguồn 90 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp nhỏ cần bốn khay ổ chạy RAID 5 hoặc SHR, có thêm khe M.2 làm bộ nhớ đệm SSD cho thư mục dùng chung.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0032",
+   "model": "DS725+",
+   "official_url": "https://www.synology.com/en-global/products/DS725+",
+   "specs": {
+    "cpu": "AMD Ryzen R1600, 2 nhân, 2,6 GHz, tăng tốc 3,1 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 7 khay với DX525 × 1",
+    "drive_bays": "2",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5 (khi gắn khối mở rộng), RAID 6 (khi gắn khối mở rộng), RAID 10 (khi gắn khối mở rộng)",
+    "network_interface": "1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45",
+    "power_supply": "65 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS725%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS725%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS725%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 2 khay mở rộng được Synology DS725+: CPU AMD Ryzen R1600 2 nhân, RAM 4 GB (tối đa 32 GB), 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology DS725+ là NAS 2 khay mở rộng được thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen R1600 2 nhân, xung nhịp 2,6 GHz, tăng tốc 3,1 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "2 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 7 khay bằng DX525.",
+      "Kết nối mạng 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5 (khi gắn khối mở rộng), RAID 6 (khi gắn khối mở rộng), RAID 10 (khi gắn khối mở rộng).",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 106 x 223 mm, nặng 1,51 kg, nguồn 65 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp bắt đầu từ hai ổ nhưng muốn mở rộng dung lượng về sau bằng khối DX525 thay vì phải đổi máy.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0033",
+   "model": "DS925+",
+   "official_url": "https://www.synology.com/en-global/products/DS925+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 9 khay với DX525 × 1",
+    "drive_bays": "4",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 2.5GbE RJ-45",
+    "power_supply": "100 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS925%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS925%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS925%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 4 khay Synology DS925+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 2 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology DS925+ là NAS 4 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 9 khay bằng DX525.",
+      "Kết nối mạng 2 x 2.5GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 199 x 223 mm, nặng 2,26 kg, nguồn 100 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp nhỏ và vừa dùng NAS làm máy chủ tệp, sao lưu máy trạm, máy chủ ảo và cộng tác tài liệu trên cùng một thiết bị.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0034",
+   "model": "DS1525+",
+   "official_url": "https://www.synology.com/en-global/products/DS1525+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "5 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 15 khay với DX525 × 2",
+    "drive_bays": "5",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 2.5GbE RJ-45",
+    "power_supply": "120 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS1525%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS1525%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS1525%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 5 khay Synology DS1525+: CPU AMD Ryzen V1500B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology DS1525+ là NAS 5 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "5 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 15 khay bằng DX525.",
+      "Kết nối mạng 2 x 2.5GbE RJ-45.",
+      "Có 1 khe nâng cấp mạng Gen3 x2 để gắn mô-đun mạng 10GbE.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 230 x 223 mm, nặng 2,67 kg, nguồn 120 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng có dữ liệu tăng đều hằng năm, cần năm khay ban đầu, mở rộng đến 15 khay và có đường nâng cấp mạng 10GbE.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0035",
+   "model": "DS1825+",
+   "official_url": "https://www.synology.com/en-global/products/DS1825+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 18 khay với DX525 × 2",
+    "drive_bays": "8",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 2.5GbE RJ-45",
+    "power_supply": "250 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS1825%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS1825%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS1825%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 8 khay Synology DS1825+: CPU AMD Ryzen V1500B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology DS1825+ là NAS 8 khay thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 18 khay bằng DX525.",
+      "Kết nối mạng 2 x 2.5GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 343 x 243 mm, nặng 6 kg, nguồn 250 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với công ty thiết kế, xây dựng và truyền thông có khối lượng tệp lớn, cần tám khay ổ trong một máy để bàn và khe PCIe gắn card 10GbE hoặc 25GbE.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0036",
+   "model": "DS2422+",
+   "official_url": "https://www.synology.com/en-global/products/DS2422+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch); mở rộng tối đa 24 khay với DX1222 × 1",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45",
+    "power_supply": "550 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS2422%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS2422%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS2422%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 12 khay để bàn Synology DS2422+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 4 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology DS2422+ là NAS 12 khay để bàn thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch), mở rộng đến 24 khay bằng DX1222.",
+      "Kết nối mạng 4 x 1GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 270 x 300 x 340 mm, nặng 9,5 kg, nguồn 550 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp cần dung lượng rất lớn nhưng chưa có tủ rack, dùng làm kho sao lưu tập trung hoặc lưu hình camera dài ngày.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0037",
+   "model": "DS1823xs+",
+   "official_url": "https://www.synology.com/en-global/products/DS1823xs+",
+   "specs": {
+    "cpu": "AMD Ryzen V1780B, 4 nhân, 3,35 GHz, tăng tốc 3,6 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 18 khay với DX517 × 2",
+    "drive_bays": "8",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "250 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS1823xs%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS1823xs%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS1823xs%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 8 khay hiệu năng cao Synology DS1823xs+: CPU AMD Ryzen V1780B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 1GbE RJ-45, 1 x 10GbE RJ-45.",
+   "full_description": [
+    "Synology DS1823xs+ là NAS 8 khay hiệu năng cao thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1780B 4 nhân, xung nhịp 3,35 GHz, tăng tốc 3,6 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 18 khay bằng DX517.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 75 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 166 x 343 x 243 mm, nặng 6,2 kg, nguồn 250 W.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với nhóm dựng phim, thiết kế và doanh nghiệp vừa cần cổng 10GbE có sẵn, bộ nhớ ECC và bảo hành 5 năm.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0038",
+   "model": "DS3622xs+",
+   "official_url": "https://www.synology.com/en-global/products/DS3622xs+",
+   "specs": {
+    "cpu": "Intel Xeon D-1531, 6 nhân, 2,2 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC SODIMM, 4 khe",
+    "max_memory_gb": "48",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch); mở rộng tối đa 36 khay với DX1222 × 2",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=DS3622xs%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=DS3622xs%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=DS3622xs%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS 12 khay hiệu năng cao Synology DS3622xs+: CPU Intel Xeon D-1531 6 nhân, RAM 16 GB (tối đa 48 GB), 2 x 1GbE RJ-45, 2 x 10GbE RJ-45.",
+   "full_description": [
+    "Synology DS3622xs+ là NAS 12 khay hiệu năng cao thuộc dòng DiskStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1531 6 nhân, xung nhịp 2,2 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC SODIMM, nâng cấp tối đa 48 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch), mở rộng đến 36 khay bằng DX1222.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 90 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 270 x 300 x 340 mm, nặng 9,8 kg, nguồn 550 W.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp chạy lưu trữ cho máy chủ ảo, dựng phim hoặc sao lưu tập trung, cần hai cổng 10GbE mà vẫn đặt được ngoài phòng máy chủ.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0039",
+   "model": "RS422+",
+   "official_url": "https://www.synology.com/en-global/products/RS422+",
+   "specs": {
+    "cpu": "AMD Ryzen R1600, 2 nhân, 2,6 GHz, tăng tốc 3,1 GHz",
+    "cpu_sockets": "1",
+    "memory": "2 GB DDR4 ECC",
+    "storage_bays": "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch)",
+    "drive_bays": "4",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45",
+    "power_supply": "100 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS422%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS422%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS422%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 4 khay Synology RS422+: CPU AMD Ryzen R1600 2 nhân, RAM 2 GB, 2 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology RS422+ là NAS rack 4 khay thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen R1600 2 nhân, xung nhịp 2,6 GHz, tăng tốc 3,1 GHz.",
+      "Bộ nhớ 2 GB DDR4 ECC.",
+      "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch).",
+      "Kết nối mạng 2 x 1GbE RJ-45.",
+      "Có 1 khe nâng cấp mạng Gen3 x2 để gắn mô-đun mạng 10GbE.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 44 x 478 x 327,5 mm, nặng 4,38 kg, nguồn 100 W, dạng rack 1U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với tủ rack nhỏ hoặc tủ treo tường có chiều sâu hạn chế ở chi nhánh, cửa hàng và phòng kỹ thuật tòa nhà.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0040",
+   "model": "RS826+",
+   "official_url": "https://www.synology.com/en-global/products/RS826+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 8 khay với RX426 × 1",
+    "drive_bays": "4",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45",
+    "power_supply": "150 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS826%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS826%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS826%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 4 khay Synology RS826+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 4 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology RS826+ là NAS rack 4 khay thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 8 khay bằng RX426.",
+      "Kết nối mạng 4 x 1GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 44 x 480 x 492,6 mm, nặng 6,4 kg, nguồn 150 W, dạng rack 1U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với phòng máy của doanh nghiệp nhỏ cần NAS 1U tiết kiệm không gian rack, mở rộng dung lượng bằng khối RX426 khi cần.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0041",
+   "model": "RS826RP+",
+   "official_url": "https://www.synology.com/en-global/products/RS826+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 8 khay với RX426 × 1",
+    "drive_bays": "4",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45",
+    "power_supply": "150 W, nguồn dự phòng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS826RP%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS826RP%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS826RP%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 4 khay nguồn dự phòng Synology RS826RP+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 4 x 1GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS826RP+ là NAS rack 4 khay nguồn dự phòng thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 8 khay bằng RX426.",
+      "Kết nối mạng 4 x 1GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 44 x 480 x 518,6 mm, nặng 8,0 kg, nguồn 150 W, nguồn dự phòng, dạng rack 1U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với phòng máy cần NAS 1U hoạt động liên tục, hai nguồn dự phòng giúp hệ thống không dừng khi một bộ nguồn hỏng.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0042",
+   "model": "RS1226+",
+   "official_url": "https://www.synology.com/en-global/products/RS1226+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 12 khay với RX426 × 1",
+    "drive_bays": "8",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 2.5GbE RJ-45",
+    "power_supply": "250 W",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS1226%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS1226%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS1226%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 8 khay Synology RS1226+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 2 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology RS1226+ là NAS rack 8 khay thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 12 khay bằng RX426.",
+      "Kết nối mạng 2 x 2.5GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 306,6 mm, nặng 6,8 kg, nguồn 250 W, dạng rack 2U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với tủ rack nông cần tám khay ổ trong 2U, dùng cho máy chủ tệp, sao lưu và giám sát hình ảnh.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0043",
+   "model": "RS1226RP+",
+   "official_url": "https://www.synology.com/en-global/products/RS1226+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 12 khay với RX426 × 1",
+    "drive_bays": "8",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 2.5GbE RJ-45",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS1226RP%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS1226RP%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS1226RP%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 8 khay nguồn dự phòng Synology RS1226RP+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 2 x 2.5GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS1226RP+ là NAS rack 8 khay nguồn dự phòng thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "8 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 12 khay bằng RX426.",
+      "Kết nối mạng 2 x 2.5GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88,3 x 481,9 x 398,4 mm, nặng 8,9 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống lưu trữ 2U cần chạy liên tục, có hai nguồn dự phòng và khe PCIe để nâng cấp card mạng tốc độ cao.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0044",
+   "model": "RS1221RP+",
+   "official_url": "https://www.synology.com/en-global/products/RS1221+",
+   "specs": {
+    "cpu": "AMD Ryzen V1500B, 4 nhân, 2,2 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 ECC SODIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "8 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch); mở rộng tối đa 12 khay với RX418 × 1",
+    "drive_bays": "8",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45",
+    "power_supply": "350 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS1221RP%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS1221RP%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS1221RP%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 8 khay nguồn dự phòng Synology RS1221RP+: CPU AMD Ryzen V1500B 4 nhân, RAM 4 GB (tối đa 32 GB), 4 x 1GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS1221RP+ là NAS rack 8 khay nguồn dự phòng thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1500B 4 nhân, xung nhịp 2,2 GHz.",
+      "Bộ nhớ 4 GB DDR4 ECC SODIMM, nâng cấp tối đa 32 GB.",
+      "8 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch), mở rộng đến 12 khay bằng RX418.",
+      "Kết nối mạng 4 x 1GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 407,5 mm, nặng 8,4 kg, nguồn 350 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với phòng máy cần NAS 2U tám khay có bốn cổng gigabit gộp băng thông và hai nguồn dự phòng.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0045",
+   "model": "RS2423+",
+   "official_url": "https://www.synology.com/en-global/products/RS2423+",
+   "specs": {
+    "cpu": "AMD Ryzen V1780B, 4 nhân, 3,35 GHz, tăng tốc 3,6 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC UDIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 24 khay với RX1223RP × 1",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45",
+    "power_supply": "500 W",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS2423%2B&type=img&sort=3",
+    "https://www.synology.com/api/products/getPhoto?product=RS2423%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS2423%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 12 khay Synology RS2423+: CPU AMD Ryzen V1780B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 1GbE RJ-45, 1 x 10GbE RJ-45.",
+   "full_description": [
+    "Synology RS2423+ là NAS rack 12 khay thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1780B 4 nhân, xung nhịp 3,35 GHz, tăng tốc 3,6 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 32 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 24 khay bằng RX1223RP.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 75 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 552 mm, nặng 11,5 kg, nguồn 500 W, dạng rack 2U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp cần kho sao lưu và lưu trữ tệp dung lượng lớn trong 2U, có sẵn một cổng 10GbE.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0046",
+   "model": "RS2423RP+II",
+   "official_url": "https://www.synology.com/en-global/products/RS2423+",
+   "specs": {
+    "cpu": "AMD Ryzen V1780B, 4 nhân, 3,35 GHz, tăng tốc 3,6 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC UDIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 24 khay với RX1223RP × 1",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS2423RP%2BII&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS2423RP%2BII&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS2423RP%2BII&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 12 khay nguồn dự phòng Synology RS2423RP+II: CPU AMD Ryzen V1780B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 1GbE RJ-45, 1 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS2423RP+II là NAS rack 12 khay nguồn dự phòng thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1780B 4 nhân, xung nhịp 3,35 GHz, tăng tốc 3,6 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 32 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 24 khay bằng RX1223RP.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 75 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 578 mm, nặng 11,9 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với kho sao lưu tập trung và lưu hình camera cần 12 khay ổ, cổng 10GbE và hai nguồn dự phòng để chạy liên tục.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0047",
+   "model": "RS2825RP+",
+   "official_url": "https://www.synology.com/en-global/products/RS2825RP+",
+   "specs": {
+    "cpu": "AMD Ryzen V1780B, 4 nhân, 3,35 GHz, tăng tốc 3,6 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC UDIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "16 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 28 khay với RX1225RP × 1",
+    "drive_bays": "16",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45",
+    "power_supply": "550 W, nguồn dự phòng"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS2825RP%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS2825RP%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS2825RP%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 16 khay nguồn dự phòng Synology RS2825RP+: CPU AMD Ryzen V1780B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 1GbE RJ-45, 1 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS2825RP+ là NAS rack 16 khay nguồn dự phòng thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1780B 4 nhân, xung nhịp 3,35 GHz, tăng tốc 3,6 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 32 GB.",
+      "16 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 28 khay bằng RX1225RP.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 90 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 132,3 x 482 x 656,5 mm, nặng 17,3 kg, nguồn 550 W, nguồn dự phòng, dạng rack 3U.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp vừa cần nhiều dung lượng thô trong một khung 3U cho sao lưu, lưu trữ dài hạn và camera số lượng lớn.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0048",
+   "model": "RS1626xs+",
+   "official_url": "https://www.synology.com/en-global/products/RS1626xs+",
+   "specs": {
+    "cpu": "Intel Xeon D-1726, 6 nhân, 2,9 GHz, tăng tốc 3,5 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC RDIMM, 4 khe",
+    "max_memory_gb": "64",
+    "storage_bays": "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280; mở rộng tối đa 16 khay với RX1225RP × 1",
+    "drive_bays": "4",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "250 W, nguồn dự phòng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS1626xs%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS1626xs%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS1626xs%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 4 khay hiệu năng cao Synology RS1626xs+: CPU Intel Xeon D-1726 6 nhân, RAM 16 GB, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS1626xs+ là NAS rack 4 khay hiệu năng cao thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1726 6 nhân, xung nhịp 2,9 GHz, tăng tốc 3,5 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC RDIMM, nâng cấp tối đa 64 GB.",
+      "4 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 2 khe SSD NVMe M.2 2280, mở rộng đến 16 khay bằng RX1225RP.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 1 khe PCIe Gen4 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 75 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 44 x 481,9 x 668,5 mm, nặng 9,5 kg, nguồn 250 W, nguồn dự phòng, dạng rack 1U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với chi nhánh hoặc phòng máy nhỏ cần NAS 1U chạy vi xử lý Xeon, hai cổng 10GbE và có thể mở rộng lên 16 khay.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0049",
+   "model": "RS3618xs",
+   "official_url": "https://www.synology.com/en-global/products/RS3618xs",
+   "specs": {
+    "cpu": "Intel Xeon D-1521, 4 nhân, 2,4 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC UDIMM, 4 khe",
+    "max_memory_gb": "64",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch); mở rộng tối đa 36 khay với RX1217 × 2",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45",
+    "power_supply": "500 W",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS3618xs&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS3618xs&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS3618xs&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 12 khay Synology RS3618xs: CPU Intel Xeon D-1521 4 nhân, RAM 8 GB (tối đa 64 GB), 4 x 1GbE RJ-45.",
+   "full_description": [
+    "Synology RS3618xs là NAS rack 12 khay thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1521 4 nhân, xung nhịp 2,4 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 64 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc HDD/SSD 2.5 inch), mở rộng đến 36 khay bằng RX1217.",
+      "Kết nối mạng 4 x 1GbE RJ-45.",
+      "Có 2 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 75 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 14,5 kg, nguồn 500 W, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp đang vận hành hệ Synology dòng xs cần thêm kho lưu trữ 12 khay với hai khe PCIe để gắn card mạng 10GbE hoặc 25GbE.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0050",
+   "model": "RS3626xs",
+   "official_url": "https://www.synology.com/en-global/products/RS3626xs",
+   "specs": {
+    "cpu": "Intel Xeon D-1726, 6 nhân, 2,9 GHz, tăng tốc 3,5 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC UDIMM, 6 khe",
+    "max_memory_gb": "48",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 36 khay với RX1225RP × 2",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS3626xs&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS3626xs&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS3626xs&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 12 khay hiệu năng cao Synology RS3626xs: CPU Intel Xeon D-1726 6 nhân, RAM 8 GB (tối đa 48 GB), 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS3626xs là NAS rack 12 khay hiệu năng cao thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1726 6 nhân, xung nhịp 2,9 GHz, tăng tốc 3,5 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 48 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 36 khay bằng RX1225RP.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen4 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 90 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 14,5 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp vừa cần lưu trữ dùng chung cho máy chủ ảo, máy chủ tệp và sao lưu, sẵn hai cổng 10GbE và nguồn dự phòng.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0051",
+   "model": "RS4826xs+",
+   "official_url": "https://www.synology.com/en-global/products/RS4826xs+",
+   "specs": {
+    "cpu": "Intel Xeon D-1739, 8 nhân, 3,0 GHz, tăng tốc 3,5 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC RDIMM, 6 khe",
+    "max_memory_gb": "96",
+    "storage_bays": "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 48 khay với RX1225RP × 3",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS4826xs%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS4826xs%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS4826xs%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 12 khay hiệu năng cao Synology RS4826xs+: CPU Intel Xeon D-1739 8 nhân, RAM 16 GB, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS4826xs+ là NAS rack 12 khay hiệu năng cao thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1739 8 nhân, xung nhịp 3,0 GHz, tăng tốc 3,5 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC RDIMM, nâng cấp tối đa 96 GB.",
+      "12 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 48 khay bằng RX1225RP.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen4 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 125 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 14,5 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống vài trăm người dùng cần kho lưu trữ mở rộng đến 48 khay cho máy chủ ảo, cơ sở dữ liệu và sao lưu tập trung.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0052",
+   "model": "RS6426xs+",
+   "official_url": "https://www.synology.com/en-global/products/RS6426xs+",
+   "specs": {
+    "cpu": "Intel Xeon D-1739, 8 nhân, 3,0 GHz, tăng tốc 3,5 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC RDIMM, 6 khe",
+    "max_memory_gb": "96",
+    "storage_bays": "16 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 64 khay với RX1225RP × 4",
+    "drive_bays": "16",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS6426xs%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS6426xs%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS6426xs%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 16 khay hiệu năng cao Synology RS6426xs+: CPU Intel Xeon D-1739 8 nhân, RAM 16 GB, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS6426xs+ là NAS rack 16 khay hiệu năng cao thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1739 8 nhân, xung nhịp 3,0 GHz, tăng tốc 3,5 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC RDIMM, nâng cấp tối đa 96 GB.",
+      "16 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 64 khay bằng RX1225RP.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen4 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 285 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 132,3 x 482 x 656,5 mm, nặng 17,9 kg, nguồn 550 W, nguồn dự phòng, dạng rack 3U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp cần mật độ ổ cao trong 3U và khả năng mở rộng đến 64 khay cho dữ liệu dự án, sao lưu và lưu trữ dài hạn.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0053",
+   "model": "RS11626xs+",
+   "official_url": "https://www.synology.com/en-global/products/RS11626xs+",
+   "specs": {
+    "cpu": "AMD EPYC 7303, 16 nhân, 2,4 GHz, tăng tốc 3,4 GHz",
+    "cpu_sockets": "1",
+    "memory": "64 GB DDR4 ECC RDIMM, 16 khe",
+    "max_memory_gb": "1024",
+    "storage_bays": "16 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 4 khay SSD SATA 2.5 inch; mở rộng tối đa 116 khay với RX1222sas × 8",
+    "drive_bays": "16",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "800 W, nguồn dự phòng"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=RS11626xs%2B&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=RS11626xs%2B&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=RS11626xs%2B&type=img&sort=4"
+   ],
+   "short_description": "NAS rack 16 khay cao cấp Synology RS11626xs+: CPU AMD EPYC 7303 16 nhân, RAM 64 GB (tối đa 1024 GB), 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology RS11626xs+ là NAS rack 16 khay cao cấp thuộc dòng RackStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD EPYC 7303 16 nhân, xung nhịp 2,4 GHz, tăng tốc 3,4 GHz.",
+      "Bộ nhớ 64 GB DDR4 ECC RDIMM, nâng cấp tối đa 1024 GB.",
+      "16 khay ổ SATA (HDD 3.5 inch hoặc SSD 2.5 inch), 4 khay SSD SATA 2.5 inch, mở rộng đến 116 khay bằng RX1222sas.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen4 x16 (đường truyền x16) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 450 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 132,3 x 482 x 724 mm, nặng 19,68 kg, nguồn 800 W, nguồn dự phòng, dạng rack 3U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với trung tâm dữ liệu doanh nghiệp cần dung lượng cấp petabyte, mở rộng đến 116 khay và phục vụ đồng thời lượng lớn kết nối.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0054",
+   "model": "FS200T",
+   "official_url": "https://www.synology.com/en-global/products/FS200T",
+   "specs": {
+    "cpu": "Intel Celeron J4125, 4 nhân, 2,0 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "4 GB DDR4 non-ECC, 2 khe",
+    "max_memory_gb": "8",
+    "storage_bays": "6 khay SSD SATA 2.5 inch",
+    "drive_bays": "6",
+    "raid_controller": "RAID phần mềm trên DSM: SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45",
+    "power_supply": "65 W",
+    "form_factor": "Desktop"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=FS200T&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=FS200T&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=FS200T&type=img&sort=4"
+   ],
+   "short_description": "NAS toàn SSD 6 khay để bàn Synology FS200T: CPU Intel Celeron J4125 4 nhân, RAM 4 GB (tối đa 8 GB), 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+   "full_description": [
+    "Synology FS200T là NAS toàn SSD 6 khay để bàn thuộc dòng FlashStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Celeron J4125 4 nhân, xung nhịp 2,0 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 4 GB DDR4 non-ECC, nâng cấp tối đa 8 GB.",
+      "6 khay SSD SATA 2.5 inch.",
+      "Kết nối mạng 1 x 1GbE RJ-45, 1 x 2.5GbE RJ-45.",
+      "Hỗ trợ SHR, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 40 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 121 x 151 x 175 mm, nặng 1,4 kg, nguồn 65 W.",
+      "Bảo hành phần cứng 3 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng, phòng dựng phim cần NAS nhỏ gọn, chạy êm và truy cập tệp nhanh nhờ dùng hoàn toàn ổ SSD 2.5 inch.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0055",
+   "model": "FS2500",
+   "official_url": "https://www.synology.com/en-global/products/FS2500",
+   "specs": {
+    "cpu": "AMD Ryzen V1780B, 4 nhân, 3,35 GHz, tăng tốc 3,6 GHz",
+    "cpu_sockets": "1",
+    "memory": "8 GB DDR4 ECC UDIMM, 2 khe",
+    "max_memory_gb": "32",
+    "storage_bays": "12 khay SSD SATA 2.5 inch",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 2 x 10GbE RJ-45",
+    "power_supply": "350 W, nguồn dự phòng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=FS2500&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=FS2500&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=FS2500&type=img&sort=4"
+   ],
+   "short_description": "NAS toàn SSD 12 khay Synology FS2500: CPU AMD Ryzen V1780B 4 nhân, RAM 8 GB (tối đa 32 GB), 2 x 1GbE RJ-45, 2 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology FS2500 là NAS toàn SSD 12 khay thuộc dòng FlashStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD Ryzen V1780B 4 nhân, xung nhịp 3,35 GHz, tăng tốc 3,6 GHz.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 32 GB.",
+      "12 khay SSD SATA 2.5 inch.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 2 x 10GbE RJ-45.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x4) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 100 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 44 x 481,9 x 555,9 mm, nặng 8,3 kg, nguồn 350 W, nguồn dự phòng, dạng rack 1U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống máy ảo và cơ sở dữ liệu cần độ trễ thấp trong khung 1U, có hai cổng 10GbE và nguồn dự phòng.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0056",
+   "model": "FS3410",
+   "official_url": "https://www.synology.com/en-global/products/FS3410",
+   "specs": {
+    "cpu": "Intel Xeon D-1541, 8 nhân, 2,1 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC RDIMM, 4 khe",
+    "max_memory_gb": "128",
+    "storage_bays": "24 khay SSD SATA 2.5 inch",
+    "drive_bays": "24",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=FS3410&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=FS3410&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=FS3410&type=img&sort=4"
+   ],
+   "short_description": "NAS toàn SSD 24 khay Synology FS3410: CPU Intel Xeon D-1541 8 nhân, RAM 16 GB (tối đa 128 GB), 4 x 1GbE RJ-45, 2 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology FS3410 là NAS toàn SSD 24 khay thuộc dòng FlashStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1541 8 nhân, xung nhịp 2,1 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC RDIMM, nâng cấp tối đa 128 GB.",
+      "24 khay SSD SATA 2.5 inch.",
+      "Kết nối mạng 4 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 200 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 15,0 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hạ tầng ảo hóa, máy trạm ảo và cơ sở dữ liệu cần 24 khay SSD trong 2U cùng khả năng gắn thêm card mạng.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0057",
+   "model": "FS3420",
+   "official_url": "https://www.synology.com/en-global/products/FS3420",
+   "specs": {
+    "cpu": "Intel Xeon D-1739, 8 nhân, 3,0 GHz, tăng tốc 3,5 GHz",
+    "cpu_sockets": "1",
+    "memory": "32 GB DDR4 ECC RDIMM, 6 khe",
+    "max_memory_gb": "192",
+    "storage_bays": "24 khay SSD SATA 2.5 inch",
+    "drive_bays": "24",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=FS3420&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=FS3420&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=FS3420&type=img&sort=4"
+   ],
+   "short_description": "NAS toàn SSD 24 khay Synology FS3420: CPU Intel Xeon D-1739 8 nhân, RAM 32 GB (tối đa 192 GB), 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology FS3420 là NAS toàn SSD 24 khay thuộc dòng FlashStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1739 8 nhân, xung nhịp 3,0 GHz, tăng tốc 3,5 GHz.",
+      "Bộ nhớ 32 GB DDR4 ECC RDIMM, nâng cấp tối đa 192 GB.",
+      "24 khay SSD SATA 2.5 inch.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen4 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 285 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 15,0 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp nâng cấp lưu trữ cho máy ảo và cơ sở dữ liệu lên nền Xeon D thế hệ mới, khe PCIe Gen4 cho card mạng 25GbE.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0058",
+   "model": "FS6400",
+   "official_url": "https://www.synology.com/en-global/products/FS6400",
+   "specs": {
+    "cpu": "Intel Xeon Silver 4110, 8 nhân, 2,1 GHz, tăng tốc 3,0 GHz",
+    "cpu_sockets": "2",
+    "memory": "32 GB DDR4 ECC RDIMM, 16 khe",
+    "max_memory_gb": "512",
+    "storage_bays": "24 khay 2.5 inch (HDD/SSD SAS hoặc SSD SATA); mở rộng tối đa 72 khay với FX2421 × 2",
+    "drive_bays": "24",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 2 x 10GbE RJ-45",
+    "power_supply": "800 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=FS6400&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=FS6400&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=FS6400&type=img&sort=4"
+   ],
+   "short_description": "NAS toàn SSD 24 khay hai CPU Synology FS6400: CPU Intel Xeon Silver 4110 8 nhân, RAM 32 GB (tối đa 512 GB), 2 x 1GbE RJ-45, 2 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology FS6400 là NAS toàn SSD 24 khay hai CPU thuộc dòng FlashStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon Silver 4110 8 nhân, xung nhịp 2,1 GHz, tăng tốc 3,0 GHz, gắn hai vi xử lý.",
+      "Bộ nhớ 32 GB DDR4 ECC RDIMM, nâng cấp tối đa 512 GB.",
+      "24 khay 2.5 inch (HDD/SSD SAS hoặc SSD SATA), mở rộng đến 72 khay bằng FX2421.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 2 x 10GbE RJ-45.",
+      "Có 2 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 520 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 17,26 kg, nguồn 800 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với môi trường nhiều máy ảo, nhiều người dùng cần hai vi xử lý Xeon, ổ SAS hoặc SATA và mở rộng đến 72 khay.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0059",
+   "model": "FS6420",
+   "official_url": "https://www.synology.com/en-global/products/FS6420",
+   "specs": {
+    "cpu": "AMD EPYC 7303, 16 nhân, 2,4 GHz, tăng tốc 3,4 GHz",
+    "cpu_sockets": "1",
+    "memory": "64 GB DDR4 ECC RDIMM, 16 khe",
+    "max_memory_gb": "1024",
+    "storage_bays": "24 khay SSD SATA 2.5 inch",
+    "drive_bays": "24",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=FS6420&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=FS6420&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=FS6420&type=img&sort=4"
+   ],
+   "short_description": "NAS toàn SSD 24 khay cao cấp Synology FS6420: CPU AMD EPYC 7303 16 nhân, RAM 64 GB (tối đa 1024 GB), 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng, nguồn dự phòng.",
+   "full_description": [
+    "Synology FS6420 là NAS toàn SSD 24 khay cao cấp thuộc dòng FlashStation, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý AMD EPYC 7303 16 nhân, xung nhịp 2,4 GHz, tăng tốc 3,4 GHz.",
+      "Bộ nhớ 64 GB DDR4 ECC RDIMM, nâng cấp tối đa 1024 GB.",
+      "24 khay SSD SATA 2.5 inch.",
+      "Kết nối mạng 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen4 x16 (đường truyền x16) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 520 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 15,5 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cơ sở dữ liệu, máy trạm ảo và phân tích dữ liệu cần vi xử lý EPYC 16 nhân, bộ nhớ đến 1 TB và khe PCIe Gen4 x16.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0060",
+   "model": "HD6500",
+   "official_url": "https://www.synology.com/en-global/products/HD6500",
+   "specs": {
+    "cpu": "Intel Xeon Silver 4210R, 10 nhân, 2,4 GHz, tăng tốc 3,2 GHz",
+    "cpu_sockets": "2",
+    "memory": "64 GB DDR4 ECC RDIMM, 16 khe",
+    "max_memory_gb": "512",
+    "storage_bays": "60 khay ổ (HDD SAS 3.5 inch hoặc SSD SATA 2.5 inch); mở rộng tối đa 300 khay với RX6025sas × 4",
+    "drive_bays": "60",
+    "raid_controller": "RAID phần mềm trên DSM: Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "1600 W, nguồn dự phòng",
+    "form_factor": "4U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=HD6500&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=HD6500&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=HD6500&type=img&sort=4"
+   ],
+   "short_description": "NAS mật độ cao 60 khay Synology HD6500: CPU Intel Xeon Silver 4210R 10 nhân, RAM 64 GB (tối đa 512 GB), 2 x 1GbE RJ-45, 2 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology HD6500 là NAS mật độ cao 60 khay, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon Silver 4210R 10 nhân, xung nhịp 2,4 GHz, tăng tốc 3,2 GHz, gắn hai vi xử lý.",
+      "Bộ nhớ 64 GB DDR4 ECC RDIMM, nâng cấp tối đa 512 GB.",
+      "60 khay ổ (HDD SAS 3.5 inch hoặc SSD SATA 2.5 inch), mở rộng đến 300 khay bằng RX6025sas.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen3 x16 (đường truyền x16) và 2 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 600 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 176 x 482 x 1020 mm, nặng 37,9 kg, nguồn 1600 W, nguồn dự phòng, dạng rack 4U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với kho lưu trữ dài hạn, sao lưu quy mô lớn và lưu hình camera hàng trăm kênh, đạt dung lượng cấp petabyte trong khung 4U.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0061",
+   "model": "SA3400D",
+   "official_url": "https://www.synology.com/en-global/products/SA3400D",
+   "specs": {
+    "cpu": "Intel Xeon D-1541, 8 nhân, 2,1 GHz, tăng tốc 2,7 GHz trên mỗi bộ điều khiển",
+    "memory": "8 GB DDR4 ECC UDIMM, 4 khe trên mỗi bộ điều khiển",
+    "storage_bays": "12 khay cho HDD SAS hai cổng 3.5 inch hoặc SSD SAS hai cổng 2.5 inch; mở rộng tối đa 36 khay với RXD1219sas × 2",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45 trên mỗi bộ điều khiển",
+    "power_supply": "500 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=SA3400D&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=SA3400D&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=SA3400D&type=img&sort=4"
+   ],
+   "short_description": "NAS hai bộ điều khiển 12 khay Synology SA3400D: CPU Intel Xeon D-1541 8 nhân, RAM 8 GB, 2 x 1GbE RJ-45, 1 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology SA3400D là NAS hai bộ điều khiển 12 khay, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1541 8 nhân, xung nhịp 2,1 GHz, tăng tốc 2,7 GHz, mỗi bộ điều khiển một vi xử lý.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 64 GB trên mỗi bộ điều khiển.",
+      "12 khay cho HDD SAS hai cổng 3.5 inch hoặc SSD SAS hai cổng 2.5 inch, mở rộng đến 36 khay bằng RXD1219sas.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45 trên mỗi bộ điều khiển.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 200 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 19,7 kg, nguồn 500 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống không được phép dừng, hai bộ điều khiển thay nhau hoạt động nên dịch vụ lưu trữ vẫn chạy khi một bộ gặp sự cố.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0062",
+   "model": "SA3410",
+   "official_url": "https://www.synology.com/en-global/products/SA3410",
+   "specs": {
+    "cpu": "Intel Xeon D-1541, 8 nhân, 2,1 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC RDIMM, 4 khe",
+    "max_memory_gb": "128",
+    "storage_bays": "12 khay ổ SAS/SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 96 khay với RX1222sas × 7",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=SA3410&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=SA3410&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=SA3410&type=img&sort=4"
+   ],
+   "short_description": "NAS doanh nghiệp 12 khay Synology SA3410: CPU Intel Xeon D-1541 8 nhân, RAM 16 GB (tối đa 128 GB), 4 x 1GbE RJ-45, 2 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology SA3410 là NAS doanh nghiệp 12 khay, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1541 8 nhân, xung nhịp 2,1 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC RDIMM, nâng cấp tối đa 128 GB.",
+      "12 khay ổ SAS/SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 96 khay bằng RX1222sas.",
+      "Kết nối mạng 4 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 200 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 14,5 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp cần ổ SAS độ bền cao và khả năng mở rộng đến 96 khay cho máy chủ tệp, sao lưu và lưu trữ dự án.",
+    "SatiGroup tư vấn chọn model NAS, loại ổ cứng và kiểu RAID theo dung lượng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu báo giá để nhận cấu hình phù hợp."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0063",
+   "model": "SA3610",
+   "official_url": "https://www.synology.com/en-global/products/SA3610",
+   "specs": {
+    "cpu": "Intel Xeon D-1567, 12 nhân, 2,1 GHz, tăng tốc 2,7 GHz",
+    "cpu_sockets": "1",
+    "memory": "16 GB DDR4 ECC RDIMM, 4 khe",
+    "max_memory_gb": "128",
+    "storage_bays": "12 khay ổ SAS/SATA (HDD 3.5 inch hoặc SSD 2.5 inch); mở rộng tối đa 96 khay với RX1222sas × 7",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "4 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng",
+    "power_supply": "550 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=SA3610&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=SA3610&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=SA3610&type=img&sort=4"
+   ],
+   "short_description": "NAS doanh nghiệp 12 khay Synology SA3610: CPU Intel Xeon D-1567 12 nhân, RAM 16 GB (tối đa 128 GB), 4 x 1GbE RJ-45, 2 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology SA3610 là NAS doanh nghiệp 12 khay, chạy hệ điều hành DSM với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1567 12 nhân, xung nhịp 2,1 GHz, tăng tốc 2,7 GHz.",
+      "Bộ nhớ 16 GB DDR4 ECC RDIMM, nâng cấp tối đa 128 GB.",
+      "12 khay ổ SAS/SATA (HDD 3.5 inch hoặc SSD 2.5 inch), mở rộng đến 96 khay bằng RX1222sas.",
+      "Kết nối mạng 4 x 1GbE RJ-45, 2 x 10GbE RJ-45, 1 cổng quản trị ngoài băng.",
+      "Có 2 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ RAID F1, Basic, JBOD, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Ghi hình đến 200 camera IP 1080p H.265 bằng Surveillance Station (giấy phép camera mua thêm theo số lượng).",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 14,5 kg, nguồn 550 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống nhiều người dùng đồng thời cần vi xử lý Xeon 12 nhân, ổ SAS và dung lượng mở rộng đến 96 khay.",
+    "SatiGroup hỗ trợ tính dung lượng, phân quyền người dùng và thiết lập sao lưu tự động khi bàn giao. Liên hệ để nhận báo giá kèm ổ cứng."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0064",
+   "model": "UC3200",
+   "official_url": "https://www.synology.com/en-global/products/UC3200",
+   "specs": {
+    "cpu": "Intel Xeon D-1521, 4 nhân, 2,4 GHz, tăng tốc 2,7 GHz trên mỗi bộ điều khiển",
+    "memory": "8 GB DDR4 ECC UDIMM, 4 khe trên mỗi bộ điều khiển",
+    "storage_bays": "12 khay cho HDD SAS hai cổng 3.5 inch hoặc SSD SAS hai cổng 2.5 inch; mở rộng tối đa 36 khay với RXD1219sas x 2",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: Basic, JBOD, RAID F1, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45 trên mỗi bộ điều khiển",
+    "power_supply": "500 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=UC3200&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=UC3200&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=UC3200&type=img&sort=4"
+   ],
+   "short_description": "Thiết bị SAN hai bộ điều khiển Synology UC3200: CPU Intel Xeon D-1521 4 nhân, RAM 8 GB, 2 x 1GbE RJ-45, 1 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology UC3200 là thiết bị SAN hai bộ điều khiển, chạy hệ điều hành DSM UC với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1521 4 nhân, xung nhịp 2,4 GHz, tăng tốc 2,7 GHz, mỗi bộ điều khiển một vi xử lý.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 64 GB trên mỗi bộ điều khiển.",
+      "12 khay cho HDD SAS hai cổng 3.5 inch hoặc SSD SAS hai cổng 2.5 inch, mở rộng đến 36 khay bằng RXD1219sas.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45 trên mỗi bộ điều khiển.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ Basic, JBOD, RAID F1, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Hệ điều hành DSM UC chuyên cho lưu trữ khối, tối đa 128 LUN.",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 19,7 kg, nguồn 500 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hạ tầng máy chủ ảo và cơ sở dữ liệu cần lưu trữ khối iSCSI (hoặc Fibre Channel khi gắn thêm card) hoạt động liên tục với hai bộ điều khiển song song.",
+    "Khi đặt hàng, SatiGroup kiểm tra ổ cứng tương thích, dựng RAID và chuyển dữ liệu từ hệ thống cũ sang. Gửi số lượng người dùng và dung lượng dự kiến để được báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0065",
+   "model": "UC3400",
+   "official_url": "https://www.synology.com/en-global/products/UC3400",
+   "specs": {
+    "cpu": "Intel Xeon D-1541, 8 nhân, 2,1 GHz, tăng tốc 2,7 GHz trên mỗi bộ điều khiển",
+    "memory": "8 GB DDR4 ECC UDIMM, 4 khe trên mỗi bộ điều khiển",
+    "storage_bays": "12 khay cho HDD SAS hai cổng 3.5 inch hoặc SSD SAS hai cổng 2.5 inch; mở rộng tối đa 36 khay với RXD1219sas x 2",
+    "drive_bays": "12",
+    "raid_controller": "RAID phần mềm trên DSM: Basic, JBOD, RAID F1, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10",
+    "network_interface": "2 x 1GbE RJ-45, 1 x 10GbE RJ-45 trên mỗi bộ điều khiển",
+    "power_supply": "500 W, nguồn dự phòng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://www.synology.com/api/products/getPhoto?product=UC3400&type=img&sort=2",
+    "https://www.synology.com/api/products/getPhoto?product=UC3400&type=img&sort=1",
+    "https://www.synology.com/api/products/getPhoto?product=UC3400&type=img&sort=4"
+   ],
+   "short_description": "Thiết bị SAN hai bộ điều khiển Synology UC3400: CPU Intel Xeon D-1541 8 nhân, RAM 8 GB, 2 x 1GbE RJ-45, 1 x 10GbE RJ-45, nguồn dự phòng.",
+   "full_description": [
+    "Synology UC3400 là thiết bị SAN hai bộ điều khiển, chạy hệ điều hành DSM UC với giao diện quản trị qua trình duyệt web.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý Intel Xeon D-1541 8 nhân, xung nhịp 2,1 GHz, tăng tốc 2,7 GHz, mỗi bộ điều khiển một vi xử lý.",
+      "Bộ nhớ 8 GB DDR4 ECC UDIMM, nâng cấp tối đa 64 GB trên mỗi bộ điều khiển.",
+      "12 khay cho HDD SAS hai cổng 3.5 inch hoặc SSD SAS hai cổng 2.5 inch, mở rộng đến 36 khay bằng RXD1219sas.",
+      "Kết nối mạng 2 x 1GbE RJ-45, 1 x 10GbE RJ-45 trên mỗi bộ điều khiển.",
+      "Có 1 khe PCIe Gen3 x8 (đường truyền x8) để gắn thêm card mở rộng.",
+      "Hỗ trợ Basic, JBOD, RAID F1, RAID 0, RAID 1, RAID 5, RAID 6, RAID 10.",
+      "Hệ điều hành DSM UC chuyên cho lưu trữ khối, tối đa 128 LUN.",
+      "Kích thước (cao x rộng x sâu) 88 x 482 x 724 mm, nặng 19,7 kg, nguồn 500 W, nguồn dự phòng, dạng rack 2U.",
+      "Bảo hành phần cứng 5 năm theo chính sách của Synology."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cụm VMware, Hyper-V và cơ sở dữ liệu cần lưu trữ khối hai bộ điều khiển với vi xử lý 8 nhân ở mỗi bộ.",
+    "SatiGroup khảo sát mạng, tủ rack và nguồn điện trước khi triển khai, sau đó bàn giao tài liệu vận hành. Liên hệ để nhận báo giá theo dự án."
+   ]
+  }
+ ]
+}

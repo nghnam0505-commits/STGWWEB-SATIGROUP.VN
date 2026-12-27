@@ -1,0 +1,1248 @@
+{
+ "products": [
+  {
+   "code": "SATI-SRV-0066",
+   "model": "PowerEdge R470",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r470-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x Intel Xeon 6, tối đa 144 nhân tiết kiệm điện (E-core) hoặc 86 nhân hiệu năng (P-core)",
+    "cpu_sockets": "1",
+    "memory": "16 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "4096",
+    "storage_bays": "Tối đa 16 x E3.S NVMe, hoặc 10 x 2.5 inch SAS/SATA/NVMe, thêm 2 x E3.S phía sau",
+    "drive_bays": "16",
+    "raid_controller": "PERC H365i, H965i; khởi động BOSS-N1",
+    "network_interface": "Tối đa 2 card OCP 3.0",
+    "power_supply": "800 W, 1100 W hoặc 1500 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/57352_may_chu_dell_poweredge_r470_42svrdr470_b4_1.jpg",
+    "https://anphat.com.vn/media/product/57352_may_chu_dell_poweredge_r470_42svrdr470_b4_3.jpg",
+    "https://anphat.com.vn/media/product/57352_may_chu_dell_poweredge_r470_42svrdr470_b4_2.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R470 một CPU Intel Xeon 6, RAM tối đa 4 TB, tối đa 16 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R470 là máy chủ rack 1U hỗ trợ một CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon 6, tối đa 144 nhân tiết kiệm điện (E-core) hoặc 86 nhân hiệu năng (P-core).",
+      "Bộ nhớ: 16 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 4 TB.",
+      "Khay ổ: tối đa 16 x E3.S NVMe, hoặc 10 x 2.5 inch SAS/SATA/NVMe, thêm 2 x E3.S phía sau.",
+      "Điều khiển lưu trữ: PERC H365i, H965i; khởi động BOSS-N1.",
+      "Mở rộng: 4 khe PCIe Gen5, tối đa 4 GPU 75 W.",
+      "Mạng: tối đa 2 card OCP 3.0.",
+      "Nguồn: 800 W, 1100 W hoặc 1500 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 816,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp muốn một máy chủ 1U một CPU chạy ảo hóa, web và dịch vụ nội bộ, tiết kiệm giấy phép phần mềm tính theo socket.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0067",
+   "model": "PowerEdge R570",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r570-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core",
+    "cpu_sockets": "1",
+    "memory": "16 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "4096",
+    "storage_bays": "Tối đa 12 x 3.5 inch, 24 x 2.5 inch hoặc 32 x E3.S, thêm 4 x E3.S phía sau",
+    "drive_bays": "32",
+    "raid_controller": "PERC H365i, H965i",
+    "network_interface": "Tối đa 2 card OCP 3.0",
+    "power_supply": "800 W, 1100 W hoặc 1500 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/55421_r570.jpg",
+    "https://anphat.com.vn/media/product/55421_r570_2.jpg",
+    "https://anphat.com.vn/media/product/55421_r570_3.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R570 một CPU Intel Xeon 6, RAM tối đa 4 TB, tối đa 12 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R570 là máy chủ rack 2U hỗ trợ một CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core.",
+      "Bộ nhớ: 16 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 4 TB.",
+      "Khay ổ: tối đa 12 x 3.5 inch, 24 x 2.5 inch hoặc 32 x E3.S, thêm 4 x E3.S phía sau.",
+      "Điều khiển lưu trữ: PERC H365i, H965i.",
+      "Mở rộng: tối đa 6 khe PCIe.",
+      "Mạng: tối đa 2 card OCP 3.0.",
+      "Nguồn: 800 W, 1100 W hoặc 1500 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 802,4 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống cần nhiều ổ đĩa trên một CPU như máy chủ tệp, sao lưu, camera và lưu trữ định nghĩa bằng phần mềm.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0068",
+   "model": "PowerEdge R670",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r670-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 20 x E3.S NVMe hoặc 10 x 2.5 inch, thêm 2 x E3.S phía sau",
+    "drive_bays": "20",
+    "raid_controller": "PERC H365i, H965i, H975i",
+    "network_interface": "Tối đa 2 card OCP 3.0",
+    "power_supply": "800 W, 1100 W hoặc 1500 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/57358_may_chu_dell_poweredge_r670_42svrdr670_a1_1.jpg",
+    "https://anphat.com.vn/media/product/57358_may_chu_dell_poweredge_r670_42svrdr670_a1_2.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R670 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 20 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R670 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU.",
+      "Bộ nhớ: 32 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 20 x E3.S NVMe hoặc 10 x 2.5 inch, thêm 2 x E3.S phía sau.",
+      "Điều khiển lưu trữ: PERC H365i, H965i, H975i.",
+      "Mở rộng: 3 khe PCIe Gen5, tối đa 3 GPU 75 W.",
+      "Mạng: tối đa 2 card OCP 3.0.",
+      "Nguồn: 800 W, 1100 W hoặc 1500 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 816,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cụm ảo hóa mật độ cao, máy trạm ảo và dịch vụ web cần nhiều nhân xử lý trong mỗi U rack.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0069",
+   "model": "PowerEdge R770",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r770-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 40 x E3.S NVMe hoặc 24 x 2.5 inch",
+    "drive_bays": "40",
+    "raid_controller": "PERC H365i, H965i, H975i",
+    "network_interface": "Tối đa 4 card OCP 3.0",
+    "power_supply": "800 W đến 3200 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/57360_may_chu_dell_poweredge_r770_42svrdr770_b1_1.jpg",
+    "https://anphat.com.vn/media/product/57360_may_chu_dell_poweredge_r770_42svrdr770_b1_2.jpg",
+    "https://anphat.com.vn/media/product/57360_may_chu_dell_poweredge_r770_42svrdr770_b1_3.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R770 hai CPU Intel Xeon 6, RAM tối đa 8 TB, tối đa 40 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R770 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon 6, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon 6, tối đa 144 nhân E-core hoặc 86 nhân P-core mỗi CPU.",
+      "Bộ nhớ: 32 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 40 x E3.S NVMe hoặc 24 x 2.5 inch.",
+      "Điều khiển lưu trữ: PERC H365i, H965i, H975i.",
+      "Mở rộng: 8 khe PCIe Gen5, tối đa 2 GPU 350 W hoặc 6 GPU 75 W.",
+      "Mạng: tối đa 4 card OCP 3.0.",
+      "Nguồn: 800 W đến 3200 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 802,4 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp hợp nhất nhiều máy chủ cũ về một nền tảng ảo hóa, cơ sở dữ liệu và phân tích dữ liệu.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0070",
+   "model": "PowerEdge R6715",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r6715-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9005, tối đa 160 nhân",
+    "cpu_sockets": "1",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 5200 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 20 x E3.S NVMe, 10 x 2.5 inch hoặc 4 x 3.5 inch, thêm 2 x E3.S phía sau",
+    "drive_bays": "20",
+    "raid_controller": "PERC H365i, H965i, H975i",
+    "network_interface": "Tối đa 2 card OCP 3.0",
+    "power_supply": "800 W, 1100 W hoặc 1500 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6715/media-gallery/16xe3-s-g5x4/dell-poweredge-r6715-16xe3-s-g5x4-gallery-1.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6715/media-gallery/16xe3-s-g5x4/dell-poweredge-r6715-16xe3-s-g5x4-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6715/media-gallery/16xe3-s-g5x4/dell-poweredge-r6715-16xe3-s-g5x4-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R6715 một CPU AMD EPYC 9005, RAM tối đa 6 TB, tối đa 20 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R6715 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9005, tối đa 160 nhân.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 5200 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 20 x E3.S NVMe, 10 x 2.5 inch hoặc 4 x 3.5 inch, thêm 2 x E3.S phía sau.",
+      "Điều khiển lưu trữ: PERC H365i, H965i, H975i.",
+      "Mở rộng: 3 khe PCIe Gen5, tối đa 3 GPU 75 W.",
+      "Mạng: tối đa 2 card OCP 3.0.",
+      "Nguồn: 800 W, 1100 W hoặc 1500 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 816,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống ảo hóa muốn thay máy hai CPU bằng một CPU nhiều nhân để giảm chi phí bản quyền và điện năng.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0071",
+   "model": "PowerEdge R7715",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r7715-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9005, tối đa 160 nhân",
+    "cpu_sockets": "1",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 5200 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 40 x E3.S NVMe, 24 x 2.5 inch hoặc 12 x 3.5 inch",
+    "drive_bays": "40",
+    "raid_controller": "PERC H365i, H965i, H975i; khởi động BOSS-N1",
+    "network_interface": "Tối đa 2 card OCP 3.0",
+    "power_supply": "800 W đến 3200 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7715/media-gallery/16x2-5/dell-poweredge-r7715-16x2-5-gallery-4.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7715/media-gallery/16x2-5/dell-poweredge-r7715-16x2-5-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7715/media-gallery/16x2-5/dell-poweredge-r7715-16x2-5-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R7715 một CPU AMD EPYC 9005, RAM tối đa 6 TB, tối đa 40 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R7715 là máy chủ rack 2U hỗ trợ một CPU AMD EPYC 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9005, tối đa 160 nhân.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 5200 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 40 x E3.S NVMe, 24 x 2.5 inch hoặc 12 x 3.5 inch.",
+      "Điều khiển lưu trữ: PERC H365i, H965i, H975i; khởi động BOSS-N1.",
+      "Mở rộng: 8 khe PCIe Gen5, tối đa 3 GPU 450 W hoặc 6 GPU 75 W.",
+      "Mạng: tối đa 2 card OCP 3.0.",
+      "Nguồn: 800 W đến 3200 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 802,4 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với bài toán suy luận AI, xử lý hình ảnh và lưu trữ NVMe cần nhiều khe PCIe nhưng chỉ dùng một CPU.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0072",
+   "model": "PowerEdge R6725",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r6725-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x AMD EPYC 9005, tối đa 192 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 20 x E3.S NVMe, 10 x 2.5 inch hoặc 4 x 3.5 inch, thêm 2 x E3.S phía sau",
+    "drive_bays": "20",
+    "raid_controller": "PERC H365i, H965i, H975i",
+    "network_interface": "Card mạng OCP 3.0 tùy chọn",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6725/media-gallery/8x2-5/dell-poweredge-r6725-8x2-5-gallery-1.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6725/media-gallery/8x2-5/dell-poweredge-r6725-8x2-5-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6725/media-gallery/8x2-5/dell-poweredge-r6725-8x2-5-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R6725 hai CPU AMD EPYC 9005, RAM tối đa 6 TB, tối đa 20 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R6725 là máy chủ rack 1U hỗ trợ tối đa hai CPU AMD EPYC 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x AMD EPYC 9005, tối đa 192 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 20 x E3.S NVMe, 10 x 2.5 inch hoặc 4 x 3.5 inch, thêm 2 x E3.S phía sau.",
+      "Điều khiển lưu trữ: PERC H365i, H965i, H975i.",
+      "Mở rộng: 3 khe PCIe Gen5, tối đa 3 GPU 75 W.",
+      "Mạng: card mạng OCP 3.0 tùy chọn.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với tính toán hiệu năng cao, mô phỏng và cụm ảo hóa cần đến 384 nhân trong một máy 1U.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0073",
+   "model": "PowerEdge R7725",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r7725-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x AMD EPYC 9005, tối đa 192 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 6400 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 40 x E3.S NVMe, 24 x 2.5 inch hoặc 12 x 3.5 inch",
+    "drive_bays": "40",
+    "raid_controller": "PERC H365i, H965i, H975i",
+    "network_interface": "Tối đa 2 card OCP 3.0",
+    "power_supply": "800 W đến 3200 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7725/media-gallery/24x2-5/dell-poweredge-r7725-24x2-5-gallery-4.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7725/media-gallery/24x2-5/dell-poweredge-r7725-24x2-5-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7725/media-gallery/24x2-5/dell-poweredge-r7725-24x2-5-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R7725 hai CPU AMD EPYC 9005, RAM tối đa 6 TB, tối đa 40 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R7725 là máy chủ rack 2U hỗ trợ tối đa hai CPU AMD EPYC 9005, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x AMD EPYC 9005, tối đa 192 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 6400 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 40 x E3.S NVMe, 24 x 2.5 inch hoặc 12 x 3.5 inch.",
+      "Điều khiển lưu trữ: PERC H365i, H965i, H975i.",
+      "Mở rộng: 8 khe PCIe Gen5, tối đa 2 GPU 450 W hoặc 6 GPU 75 W.",
+      "Mạng: tối đa 2 card OCP 3.0.",
+      "Nguồn: 800 W đến 3200 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC10, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 802,4 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với trung tâm dữ liệu chạy ảo hóa quy mô lớn, cơ sở dữ liệu và khối lượng việc cần cả nhiều nhân lẫn GPU.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0074",
+   "model": "PowerEdge R660",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r660-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable, tối đa 56 nhân (thế hệ 4) hoặc 64 nhân (thế hệ 5) mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR5 RDIMM ECC",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 16 x E3.S, thêm 2 x 2.5 inch phía sau",
+    "drive_bays": "16",
+    "raid_controller": "PERC H965i, H755, H755N, H355, HBA355i, S160; khởi động BOSS-N1",
+    "network_interface": "2 x 1GbE và 1 card OCP 3.0 tùy chọn",
+    "power_supply": "700 W đến 1800 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/56328_poweredge_r660.jpg",
+    "https://anphat.com.vn/media/product/56328_poweredge_r660_2.jpg",
+    "https://anphat.com.vn/media/product/56328_poweredge_r660_1.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R660 hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, RAM tối đa 8 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R660 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable, tối đa 56 nhân (thế hệ 4) hoặc 64 nhân (thế hệ 5) mỗi CPU.",
+      "Bộ nhớ: 32 khe DDR5 RDIMM ECC, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 16 x E3.S, thêm 2 x 2.5 inch phía sau.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H755N, H355, HBA355i, S160; khởi động BOSS-N1.",
+      "Mở rộng: tối đa 3 khe PCIe, hỗ trợ GPU 75 W một khe.",
+      "Mạng: 2 x 1GbE và 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 700 W đến 1800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 822,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cụm ảo hóa và cơ sở dữ liệu giao dịch cần hai CPU, bộ nhớ lớn nhưng chỉ chiếm 1U.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0075",
+   "model": "PowerEdge R860",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r860-spec-sheet.pdf",
+   "specs": {
+    "cpu": "4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU",
+    "cpu_sockets": "4",
+    "memory": "64 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "16384",
+    "storage_bays": "Tối đa 24 x 2.5 inch hoặc 8 x E3.S, thêm 2 x 2.5 inch hoặc 4 x E3.S phía sau",
+    "drive_bays": "24",
+    "raid_controller": "PERC H965i, H755, H355, HBA355i, S160",
+    "network_interface": "2 x 1GbE và 1 card OCP 3.0 tùy chọn",
+    "power_supply": "1100 W đến 2800 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r860/media-gallery/server-poweredge-r860-black-gallery-4.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r860/media-gallery/server-poweredge-r860-black-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r860/media-gallery/server-poweredge-r860-black-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R860 bốn CPU Intel Xeon Scalable thế hệ 4, RAM tối đa 16 TB, tối đa 24 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R860 là máy chủ rack 2U hỗ trợ tối đa bốn CPU Intel Xeon Scalable thế hệ 4, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU.",
+      "Bộ nhớ: 64 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 16 TB.",
+      "Khay ổ: tối đa 24 x 2.5 inch hoặc 8 x E3.S, thêm 2 x 2.5 inch hoặc 4 x E3.S phía sau.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H355, HBA355i, S160.",
+      "Mở rộng: tối đa 8 khe PCIe.",
+      "Mạng: 2 x 1GbE và 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 1100 W đến 2800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 883,2 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cơ sở dữ liệu lớn, SAP HANA và ảo hóa cần bốn CPU cùng bộ nhớ đến 16 TB trong khung 2U.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0076",
+   "model": "PowerEdge R960",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r960-spec-sheet.pdf",
+   "specs": {
+    "cpu": "4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU",
+    "cpu_sockets": "4",
+    "memory": "64 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "16384",
+    "storage_bays": "Tối đa 32 x 2.5 inch",
+    "drive_bays": "32",
+    "raid_controller": "PERC H965i, H755, H355",
+    "network_interface": "2 x 1GbE và 1 card OCP 3.0 tùy chọn",
+    "power_supply": "1100 W đến 2800 W, dự phòng nóng",
+    "form_factor": "4U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r960/media-gallery/server-poweredge-r960-black-gallery-05.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r960/media-gallery/server-poweredge-r960-black-gallery-04.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r960/media-gallery/server-poweredge-r960-black-gallery-02.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 4U Dell PowerEdge R960 bốn CPU Intel Xeon Scalable thế hệ 4, RAM tối đa 16 TB, tối đa 32 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R960 là máy chủ rack 4U hỗ trợ tối đa bốn CPU Intel Xeon Scalable thế hệ 4, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 4 x Intel Xeon Scalable thế hệ 4, tối đa 60 nhân mỗi CPU.",
+      "Bộ nhớ: 64 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 16 TB.",
+      "Khay ổ: tối đa 32 x 2.5 inch.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H355.",
+      "Mở rộng: 12 khe PCIe, tối đa 4 GPU 400 W.",
+      "Mạng: 2 x 1GbE và 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 1100 W đến 2800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 174,3 x 482 x 883,2 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống ERP, cơ sở dữ liệu trong bộ nhớ và ứng dụng trọng yếu cần bốn CPU kèm GPU công suất lớn.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0077",
+   "model": "PowerEdge R6615",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r6615-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9004, tối đa 128 nhân",
+    "cpu_sockets": "1",
+    "memory": "12 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 16 x E3.S NVMe, 10 x 2.5 inch hoặc 4 x 3.5 inch, thêm 2 khay phía sau",
+    "drive_bays": "16",
+    "raid_controller": "PERC H965i, H755, H755N, H355",
+    "network_interface": "2 x 1GbE và 1 card OCP 3.0 tùy chọn",
+    "power_supply": "700 W đến 1800 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6615/media-gallery/server-poweredge-r6615-black-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6615/media-gallery/server-poweredge-r6615-black-gallery-4.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R6615 một CPU AMD EPYC 9004, RAM tối đa 3 TB, tối đa 16 x E3.S NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R6615 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC 9004, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9004, tối đa 128 nhân.",
+      "Bộ nhớ: 12 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 16 x E3.S NVMe, 10 x 2.5 inch hoặc 4 x 3.5 inch, thêm 2 khay phía sau.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H755N, H355.",
+      "Mạng: 2 x 1GbE và 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 700 W đến 1800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 822,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với dịch vụ web, ảo hóa quy mô vừa và máy chủ biên cần nhiều nhân mà chỉ trả bản quyền cho một socket.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0078",
+   "model": "PowerEdge R7615",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r7615-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x AMD EPYC 9004, tối đa 128 nhân",
+    "cpu_sockets": "1",
+    "memory": "12 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "3072",
+    "storage_bays": "Tối đa 12 x 3.5 inch, 24 x 2.5 inch hoặc 32 x E3.S, thêm 4 khay phía sau",
+    "drive_bays": "32",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7615/media-gallery/server-poweredge-r7615-black-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7615/media-gallery/server-poweredge-r7615-black-gallery-4.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7615/media-gallery/server-poweredge-r7615-black-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R7615 một CPU AMD EPYC 9004, RAM tối đa 3 TB, tối đa 12 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R7615 là máy chủ rack 2U hỗ trợ một CPU AMD EPYC 9004, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC 9004, tối đa 128 nhân.",
+      "Bộ nhớ: 12 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 3 TB.",
+      "Khay ổ: tối đa 12 x 3.5 inch, 24 x 2.5 inch hoặc 32 x E3.S, thêm 4 khay phía sau.",
+      "Mở rộng: 4 khe PCIe Gen4 và 4 khe Gen5, tối đa 3 GPU 300 W hoặc 6 GPU 75 W.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với lưu trữ định nghĩa bằng phần mềm, phân tích dữ liệu và máy chủ GPU dùng một CPU.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0079",
+   "model": "PowerEdge R6625",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r6625-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x AMD EPYC 9004, tối đa 128 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 4 x 3.5 inch, thêm 2 x 2.5 inch phía sau",
+    "drive_bays": "10",
+    "raid_controller": "PERC H965i, H755, H755N, H355, HBA355i, S160; khởi động BOSS-N1",
+    "network_interface": "2 x 1GbE và 1 card OCP 3.0 tùy chọn",
+    "power_supply": "800 W đến 1800 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6625/media-gallery/server-poweredge-r6625-black-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r6625/media-gallery/server-poweredge-r6625-black-gallery-4.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R6625 hai CPU AMD EPYC 9004, RAM tối đa 6 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R6625 là máy chủ rack 1U hỗ trợ tối đa hai CPU AMD EPYC 9004, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x AMD EPYC 9004, tối đa 128 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 4 x 3.5 inch, thêm 2 x 2.5 inch phía sau.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H755N, H355, HBA355i, S160; khởi động BOSS-N1.",
+      "Mở rộng: tối đa 3 khe PCIe, 3 GPU 75 W.",
+      "Mạng: 2 x 1GbE và 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 800 W đến 1800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 822,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với tính toán mật độ cao, máy trạm ảo và cụm ảo hóa cần hai CPU EPYC trong 1U.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0080",
+   "model": "PowerEdge R7625",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-r7625-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x AMD EPYC 9004, tối đa 128 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "24 khe DDR5 RDIMM, tốc độ đến 4800 MT/s",
+    "max_memory_gb": "6144",
+    "storage_bays": "Tối đa 12 x 3.5 inch hoặc 24 x 2.5 inch, thêm 4 x 2.5 inch phía sau",
+    "drive_bays": "24",
+    "raid_controller": "PERC H965i, H755, H755N, H355",
+    "power_supply": "800 W đến 2800 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7625/media-gallery/server-poweredge-r7625-black-gallery-5.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7625/media-gallery/server-poweredge-r7625-black-gallery-4.psd?fmt=jpg&wid=1200",
+    "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-enterprise-products/enterprise-systems/poweredge/r7625/media-gallery/server-poweredge-r7625-black-gallery-2.psd?fmt=jpg&wid=1200"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R7625 hai CPU AMD EPYC 9004, RAM tối đa 6 TB, tối đa 12 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R7625 là máy chủ rack 2U hỗ trợ tối đa hai CPU AMD EPYC 9004, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x AMD EPYC 9004, tối đa 128 nhân mỗi CPU.",
+      "Bộ nhớ: 24 khe DDR5 RDIMM, tốc độ đến 4800 MT/s, dung lượng tối đa 6 TB.",
+      "Khay ổ: tối đa 12 x 3.5 inch hoặc 24 x 2.5 inch, thêm 4 x 2.5 inch phía sau.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H755N, H355.",
+      "Mở rộng: tối đa 8 khe PCIe, 2 GPU 300 W hoặc 6 GPU 75 W.",
+      "Nguồn: 800 W đến 2800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 772,1 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cơ sở dữ liệu, phân tích và ảo hóa cần nhiều ổ NVMe, nhiều nhân và khả năng gắn GPU.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0081",
+   "model": "PowerEdge T560",
+   "official_url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-t560-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable, tối đa 32 nhân (thế hệ 4) hoặc 28 nhân (thế hệ 5) mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "16 khe DDR5 RDIMM ECC",
+    "max_memory_gb": "1536",
+    "storage_bays": "Tối đa 12 x 3.5 inch hoặc 24 x 2.5 inch, có cấu hình kết hợp 8 ổ NVMe",
+    "drive_bays": "24",
+    "raid_controller": "PERC H965i, H755, H355",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "600 W đến 2800 W, dự phòng nóng",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://anphat.com.vn/media/product/57354_may_chu_dell_poweredge_t560_42svrdt560_02b_2.jpg",
+    "https://anphat.com.vn/media/product/57354_may_chu_dell_poweredge_t560_42svrdt560_02b_1.jpg",
+    "https://anphat.com.vn/media/product/57354_may_chu_dell_poweredge_t560_42svrdt560_02b_3.jpg"
+   ],
+   "short_description": "Máy chủ dạng tháp Dell PowerEdge T560 hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, RAM tối đa 1,5 TB, tối đa 12 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge T560 là máy chủ dạng tháp hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 4 hoặc 5, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable, tối đa 32 nhân (thế hệ 4) hoặc 28 nhân (thế hệ 5) mỗi CPU.",
+      "Bộ nhớ: 16 khe DDR5 RDIMM ECC, dung lượng tối đa 1,5 TB.",
+      "Khay ổ: tối đa 12 x 3.5 inch hoặc 24 x 2.5 inch, có cấu hình kết hợp 8 ổ NVMe.",
+      "Điều khiển lưu trữ: PERC H965i, H755, H355.",
+      "Mở rộng: 6 khe PCIe, tối đa 2 GPU 300 W hoặc 6 GPU 75 W.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 600 W đến 2800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 464 x 200 x 678,2 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng, chi nhánh chưa có tủ rack cần một máy chủ tháp hai CPU cho ảo hóa, máy trạm ảo và GPU.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0082",
+   "model": "PowerEdge R450",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/dell-emc-poweredge-r450-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable thế hệ 3, tối đa 24 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "16 khe DDR4 RDIMM, tốc độ đến 2933 MT/s",
+    "max_memory_gb": "1024",
+    "storage_bays": "Tối đa 4 x 3.5 inch hoặc 8 x 2.5 inch SAS/SATA",
+    "drive_bays": "8",
+    "raid_controller": "PERC H345, H355, H745, H755, S150",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "600 W hoặc 800 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/b2/ef/b2efbb3d-f066-4b9d-81bb-40c3ed6d6d50.jpg",
+    "https://cdn.cs.1worldsync.com/28/79/28796a4e-78ea-495a-8b95-501d4aff8b62.jpg",
+    "https://cdn.cs.1worldsync.com/c5/cf/c5cfb1aa-989d-47ec-af9e-d509f107f160.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R450 hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 1 TB, tối đa 4 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R450 là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable thế hệ 3, tối đa 24 nhân mỗi CPU.",
+      "Bộ nhớ: 16 khe DDR4 RDIMM, tốc độ đến 2933 MT/s, dung lượng tối đa 1 TB.",
+      "Khay ổ: tối đa 4 x 3.5 inch hoặc 8 x 2.5 inch SAS/SATA.",
+      "Điều khiển lưu trữ: PERC H345, H355, H745, H755, S150.",
+      "Mở rộng: 2 khe PCIe Gen4.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 600 W hoặc 800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 748,8 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp vừa cần máy chủ 1U hai CPU giá hợp lý cho ứng dụng nội bộ, tên miền và cơ sở dữ liệu nhỏ.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0083",
+   "model": "PowerEdge R550",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/dell-emc-poweredge-r550-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable thế hệ 3, tối đa 24 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "16 khe DDR4 RDIMM, tốc độ đến 2933 MT/s",
+    "max_memory_gb": "1024",
+    "storage_bays": "Tối đa 8 x 3.5 inch hoặc 16 x 2.5 inch SAS/SATA",
+    "drive_bays": "16",
+    "raid_controller": "PERC H345, H355, H745, H755, S150",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "600 W hoặc 800 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/b6/1c/b61ca12c-ac8d-4253-992f-60b95cd4da3d.jpg",
+    "https://cdn.cs.1worldsync.com/58/e8/58e8e9cc-91fd-4748-982c-902ee830c4b0.jpg",
+    "https://cdn.cs.1worldsync.com/00/6c/006cfefe-e1b1-401e-b33e-c27477647159.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R550 hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 1 TB, tối đa 8 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R550 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable thế hệ 3, tối đa 24 nhân mỗi CPU.",
+      "Bộ nhớ: 16 khe DDR4 RDIMM, tốc độ đến 2933 MT/s, dung lượng tối đa 1 TB.",
+      "Khay ổ: tối đa 8 x 3.5 inch hoặc 16 x 2.5 inch SAS/SATA.",
+      "Điều khiển lưu trữ: PERC H345, H355, H745, H755, S150.",
+      "Mở rộng: 3 khe PCIe Gen4 và 1 khe Gen3.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 600 W hoặc 800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 721,7 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với máy chủ tệp, sao lưu và ảo hóa nhẹ cần tám khay ổ 3.5 inch dung lượng lớn.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0084",
+   "model": "PowerEdge R650xs",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r650xs-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable thế hệ 3, tối đa 32 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "16 khe DDR4 RDIMM, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "1024",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 4 x 3.5 inch, thêm 2 x 2.5 inch phía sau",
+    "drive_bays": "10",
+    "raid_controller": "PERC H345, H355, H745, H755, H755N, HBA355i, S150; khởi động BOSS-S1",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "600 W đến 1400 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/6c/ad/6caddfe6-590d-4bac-b85f-ba3430e5c6ab.jpg",
+    "https://cdn.cs.1worldsync.com/79/f4/79f4db45-4afd-4bce-a1fd-28f7ce14f239.jpg",
+    "https://cdn.cs.1worldsync.com/ca/ed/caed3f5f-8416-46a8-9855-3fca92a59dc2.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R650xs hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 1 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R650xs là máy chủ rack 1U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable thế hệ 3, tối đa 32 nhân mỗi CPU.",
+      "Bộ nhớ: 16 khe DDR4 RDIMM, tốc độ đến 3200 MT/s, dung lượng tối đa 1 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 4 x 3.5 inch, thêm 2 x 2.5 inch phía sau.",
+      "Điều khiển lưu trữ: PERC H345, H355, H745, H755, H755N, HBA355i, S150; khởi động BOSS-S1.",
+      "Mở rộng: tối đa 3 khe PCIe Gen4.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 600 W đến 1400 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 748,8 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cụm ảo hóa vừa và dịch vụ web cần ổ NVMe trong khung 1U mà không cần bộ nhớ quá lớn.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0085",
+   "model": "PowerEdge R750xs",
+   "official_url": "https://i.dell.com/sites/csdocuments/product_docs/en/dell-emc-poweredge-r750xs-technical-guide.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable thế hệ 3, tối đa 32 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "16 khe DDR4 RDIMM, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "1024",
+    "storage_bays": "Tối đa 12 x 3.5 inch hoặc 16 x 2.5 inch kèm 8 x NVMe, thêm 2 x 2.5 inch phía sau",
+    "drive_bays": "24",
+    "raid_controller": "PERC H345, H745, H755, H755N, HBA355i, S150",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "600 W đến 1400 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/5e/10/5e10b2a1-3df1-48ee-9f2e-a20d0b56080d.jpg",
+    "https://cdn.cs.1worldsync.com/0e/35/0e35905a-64e7-4bc1-a8d7-6cef1555f815.jpg",
+    "https://cdn.cs.1worldsync.com/66/16/6616eb67-8181-4628-8919-bf4a5d8b9c6c.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R750xs hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 1 TB, tối đa 12 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R750xs là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable thế hệ 3, tối đa 32 nhân mỗi CPU.",
+      "Bộ nhớ: 16 khe DDR4 RDIMM, tốc độ đến 3200 MT/s, dung lượng tối đa 1 TB.",
+      "Khay ổ: tối đa 12 x 3.5 inch hoặc 16 x 2.5 inch kèm 8 x NVMe, thêm 2 x 2.5 inch phía sau.",
+      "Điều khiển lưu trữ: PERC H345, H745, H755, H755N, HBA355i, S150.",
+      "Mở rộng: tối đa 5 khe PCIe Gen4.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 600 W đến 1400 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với ảo hóa, máy trạm ảo quy mô vừa và lưu trữ định nghĩa bằng phần mềm cần nhiều khay ổ trong 2U.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0086",
+   "model": "PowerEdge R750",
+   "official_url": "https://i.dell.com/sites/csdocuments/product_docs/en/poweredge-r750-technical-guide.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable thế hệ 3, tối đa 40 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "32 khe DDR4 RDIMM/LRDIMM, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "8192",
+    "storage_bays": "Tối đa 24 x 2.5 inch SAS/SATA/NVMe hoặc 12 x 3.5 inch",
+    "drive_bays": "24",
+    "raid_controller": "PERC H345, H745, H755, H755N, HBA355i, S150",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "700 W đến 2800 W, dự phòng nóng",
+    "form_factor": "2U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/27/18/27188de8-ffea-49c9-8a1c-d341cd3857b7.jpg",
+    "https://cdn.cs.1worldsync.com/79/3d/793dd502-760d-46bc-9727-952bcf2aa212.jpg",
+    "https://cdn.cs.1worldsync.com/94/bf/94bf08c0-9202-40cd-b686-69e520f03ae2.jpg"
+   ],
+   "short_description": "Máy chủ rack 2U Dell PowerEdge R750 hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 8 TB, tối đa 24 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R750 là máy chủ rack 2U hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable thế hệ 3, tối đa 40 nhân mỗi CPU.",
+      "Bộ nhớ: 32 khe DDR4 RDIMM/LRDIMM, tốc độ đến 3200 MT/s, dung lượng tối đa 8 TB.",
+      "Khay ổ: tối đa 24 x 2.5 inch SAS/SATA/NVMe hoặc 12 x 3.5 inch.",
+      "Điều khiển lưu trữ: PERC H345, H745, H755, H755N, HBA355i, S150.",
+      "Mở rộng: tối đa 8 khe PCIe Gen4, 2 GPU 300 W hoặc 6 GPU 75 W.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 700 W đến 2800 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 86,8 x 482 x 736,3 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với hệ thống đang chạy DDR4 cần máy chủ 2U đa dụng cho cơ sở dữ liệu, máy ảo và máy trạm ảo có GPU.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0087",
+   "model": "PowerEdge T550",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-t550-spec-sheet.pdf",
+   "specs": {
+    "cpu": "2 x Intel Xeon Scalable thế hệ 3, tối đa 36 nhân mỗi CPU",
+    "cpu_sockets": "2",
+    "memory": "16 khe DDR4 RDIMM, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "1024",
+    "storage_bays": "Tối đa 24 x 2.5 inch hoặc 8 x 3.5 inch, có cấu hình kết hợp 8 ổ NVMe",
+    "drive_bays": "24",
+    "raid_controller": "PERC H345, H355, H745, H755, H755N, HBA355i, S150; khởi động BOSS-S2",
+    "network_interface": "2 x 1GbE, 1 card OCP 3.0 tùy chọn",
+    "power_supply": "600 W đến 2400 W, dự phòng nóng",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/16/20/1620b474-df8f-4786-926a-e9ded10165ad.jpg",
+    "https://cdn.cs.1worldsync.com/57/9b/579bdf45-3b7f-45a1-8f3d-82e46c92a414.jpg"
+   ],
+   "short_description": "Máy chủ dạng tháp Dell PowerEdge T550 hai CPU Intel Xeon Scalable thế hệ 3, RAM tối đa 1 TB, tối đa 24 x 2.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge T550 là máy chủ dạng tháp hỗ trợ tối đa hai CPU Intel Xeon Scalable thế hệ 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 2 x Intel Xeon Scalable thế hệ 3, tối đa 36 nhân mỗi CPU.",
+      "Bộ nhớ: 16 khe DDR4 RDIMM, tốc độ đến 3200 MT/s, dung lượng tối đa 1 TB.",
+      "Khay ổ: tối đa 24 x 2.5 inch hoặc 8 x 3.5 inch, có cấu hình kết hợp 8 ổ NVMe.",
+      "Điều khiển lưu trữ: PERC H345, H355, H745, H755, H755N, HBA355i, S150; khởi động BOSS-S2.",
+      "Mở rộng: tối đa 6 khe PCIe, 2 GPU 300 W hoặc 5 GPU 70 W.",
+      "Mạng: 2 x 1GbE, 1 card OCP 3.0 tùy chọn.",
+      "Nguồn: 600 W đến 2400 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 459 x 200 x 680,5 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với trường học, phòng khám, chi nhánh cần máy chủ tháp hai CPU chạy êm, đặt ngoài phòng máy.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0088",
+   "model": "PowerEdge R250",
+   "official_url": "https://www.dell.com/en-us/shop/ipovw/poweredge-r250",
+   "specs": {
+    "cpu": "1 x Intel Xeon E-2300, tối đa 8 nhân",
+    "cpu_sockets": "1",
+    "memory": "4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "128",
+    "storage_bays": "Tối đa 4 x 3.5 inch, có loại tháo nóng hoặc cố định",
+    "drive_bays": "4",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/df/e6/dfe63387-6c52-4ca7-8e0b-aa080dd681f9.jpg",
+    "https://cdn.cs.1worldsync.com/bc/d2/bcd21312-a038-496c-b13c-5ede5812d51e.jpg",
+    "https://cdn.cs.1worldsync.com/fe/43/fe4385a6-0db6-49de-a78b-b863ad07ce71.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R250 một CPU Intel Xeon E-2300, RAM tối đa 128 GB, tối đa 4 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R250 là máy chủ rack 1U hỗ trợ một CPU Intel Xeon E-2300, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon E-2300, tối đa 8 nhân.",
+      "Bộ nhớ: 4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s, dung lượng tối đa 128 GB.",
+      "Khay ổ: tối đa 4 x 3.5 inch, có loại tháo nóng hoặc cố định.",
+      "Mở rộng: 2 khe PCIe Gen4.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với cửa hàng, chi nhánh và văn phòng nhỏ cần máy chủ rack nhập môn cho phần mềm bán hàng, kế toán và chia sẻ tệp.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0089",
+   "model": "PowerEdge R350",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/dell-emc-poweredge-r350-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x Intel Xeon E-2300 tối đa 8 nhân hoặc Intel Pentium 2 nhân",
+    "cpu_sockets": "1",
+    "memory": "4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "128",
+    "storage_bays": "Tối đa 4 x 3.5 inch hoặc 8 x 2.5 inch SAS/SATA",
+    "drive_bays": "8",
+    "raid_controller": "PERC H355, H345, H755, HBA355i, S150; khởi động BOSS-S2",
+    "network_interface": "2 x 1GbE",
+    "power_supply": "600 W, dự phòng nóng",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/fd/c9/fdc997ad-bffe-41b7-a933-723c52e3ce89.jpg",
+    "https://cdn.cs.1worldsync.com/38/09/3809e445-f2c3-47e5-9911-1974acd9c2ce.jpg",
+    "https://cdn.cs.1worldsync.com/3c/d8/3cd84931-9099-48e9-92d0-d90ab0183874.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R350 một CPU Intel Xeon E-2300, RAM tối đa 128 GB, tối đa 4 x 3.5 inch, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R350 là máy chủ rack 1U hỗ trợ một CPU Intel Xeon E-2300, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon E-2300 tối đa 8 nhân hoặc Intel Pentium 2 nhân.",
+      "Bộ nhớ: 4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s, dung lượng tối đa 128 GB.",
+      "Khay ổ: tối đa 4 x 3.5 inch hoặc 8 x 2.5 inch SAS/SATA.",
+      "Điều khiển lưu trữ: PERC H355, H345, H755, HBA355i, S150; khởi động BOSS-S2.",
+      "Mở rộng: 3 khe PCIe, trong đó 1 khe dành riêng cho card PERC.",
+      "Mạng: 2 x 1GbE.",
+      "Nguồn: 600 W, dự phòng nóng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 482 x 598,9 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với doanh nghiệp nhỏ cần máy chủ rack một CPU có nguồn dự phòng cho ứng dụng quan trọng tại chi nhánh.",
+    "Gửi cho SatiGroup danh sách phần mềm và dung lượng dữ liệu dự kiến để được đề xuất cấu hình vừa đủ, có phương án sao lưu và báo giá kèm theo."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0090",
+   "model": "PowerEdge T150",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-t150-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x Intel Xeon E-2300 tối đa 8 nhân hoặc Intel Pentium 2 nhân",
+    "cpu_sockets": "1",
+    "memory": "4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "128",
+    "storage_bays": "4 x 3.5 inch SAS/SATA gắn cố định",
+    "drive_bays": "4",
+    "raid_controller": "PERC H755, H355, H345, HBA355i, S150; khởi động BOSS-S1",
+    "network_interface": "2 x 1GbE",
+    "power_supply": "300 W hoặc 400 W",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/d1/bd/d1bdb2a5-5cd3-4030-8f88-fc415878b6cc.jpg",
+    "https://cdn.cs.1worldsync.com/3d/f9/3df9364e-3bb7-4e46-a045-14544f98f10c.jpg",
+    "https://cdn.cs.1worldsync.com/d0/31/d031f198-7fe6-47fb-9e35-677342b83640.jpg"
+   ],
+   "short_description": "Máy chủ dạng tháp Dell PowerEdge T150 một CPU Intel Xeon E-2300, RAM tối đa 128 GB, 4 x 3.5 inch SAS/SATA gắn cố định, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge T150 là máy chủ dạng tháp hỗ trợ một CPU Intel Xeon E-2300, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon E-2300 tối đa 8 nhân hoặc Intel Pentium 2 nhân.",
+      "Bộ nhớ: 4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s, dung lượng tối đa 128 GB.",
+      "Khay ổ: 4 x 3.5 inch SAS/SATA gắn cố định.",
+      "Điều khiển lưu trữ: PERC H755, H355, H345, HBA355i, S150; khởi động BOSS-S1.",
+      "Mở rộng: 4 khe PCIe.",
+      "Mạng: 2 x 1GbE.",
+      "Nguồn: 300 W hoặc 400 W.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 360 x 175 x 453,8 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng lần đầu trang bị máy chủ, dùng cho chia sẻ tệp, máy in và phần mềm kế toán.",
+    "SatiGroup tư vấn chọn CPU, RAM, ổ cứng và giấy phép theo số người dùng thực tế, lắp đặt và cài đặt tận nơi. Gửi yêu cầu để nhận báo giá theo cấu hình."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0091",
+   "model": "PowerEdge T350",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/dell-emc-poweredge-t350-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x Intel Xeon E-2300 tối đa 8 nhân hoặc Intel Pentium 2 nhân",
+    "cpu_sockets": "1",
+    "memory": "4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "128",
+    "storage_bays": "Tối đa 8 x 3.5 inch SAS/SATA",
+    "drive_bays": "8",
+    "raid_controller": "PERC H755, H355, H345, HBA355i, S150; khởi động BOSS-S2",
+    "network_interface": "2 x 1GbE",
+    "power_supply": "450 W cố định, 600 W hoặc 700 W dự phòng",
+    "form_factor": "Tower"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/95/0f/950f8b84-2f9d-4ac0-b794-fb02e18e30c1.jpg",
+    "https://cdn.cs.1worldsync.com/8b/4a/8b4ad3b0-b543-4bdc-ac22-2c120461b344.jpg",
+    "https://cdn.cs.1worldsync.com/06/2c/062c8ba2-41a5-47ea-b83e-9389ed060bd8.jpg"
+   ],
+   "short_description": "Máy chủ dạng tháp Dell PowerEdge T350 một CPU Intel Xeon E-2300, RAM tối đa 128 GB, tối đa 8 x 3.5 inch SAS/SATA, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge T350 là máy chủ dạng tháp hỗ trợ một CPU Intel Xeon E-2300, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x Intel Xeon E-2300 tối đa 8 nhân hoặc Intel Pentium 2 nhân.",
+      "Bộ nhớ: 4 khe DDR4 UDIMM ECC, tốc độ đến 3200 MT/s, dung lượng tối đa 128 GB.",
+      "Khay ổ: tối đa 8 x 3.5 inch SAS/SATA.",
+      "Điều khiển lưu trữ: PERC H755, H355, H345, HBA355i, S150; khởi động BOSS-S2.",
+      "Mở rộng: 2 khe PCIe Gen4 và 2 khe Gen3.",
+      "Mạng: 2 x 1GbE.",
+      "Nguồn: 450 W cố định, 600 W hoặc 700 W dự phòng.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 382,5 x 175 x 581,1 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với văn phòng cần máy chủ tháp tám khay ổ làm máy chủ tệp, lưu camera và sao lưu tại chỗ.",
+    "Máy được cấu hình theo đơn đặt hàng. SatiGroup kiểm tra độ tương thích linh kiện, chạy thử và bàn giao kèm tài liệu. Liên hệ để nhận báo giá."
+   ]
+  },
+  {
+   "code": "SATI-SRV-0092",
+   "model": "PowerEdge R6515",
+   "official_url": "https://i.dell.com/sites/csdocuments/Product_Docs/en/poweredge-r6515-spec-sheet.pdf",
+   "specs": {
+    "cpu": "1 x AMD EPYC thế hệ 2 hoặc 3, tối đa 64 nhân",
+    "cpu_sockets": "1",
+    "memory": "16 khe DDR4 RDIMM/LRDIMM, tốc độ đến 3200 MT/s",
+    "max_memory_gb": "2048",
+    "storage_bays": "Tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 4 x 3.5 inch",
+    "drive_bays": "10",
+    "raid_controller": "PERC H330, H730P, H740P, H840, HBA330, S150",
+    "network_interface": "Tùy chọn 2 x 1GbE, 2 x 10GbE hoặc 2 x 25GbE",
+    "power_supply": "550 W",
+    "form_factor": "1U"
+   },
+   "images": [
+    "https://cdn.cs.1worldsync.com/d1/0f/d10f9cba-9b9b-4a89-a69f-6b9017eabc96.jpg",
+    "https://cdn.cs.1worldsync.com/9e/d4/9ed41515-e491-4e01-836d-76fc8b65c9c7.jpg",
+    "https://cdn.cs.1worldsync.com/a9/c9/a9c9fde1-89b0-4168-b071-a5bfd41eb5ee.jpg"
+   ],
+   "short_description": "Máy chủ rack 1U Dell PowerEdge R6515 một CPU AMD EPYC thế hệ 2 hoặc 3, RAM tối đa 2 TB, tối đa 10 x 2.5 inch SAS/SATA/NVMe, cho doanh nghiệp.",
+   "full_description": [
+    "Dell PowerEdge R6515 là máy chủ rack 1U hỗ trợ một CPU AMD EPYC thế hệ 2 hoặc 3, cấu hình CPU, RAM và ổ cứng theo nhu cầu.",
+    {
+     "h3": "Tính năng nổi bật"
+    },
+    {
+     "ul": [
+      "Vi xử lý: 1 x AMD EPYC thế hệ 2 hoặc 3, tối đa 64 nhân.",
+      "Bộ nhớ: 16 khe DDR4 RDIMM/LRDIMM, tốc độ đến 3200 MT/s, dung lượng tối đa 2 TB.",
+      "Khay ổ: tối đa 10 x 2.5 inch SAS/SATA/NVMe hoặc 4 x 3.5 inch.",
+      "Điều khiển lưu trữ: PERC H330, H730P, H740P, H840, HBA330, S150.",
+      "Mở rộng: tối đa 2 khe PCIe x16 (Gen3 và Gen4).",
+      "Mạng: tùy chọn 2 x 1GbE, 2 x 10GbE hoặc 2 x 25GbE.",
+      "Nguồn: 550 W.",
+      "Quản trị từ xa qua iDRAC9, theo dõi phần cứng và cài đặt máy mà không cần đến tận nơi.",
+      "Kích thước (cao x rộng x sâu): 42,8 x 434 x 657,3 mm."
+     ]
+    },
+    {
+     "h3": "Ứng dụng phù hợp"
+    },
+    "Hợp với ảo hóa và máy chủ mạng biên cần đến 64 nhân trên một CPU với chi phí đầu tư vừa phải.",
+    "SatiGroup khảo sát tủ rack, nguồn điện và mạng trước khi triển khai, hỗ trợ chuyển hệ thống cũ sang máy mới. Gửi nhu cầu để được báo giá chi tiết."
+   ]
+  }
+ ]
+}
